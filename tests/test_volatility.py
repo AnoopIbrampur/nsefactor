@@ -230,3 +230,13 @@ class TestBaselines:
             f = fn(df).dropna()
             assert f.median() > 0.05, "annualised vol implausibly low"
             assert f.median() < 5.0, "annualised vol implausibly high"
+
+
+def test_a_halted_stock_has_no_return_rather_than_a_calm_one():
+    """pandas 2 fills the gap with zero returns by default and pandas 3 does not, so it must be explicit."""
+    panel = noisy_panel(n_days=60, n_isins=3)
+    isin = sorted(panel["isin"].unique())[0]
+    days = sorted(panel["date"].unique())
+    halted = panel[~((panel["isin"] == isin) & (panel["date"] > days[30]))]
+    halted = halted.assign(adj_close=halted["close"]) if "adj_close" not in halted else halted
+    assert vol.returns_wide(halted).loc[days[31]:, isin].isna().all()

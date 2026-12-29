@@ -34,7 +34,7 @@ The 65 days overlap almost completely. Only four forecasts have separate 21-sess
 sessions later.
 
 - **Better so far:** the model beats EWMA in at least 3 of the 4 windows and the mean improvement is above zero.
-- **Not better so far:** anything else.
+- **Not better so far:** anything else. Between 4 and 12 windows, the same wording needs three quarters of them.
 - Four wins out of four would have a probability of 1 in 16 by luck, so no significance is claimed. The 65-day
   average is shown as a description only.
 - **The real test comes at 12 windows**, about August 2027. The model passes if it wins at least 10 of 12

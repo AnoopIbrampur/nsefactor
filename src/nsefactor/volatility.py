@@ -39,7 +39,7 @@ EWMA_LAMBDA = 0.94
 def returns_wide(panel: pd.DataFrame) -> pd.DataFrame:
     """Dates x ISIN matrix of daily returns from the adjusted close."""
     prices = panel.pivot_table(index="date", columns="isin", values="adj_close", aggfunc="last")
-    rets = prices.pct_change()
+    rets = prices.pct_change(fill_method=None)
     # Residual junk that survives corporate-action adjustment. A single
     # session outside +-50% on a liquid name is a data artefact, and squaring
     # it would dominate any volatility estimate that contains it.
@@ -122,8 +122,8 @@ def build_dataset(
     # Trailing return and absolute return: volatility rises after drawdowns
     # more than after rallies, so the sign carries information.
     prices = panel.pivot_table(index="date", columns="isin", values="adj_close", aggfunc="last")
-    feats["ret_21"] = prices.pct_change(21)
-    feats["ret_5"] = prices.pct_change(5)
+    feats["ret_21"] = prices.pct_change(21, fill_method=None)
+    feats["ret_5"] = prices.pct_change(5, fill_method=None)
 
     # Market-wide volatility: the cross-sectional median, which captures the
     # regime every stock sits inside.
@@ -206,6 +206,29 @@ def baseline_persistence(df: pd.DataFrame) -> pd.Series:
 def baseline_ewma(df: pd.DataFrame) -> pd.Series:
     """RiskMetrics EWMA, i.e. predict the anchor itself (log ratio of zero)."""
     return df["anchor"]
+
+
+HAR_COLUMNS = ["rv_5", "rv_21", "rv_63"]
+_HAR_FLOOR = 0.01  # 1% a year; a stock that did not move for a week would otherwise give log(0)
+
+
+def _har_design(df: pd.DataFrame) -> np.ndarray:
+    logs = np.log(df[HAR_COLUMNS].to_numpy(float).clip(min=_HAR_FLOOR))
+    return np.column_stack([np.ones(len(df)), logs])
+
+
+def fit_har(df: pd.DataFrame) -> np.ndarray:
+    """HAR regression (Corsi 2009): log future vol on the logs of its 5, 21 and 63-day averages.
+
+    Four numbers fitted by least squares. It is the standard simple model that knows volatility drifts back
+    to normal, which EWMA does not, so it is the fair test of whether boosted trees add anything.
+    """
+    y = np.log(df["forward_vol"].to_numpy(float).clip(min=_HAR_FLOOR))
+    return np.linalg.lstsq(_har_design(df), y, rcond=None)[0]
+
+
+def predict_har(coef: np.ndarray, df: pd.DataFrame) -> pd.Series:
+    return pd.Series(np.exp(_har_design(df) @ coef), index=df.index, name="har")
 
 
 def baseline_garch(

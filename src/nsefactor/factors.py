@@ -72,7 +72,7 @@ def volatility(panel: pd.DataFrame, as_of: pd.Timestamp, lookback: int = 126) ->
     prices = _wide(panel, "adj_close", as_of, lookback + 1)
     if len(prices) < lookback // 2:
         return pd.Series(dtype=float)
-    rets = prices.pct_change()
+    rets = prices.pct_change(fill_method=None)
     return rets.std() * np.sqrt(YEAR)
 
 
@@ -97,7 +97,7 @@ def illiquidity(panel: pd.DataFrame, as_of: pd.Timestamp, lookback: int = 126) -
     if len(prices) < 2:
         return pd.Series(dtype=float)
 
-    rets = prices.pct_change().abs()
+    rets = prices.pct_change(fill_method=None).abs()
     turnover = turnover.reindex_like(rets).replace(0, np.nan)
     return (rets / turnover).mean() * 1e6
 
