@@ -1,0 +1,44 @@
+name: First score of the live record
+
+# Runs once, on the branch. The panel comes from the nightly job's cache, so this asks NSE for nothing.
+on:
+  push:
+    branches: [track-record]
+    paths: [.github/workflows/first-score.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -e ".[dev]" joblib
+      - run: python -m pytest -q
+      - name: Restore market data
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            artifacts/raw
+            artifacts/data
+            artifacts/models
+          key: nse-panel-none
+          restore-keys: nse-panel-
+          fail-on-cache-miss: true
+      - name: Score, with prices through 2026-12-28
+        run: >
+          python scripts/score_track.py --through 2026-12-28 --har
+          --out artifacts/track/first_report.json --rows artifacts/track/first_report_rows.csv
+      - name: Commit the result
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add artifacts/track/first_report.json artifacts/track/first_report_rows.csv
+          git commit -m "First score of the live record, run $GITHUB_RUN_ID"
+          git push
