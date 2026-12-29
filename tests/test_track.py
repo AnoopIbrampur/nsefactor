@@ -123,6 +123,12 @@ def test_a_logged_day_is_never_rewritten(tmp_path):
     assert (tmp_path / "issued" / f"{name}.csv").read_text() == before and len(track.read_days(tmp_path)) == 1
 
 
+def test_the_simple_rival_is_scored_only_when_it_was_saved():
+    rows = pd.DataFrame({"forecast": [18.0, 22.0], "ewma": [25.0, 25.0], "trailing": [30.0, 30.0], "realised": [20.0, 20.0]})
+    assert "gain_har" not in track.score_day(rows)
+    assert track.score_day(rows.assign(har=24.0))["gain_har"] == pytest.approx(0.5)
+
+
 def test_the_report_ties_it_together(tmp_path):
     panel = bars()
     days = pd.DatetimeIndex(sorted(panel["date"].unique()))

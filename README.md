@@ -33,7 +33,7 @@ and the volatility task an 8–14% win.
 
 ### The live record
 
-Every weekday evening the job commits a forecast for about 500 stocks, before the
+On most trading evenings the job commits a forecast for about 500 stocks, before the
 21 sessions it describes. The rules for scoring them were
 [written and committed](docs/track-record-protocol.md) before any was scored.
 

@@ -19,7 +19,7 @@ from nsefactor.volmodel import HORIZON
 TRACK_DIR = DATA_DIR.parent / "track"
 MIN_RETURNS = 15          # of the 21 a stock needs to be scored
 NEXT_OPEN = time(3, 45)   # UTC; 09:15 in India
-RIVALS = ("ewma", "trailing")
+RIVALS = ("ewma", "trailing", "har")  # har is in the log from the end of December 2026
 TEST_WINDOWS, TEST_WINS = 12, 10
 
 

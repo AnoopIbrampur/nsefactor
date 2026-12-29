@@ -11,7 +11,11 @@ DATA = json.loads((DATA_DIR.parent / "reports" / "vol_demo.json").read_text())
 OUT = DATA_DIR.parent / "demo" / "index.html"
 TRACK = DATA_DIR.parent / "track" / "report.json"
 
-HTML = """<title>Volatility Forecasting for NSE Equities</title>
+HTML = """<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volatility Forecasting for NSE Equities</title>
 <style>
   :root {
     --ground: #F4F5F7;
@@ -682,10 +686,11 @@ def track_section(r: dict | None) -> str:
         return ""
     day = lambda s: f"{int(s[8:])} {('Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec').split()[int(s[5:7]) - 1]} {s[:4]}"
     rows = "".join(
-        f'<tr><td>{day(w["as_of"])}</td><td class="num">{day(w["until"])}</td><td class="num">{w["scored"]}</td>'
-        f'<td class="num">{w["model"]:.1f}</td><td class="num">{w["ewma"]:.1f}</td>'
+        f'<tr><td>{day(w["as_of"])}</td>'
         f'<td class="num" style="color:var({"--accent" if w["gain_ewma"] > 0 else "--warn"})">'
-        f'<strong>{w["gain_ewma"] * 100:+.1f}%</strong></td></tr>' for w in r["windows"])
+        f'<strong>{w["gain_ewma"] * 100:+.1f}%</strong></td>'
+        f'<td class="num">{w["model"]:.1f}</td><td class="num">{w["ewma"]:.1f}</td>'
+        f'<td class="num">{day(w["until"])}</td><td class="num">{w["scored"]}</td></tr>' for w in r["windows"])
     n = len(r["windows"])
     decided = r["verdict"] in ("passed", "failed")
     ahead = "" if decided else (" The real test comes at 12 separate months, about August 2027: "
@@ -695,9 +700,9 @@ def track_section(r: dict | None) -> str:
     <h2>{VERDICTS[r["verdict"]]}</h2>
     <div class="prose">
       <p>
-        Everything above looks back at old months. This does not. Every evening
-        since August 2026 the forecast has been published here before the month
-        it describes, and these are the ones whose month is now over.
+        Everything above looks back at old months. This does not. On most
+        trading evenings since August 2026 the forecast was published before the
+        month it describes, and these are the ones whose month is now over.
       </p>
       <p>
         It has won <strong>{r["wins"]} of {n}</strong> separate months against
@@ -709,8 +714,8 @@ def track_section(r: dict | None) -> str:
       <div class="scroller">
         <table>
           <thead>
-            <tr><th>Published</th><th>Month ended</th><th>Stocks</th><th>Typical miss</th>
-            <th>Standard method</th><th>Difference</th></tr>
+            <tr><th>Published</th><th>Better by</th><th>Its miss</th>
+            <th>Standard miss</th><th>Month ended</th><th>Stocks</th></tr>
           </thead>
           <tbody>{rows}</tbody>
         </table>
