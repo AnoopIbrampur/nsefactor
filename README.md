@@ -34,8 +34,10 @@ and the volatility task an 8–14% win.
 ### The live record
 
 On most trading evenings the job commits a forecast for about 500 stocks, before the
-21 sessions it describes. The rules for scoring them were
-[written and committed](docs/track-record-protocol.md) before any was scored.
+21 sessions it describes. The [rules for scoring them](docs/track-record-protocol.md)
+were [committed](https://github.com/AnoopIbrampur/nsefactor/commit/832eb10) before any
+was scored. One caveat: the page's own back-test is recomputed nightly and had
+already covered these months, and its headline (20 of 21 months won) had been seen.
 
 | published | month ended | model | EWMA | better by |
 |---|---|---|---|---|

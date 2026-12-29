@@ -107,7 +107,8 @@ figures move a little from night to night, and the live record tests this nightl
 pipeline rather than one frozen model. Changing the fit now would restart the
 live record, so it stays as it is.
 
-**The monthly job cost the record 13 days.** It ran the same script as the nightly
+**The monthly job cost the record at least 11 days**, going by the job logs, which
+only reach back to October. It ran the same script as the nightly
 job, and its schedule meant every Saturday plus the first seven days of each month.
 When it ran after the market closed it added that day's prices to the shared cache
 but published nothing. The nightly job then found no new session and stopped. The

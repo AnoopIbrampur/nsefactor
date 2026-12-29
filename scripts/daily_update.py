@@ -88,7 +88,7 @@ def main() -> int:
         log.error("%s", exc)
         return 1
 
-    # Asking only "did this run add a session?" lost 13 days: another job sharing the cache had already added
+    # Asking only "did this run add a session?" lost at least 11 days: another job sharing the cache had already added
     # them, so nothing was new here and no forecast was published.
     if result.sessions_added == 0 and track.is_logged(result.latest_session):
         log.info("no new sessions; nothing to rebuild")
