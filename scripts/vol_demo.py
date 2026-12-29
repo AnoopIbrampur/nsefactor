@@ -15,17 +15,15 @@ import logging
 import numpy as np
 import pandas as pd
 from scipy import stats
-from sklearn.ensemble import HistGradientBoostingRegressor
 
-from nsefactor import adjust, backtest, portfolio, universe, volatility as vol
+from nsefactor import adjust, portfolio, universe, volatility as vol, volmodel
 from nsefactor.config import DATA_DIR, DEFAULT_CONFIG
 
 logging.basicConfig(level=logging.WARNING, format="%(levelname)s %(message)s")
 log = logging.getLogger("vol_demo")
 
 CFG = DEFAULT_CONFIG
-HORIZON = 21
-TRAIN_FRAC, VAL_FRAC = 0.70, 0.15
+HORIZON = volmodel.HORIZON
 
 
 def main() -> None:
@@ -35,60 +33,21 @@ def main() -> None:
     days = pd.DatetimeIndex(sorted(panel["date"].unique()))
 
     print("resolving universe membership...")
-    rebals = backtest.month_end_dates(days)
-    rebals = rebals[rebals >= days[300]]
-    members: set[str] = set()
-    spans = []
-    for i, dt in enumerate(rebals):
-        sel = universe.select(panel, dt, cfg=CFG)
-        if sel.empty:
-            continue
-        members.update(sel.index)
-        end = rebals[i + 1] if i + 1 < len(rebals) else days[-1]
-        spans.append(pd.DataFrame({"isin": sel.index, "start": dt, "end": end}))
-    spans = pd.concat(spans, ignore_index=True)
-
+    spans = volmodel.membership(panel, CFG)
     print("building volatility dataset...")
-    full = vol.build_dataset(
-        panel, horizon=HORIZON,
-        universe_isins=pd.Index(sorted(members)),
-        require_target=False,
-    ).dropna(subset=vol.FEATURE_COLUMNS)
-
-    trainable = full.dropna(subset=["target_log_ratio"])
-
-    dates = np.array(sorted(trainable["date"].unique()))
-    i_train = int(len(dates) * TRAIN_FRAC)
-    i_val = int(len(dates) * (TRAIN_FRAC + VAL_FRAC))
-    train_end, val_end = dates[i_train], dates[i_val]
-    gap = pd.Timedelta(days=int(HORIZON * 1.6))
-
-    train = trainable[trainable["date"] <= train_end - gap]
-    val = trainable[(trainable["date"] > train_end) & (trainable["date"] <= val_end - gap)]
-    test = trainable[trainable["date"] > val_end]
-
-    X_tr = train[vol.FEATURE_COLUMNS].to_numpy(float)
-    y_tr = train["target_log_ratio"].to_numpy(float)
-    X_va = val[vol.FEATURE_COLUMNS].to_numpy(float)
-    y_va = val["target_log_ratio"].to_numpy(float)
-
-    def make(n):
-        return HistGradientBoostingRegressor(
-            max_iter=n, learning_rate=0.05, max_depth=6, min_samples_leaf=200,
-            l2_regularization=1.0, early_stopping=False, random_state=CFG.seed)
-
+    full = volmodel.dataset(panel, spans)
+    parts = volmodel.split(full)
+    train, test, train_end, val_end = parts.train, parts.test, parts.train_end, parts.val_end
     print("fitting model...")
-    probe = make(600)
-    probe.fit(X_tr, y_tr)
-    rmses = [np.sqrt(((p - y_va) ** 2).mean()) for p in probe.staged_predict(X_va)]
-    best_iter = int(np.argmin(rmses)) + 1
-    model = make(best_iter)
-    model.fit(np.vstack([X_tr, X_va]), np.concatenate([y_tr, y_va]))
+    model, best_iter = volmodel.fit(parts, CFG.seed)
+    har = vol.fit_har(pd.concat([parts.train, parts.val]))
 
     # ---- Test evaluation on non-overlapping windows ---------------------
     tdates = np.array(sorted(test["date"].unique()))
-    ev = test[test["date"].isin(set(tdates[::HORIZON]))].copy()
-    ev["pred"] = ev["anchor"].to_numpy() * np.exp(model.predict(ev[vol.FEATURE_COLUMNS].to_numpy(float)))
+    ev = test[test["date"].isin(set(tdates[::HORIZON]))]
+    # Only windows that have fully happened. The newest one used to be scored against as few as ten days.
+    ev = ev[volmodel.finished(ev, days)].copy()
+    ev["pred"], ev["har"] = volmodel.predict(model, ev), vol.predict_har(har, ev)
 
     def rmse(p, a):
         return float(np.sqrt(((p - a) ** 2).mean()))
@@ -99,10 +58,12 @@ def main() -> None:
          "corr": float(ev["rv_21"].corr(actual))},
         {"model": "EWMA (RiskMetrics)", "rmse": rmse(ev["anchor"], actual),
          "corr": float(ev["anchor"].corr(actual))},
+        {"model": "HAR regression", "rmse": rmse(ev["har"], actual),
+         "corr": float(ev["har"].corr(actual))},
         {"model": "gradient boosting", "rmse": rmse(ev["pred"], actual),
          "corr": float(ev["pred"].corr(actual))},
     ]
-    gb, ew, pe = metrics_rows[2]["rmse"], metrics_rows[1]["rmse"], metrics_rows[0]["rmse"]
+    pe, ew, ha, gb = (m["rmse"] for m in metrics_rows)
 
     per_date = ev.groupby("date").apply(
         lambda g: pd.Series({
@@ -125,8 +86,7 @@ def main() -> None:
     # ---- Current forecasts, with symbols --------------------------------
     latest_date = full["date"].max()
     cur = full[full["date"] == latest_date].copy()
-    cur["pred"] = cur["anchor"].to_numpy() * np.exp(
-        model.predict(cur[vol.FEATURE_COLUMNS].to_numpy(float)))
+    cur["pred"], cur["har"] = volmodel.predict(model, cur), vol.predict_har(har, cur)
 
     sel = universe.select(panel, days[-1], cfg=CFG)
     sym = sel["symbol"]
@@ -149,6 +109,7 @@ def main() -> None:
             "price": round(float(row.price), 2) if pd.notna(row.price) else None,
             "trailing": round(float(row.rv_21) * 100, 1),
             "ewma": round(float(row.ewma) * 100, 1),
+            "har": round(float(row.har) * 100, 1),
             "forecast": round(float(row.pred) * 100, 1),
             "change": round(float(row.change) * 100, 1),
         }
@@ -179,7 +140,7 @@ def main() -> None:
         "split": {
             "train_end": str(pd.Timestamp(train_end).date()),
             "val_end": str(pd.Timestamp(val_end).date()),
-            "test_end": str(pd.Timestamp(trainable["date"].max()).date()),
+            "test_end": str(pd.Timestamp(ev["date"].max()).date()),
         },
         "metrics": [
             {**m, "rmse": round(m["rmse"], 5), "corr": round(m["corr"], 3)}
@@ -188,6 +149,7 @@ def main() -> None:
         "improvement": {
             "vs_persistence": round((1 - gb / pe) * 100, 1),
             "vs_ewma": round((1 - gb / ew) * 100, 1),
+            "vs_har": round((1 - gb / ha) * 100, 1),
         },
         "significance": {
             "wins": wins,

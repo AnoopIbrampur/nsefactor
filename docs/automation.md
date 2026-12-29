@@ -12,14 +12,14 @@ design decision here; anything faster is decoration.
 python scripts/daily_update.py
 ```
 
-It fetches only sessions newer than the stored panel, appends them, reuses the
-persisted model, regenerates the forecasts and the page. On a warm cache the
-whole thing takes under a minute. With no new session — a weekend, a holiday —
-it exits early having done nothing.
+It fetches only sessions newer than the stored panel, appends them, refits the
+model, writes the forecasts, adds them to the log in `artifacts/track`, scores
+the ones whose 21 sessions are over, and rebuilds the page. It takes a few
+minutes. With no new session — a weekend, a holiday — it exits early having done
+nothing.
 
 ```bash
 python scripts/daily_update.py --check-only   # freshness only, no fetching
-python scripts/daily_update.py --retrain      # force a model refit
 ```
 
 ## Why it fails loudly
@@ -40,8 +40,8 @@ answered empirically.
 
 ### GitHub Actions (preferred)
 
-`.github/workflows/daily.yml` runs weekdays at 13:30 UTC (19:00 IST) and
-`retrain.yml` refits monthly. Nothing needs to be switched on at home.
+`.github/workflows/daily.yml` runs weekdays at 13:30 UTC (19:00 IST). Nothing
+needs to be switched on at home.
 
 **The open question is whether NSE serves GitHub's runners at all.** NSE
 throttles aggressively and treats datacenter IP ranges more harshly than
@@ -98,14 +98,24 @@ log. Prefer Actions if the probe passes.
 its March 2025 migration to API-based filing, so there is nothing new to fetch.
 Automating it would poll an endpoint that no longer answers.
 
-**Retraining on the daily path.** Volatility dynamics do not turn over
-overnight. Refitting every run would also slide the chronological train/test
-split forward daily, moving the published headline figures for no real reason —
-which reads as instability to anyone watching the page. Monthly is the cadence.
+## The model is refitted every night
+
+An earlier version of this page said the opposite: that a saved model was reused
+and refitted monthly. It never was. Nothing saved a model, and every run fitted a
+new one, on the first 85% of the dates in the panel. So the published back-test
+figures move a little from night to night, and the live record tests this nightly
+pipeline rather than one frozen model. Changing the fit now would restart the
+live record, so it stays as it is.
+
+**The monthly job cost the record 13 days.** It ran the same script as the nightly
+job, and its schedule meant every Saturday plus the first seven days of each month.
+When it ran after the market closed it added that day's prices to the shared cache
+but published nothing. The nightly job then found no new session and stopped. The
+job is gone, and the nightly one now publishes whenever the newest session is not
+in the log.
 
 ## Publishing
 
-The daily job uploads `artifacts/demo/index.html` as a workflow artifact. To
-serve it publicly, add a GitHub Pages deploy step — the page is fully
-self-contained, with no external requests, so it needs no build step and no
-CDN.
+The daily job commits the rebuilt page, the forecast and the record. `site.yml`
+then publishes `artifacts/site` to GitHub Pages, and again every 15 minutes in
+market hours to refresh the live panel. The page needs no build step and no CDN.

@@ -1,19 +1,8 @@
 """Incremental daily update: fetch new sessions, refresh forecasts, guard staleness.
 
-The research scripts in this repo rebuild everything from scratch every run,
-which is right for research and wrong for a scheduled job. Three changes make
-a daily refresh cheap:
-
-* **Append, don't rebuild.** ``load_cached()`` re-parses all ~2,900 bhavcopy
-  zips to produce the panel. Only the new sessions need parsing.
-* **Cache the historical universe.** Resolving membership across every past
-  rebalance date dominates the runtime, and none of it changes when a new day
-  arrives. Only today's universe is new.
-* **Separate inference from training.** Volatility dynamics do not shift
-  overnight, so the model is refit on its own schedule and loaded for daily
-  inference. This also keeps the published numbers stable: refitting every run
-  slides the chronological split forward and nudges the headline figures, which
-  reads as instability to anyone watching the page.
+The research scripts in this repo rebuild the panel from scratch every run, which
+is right for research and wrong for a scheduled job. ``load_cached()`` re-parses
+all ~2,900 bhavcopy zips; here only the new sessions are fetched and appended.
 
 The staleness guard exists because the dangerous failure is silent. A page
 showing last month's forecast looks exactly like a page showing today's, so
@@ -34,7 +23,6 @@ from .config import DATA_DIR
 log = logging.getLogger(__name__)
 
 PANEL_PATH = DATA_DIR / "bhavcopy.parquet"
-MODEL_PATH = DATA_DIR.parent / "models" / "vol_model.joblib"
 
 
 class StaleDataError(RuntimeError):
@@ -131,31 +119,3 @@ def assert_fresh(
             f"(limit {max_age_days}). Refusing to publish stale data."
         )
     log.info("data freshness OK: %d day(s) old", age)
-
-
-def save_model(model, path=MODEL_PATH, metadata: dict | None = None) -> None:
-    """Persist a fitted model plus the metadata needed to judge it later."""
-    import joblib
-
-    path.parent.mkdir(parents=True, exist_ok=True)
-    joblib.dump({"model": model, "metadata": metadata or {}}, path)
-    log.info("wrote model to %s", path)
-
-
-def load_model(path=MODEL_PATH):
-    """Load a persisted model. Returns ``(model, metadata)`` or ``(None, {})``."""
-    import joblib
-
-    if not path.exists():
-        return None, {}
-    blob = joblib.load(path)
-    return blob.get("model"), blob.get("metadata", {})
-
-
-def model_age_days(metadata: dict, now: pd.Timestamp | None = None) -> float | None:
-    """How long since the persisted model was fitted."""
-    trained = metadata.get("trained_on")
-    if not trained:
-        return None
-    now = now or pd.Timestamp.today()
-    return float((now.normalize() - pd.Timestamp(trained).normalize()).days)

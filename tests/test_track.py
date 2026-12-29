@@ -118,6 +118,7 @@ def test_a_logged_day_is_never_rewritten(tmp_path):
     assert track.log_day(name, 81, when, published(panel, day), root=tmp_path)
     before = (tmp_path / "issued" / f"{name}.csv").read_text()
     assert "change" not in before
+    assert track.is_logged(day, tmp_path) and not track.is_logged(pd.Timestamp("2026-08-04"), tmp_path)
     assert not track.log_day(name, 81, when, published(panel, day, forecast=99.0), root=tmp_path)
     assert (tmp_path / "issued" / f"{name}.csv").read_text() == before and len(track.read_days(tmp_path)) == 1
 

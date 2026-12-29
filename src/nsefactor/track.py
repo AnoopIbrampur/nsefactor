@@ -44,6 +44,10 @@ def log_day(as_of: str, sessions: int, issued: datetime, forecasts: list[dict], 
     return True
 
 
+def is_logged(session: pd.Timestamp, root: Path = TRACK_DIR) -> bool:
+    return (root / "issued" / f"{pd.Timestamp(session).date()}.csv").exists()
+
+
 def read_days(root: Path = TRACK_DIR) -> pd.DataFrame:
     days = pd.read_csv(root / "days.csv", dtype={"commit": str}, keep_default_na=False, parse_dates=["as_of"])
     if days["as_of"].duplicated().any():

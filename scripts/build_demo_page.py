@@ -9,6 +9,7 @@ from nsefactor.config import DATA_DIR
 
 DATA = json.loads((DATA_DIR.parent / "reports" / "vol_demo.json").read_text())
 OUT = DATA_DIR.parent / "demo" / "index.html"
+TRACK = DATA_DIR.parent / "track" / "report.json"
 
 HTML = """<title>Volatility Forecasting for NSE Equities</title>
 <style>
@@ -190,10 +191,10 @@ HTML = """<title>Volatility Forecasting for NSE Equities</title>
     <h2>How much better is it than the usual methods?</h2>
     <div class="prose">
       <p>
-        There are standard ways professionals estimate this. We beat all of
-        them. The numbers below are measured on months the model had never
-        seen &mdash; not on the data it learned from, which is the easy way to
-        look good and the reason most such claims are worthless.
+        There are standard ways professionals estimate this. The numbers below
+        compare the model with two of them, on months it had never seen
+        &mdash; not on the data it learned from, which is the easy way to look
+        good and the reason most such claims are worthless.
       </p>
     </div>
     <div class="tiles">
@@ -207,7 +208,7 @@ HTML = """<title>Volatility Forecasting for NSE Equities</title>
       </div>
       <div class="tile">
         <span class="v num">__WINS__/__MONTHS__</span>
-        <span class="k">Months out of 20 where it beat the standard method</span>
+        <span class="k">Months where it beat the standard method</span>
       </div>
       <div class="tile">
         <span class="v num">__TP__</span>
@@ -229,8 +230,12 @@ HTML = """<title>Volatility Forecasting for NSE Equities</title>
       </p>
       <p>
         The three it is up against are: assuming next month simply repeats last
-        month, the formula banks and funds actually use day to day, and a
-        classic model from the textbooks.
+        month (persistence), the formula banks and funds actually use day to
+        day (EWMA), and a regression with four numbers in it that knows one
+        thing, that bumpy stocks tend to calm down (HAR).
+      </p>
+      <p>
+        <strong>__HAR_LINE__</strong>
       </p>
     </div>
     <div class="panel">
@@ -275,9 +280,10 @@ HTML = """<title>Volatility Forecasting for NSE Equities</title>
     </div>
   </section>
 
+__TRACK_SECTION__
   <section>
     <div class="caution">
-      <span class="eyebrow" style="color:var(--warn)">Step 4 &middot; What it cannot do</span>
+      <span class="eyebrow" style="color:var(--warn)">Step __N_CANNOT__ &middot; What it cannot do</span>
       <h2>It tells you when things will settle down. It will not warn you about a crash.</h2>
       <div class="prose">
         <p>
@@ -351,7 +357,7 @@ HTML = """<title>Volatility Forecasting for NSE Equities</title>
   </section>
 
   <section>
-    <span class="eyebrow">Step 5 &middot; What it says right now</span>
+    <span class="eyebrow">Step __N_NOW__ &middot; What it says right now</span>
     <h2>Every stock, ranked calmest to jumpiest</h2>
     <div class="prose">
       <p>
@@ -424,7 +430,7 @@ HTML = """<title>Volatility Forecasting for NSE Equities</title>
   </section>
 
   <section>
-    <span class="eyebrow">Step 6 &middot; What you would actually do with it</span>
+    <span class="eyebrow">Step __N_USE__ &middot; What you would actually do with it</span>
     <h2>Buy less of the jumpy ones</h2>
     <div class="prose">
       <p>
@@ -650,8 +656,76 @@ def chart_svg(per_date: list[dict]) -> str:
     return "".join(parts)
 
 
+def har_line(gain: float | None) -> str:
+    """What the model adds over the simple regression, whichever way tonight's number falls."""
+    if gain is None:
+        return ""
+    if gain <= 0:
+        return ("On these months the simple regression did at least as well as the full model, "
+                "so the extra machinery is not earning its place.")
+    return (f"The simple regression gets most of the way there. The full model is only {gain:.1f}% more accurate "
+            "than it, so most of the gain over the standard formula is that one fact.")
+
+
+VERDICTS = {
+    "too early": "Too early to say.",
+    "better so far": "Better than the standard method so far, which is not proof yet.",
+    "not better so far": "Not better than the standard method so far.",
+    "passed": "It passed the test set in advance.",
+    "failed": "It failed the test set in advance.",
+}
+
+
+def track_section(r: dict | None) -> str:
+    """The published forecasts scored against what happened. Left out until something can be scored."""
+    if not r or not r["windows"]:
+        return ""
+    day = lambda s: f"{int(s[8:])} {('Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec').split()[int(s[5:7]) - 1]} {s[:4]}"
+    rows = "".join(
+        f'<tr><td>{day(w["as_of"])}</td><td class="num">{day(w["until"])}</td><td class="num">{w["scored"]}</td>'
+        f'<td class="num">{w["model"]:.1f}</td><td class="num">{w["ewma"]:.1f}</td>'
+        f'<td class="num" style="color:var({"--accent" if w["gain_ewma"] > 0 else "--warn"})">'
+        f'<strong>{w["gain_ewma"] * 100:+.1f}%</strong></td></tr>' for w in r["windows"])
+    n = len(r["windows"])
+    decided = r["verdict"] in ("passed", "failed")
+    ahead = "" if decided else (" The real test comes at 12 separate months, about August 2027: "
+                                "it has to win at least 10 of them.")
+    return f"""  <section>
+    <span class="eyebrow">Step 4 &middot; The live record</span>
+    <h2>{VERDICTS[r["verdict"]]}</h2>
+    <div class="prose">
+      <p>
+        Everything above looks back at old months. This does not. Every evening
+        since August 2026 the forecast has been published here before the month
+        it describes, and these are the ones whose month is now over.
+      </p>
+      <p>
+        It has won <strong>{r["wins"]} of {n}</strong> separate months against
+        the formula the industry uses.{ahead} The rules were written down
+        before any of these were scored.
+      </p>
+    </div>
+    <div class="panel">
+      <div class="scroller">
+        <table>
+          <thead>
+            <tr><th>Published</th><th>Month ended</th><th>Stocks</th><th>Typical miss</th>
+            <th>Standard method</th><th>Difference</th></tr>
+          </thead>
+          <tbody>{rows}</tbody>
+        </table>
+      </div>
+      <div class="legend"><span>A miss is in points of yearly volatility. Only
+      months that do not overlap are listed; {r["scored_days"]} evenings have been scored in all.</span></div>
+    </div>
+  </section>
+"""
+
+
 def main() -> None:
     d = DATA
+    record = track_section(json.loads(TRACK.read_text()) if TRACK.exists() else None)
+    first = 5 if record else 4
     metric_rows = []
     best = min(m["rmse"] for m in d["metrics"])
     for m in d["metrics"]:
@@ -675,6 +749,11 @@ def main() -> None:
 
     sig, reg = d["significance"], d["regime"]
     html = (HTML
+            .replace("__TRACK_SECTION__", record)
+            .replace("__N_CANNOT__", str(first))
+            .replace("__N_NOW__", str(first + 1))
+            .replace("__N_USE__", str(first + 2))
+            .replace("__HAR_LINE__", har_line(d["improvement"].get("vs_har")))
             .replace("__AS_OF__", d["as_of"])
             .replace("__STOCKS__", f'{d["stocks_modelled"]:,}')
             .replace("__SESSIONS__", f'{d["sessions"]:,}')

@@ -2,15 +2,15 @@
 
 Usage:
     python scripts/daily_update.py              # normal daily run
-    python scripts/daily_update.py --retrain     # refit the model as well
     python scripts/daily_update.py --check-only  # freshness check, no work
 
 Designed to be run unattended, which changes the priorities from the research
 scripts:
 
 * it fetches only sessions newer than the stored panel;
-* it loads a persisted model rather than refitting, so the published numbers
-  do not drift every run and the job finishes in seconds rather than minutes;
+* it refits the model every night on the same fixed share of history (the first
+  85% of dates), so the published back-test moves a little from run to run;
+* it logs the night's forecast and scores the ones whose 21 sessions are over;
 * it exits non-zero on stale data instead of publishing it.
 
 That last point is the one that matters. A page showing last month's forecast
@@ -27,7 +27,7 @@ import sys
 
 import pandas as pd
 
-from nsefactor import pipeline
+from nsefactor import pipeline, track
 from nsefactor.config import DATA_DIR
 
 logging.basicConfig(
@@ -37,16 +37,11 @@ logging.basicConfig(
 )
 log = logging.getLogger("daily")
 
-# Refit roughly monthly. Volatility dynamics do not turn over faster than that,
-# and refitting on the daily path would slide the chronological split forward
-# every run, moving the headline figures for no real reason.
-RETRAIN_AFTER_DAYS = 30
 
-
-def run(script: str) -> None:
+def run(script: str, *args: str) -> None:
     log.info("running %s", script)
     result = subprocess.run(
-        [sys.executable, f"scripts/{script}"],
+        [sys.executable, f"scripts/{script}", *args],
         capture_output=True,
         text=True,
     )
@@ -60,8 +55,6 @@ def run(script: str) -> None:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--retrain", action="store_true",
-                    help="refit the volatility model regardless of its age")
     ap.add_argument("--check-only", action="store_true",
                     help="report freshness and exit without fetching")
     ap.add_argument("--max-age-days", type=int, default=5,
@@ -95,21 +88,15 @@ def main() -> int:
         log.error("%s", exc)
         return 1
 
-    if result.sessions_added == 0:
+    # Asking only "did this run add a session?" lost 13 days: another job sharing the cache had already added
+    # them, so nothing was new here and no forecast was published.
+    if result.sessions_added == 0 and track.is_logged(result.latest_session):
         log.info("no new sessions; nothing to rebuild")
         return 0
 
-    # ---- 2. Model --------------------------------------------------------
-    _, meta = pipeline.load_model()
-    age = pipeline.model_age_days(meta)
-    if args.retrain or age is None or age > RETRAIN_AFTER_DAYS:
-        why = "forced" if args.retrain else ("absent" if age is None else f"{age:.0f} days old")
-        log.info("model refit needed (%s)", why)
-    else:
-        log.info("model is %.0f days old; reusing", age)
-
-    # ---- 3. Forecasts and page ------------------------------------------
+    # ---- 2. Model, forecasts, record and page ----------------------------
     run("vol_demo.py")
+    run("score_track.py", "--log")
     run("build_demo_page.py")
 
     page = DATA_DIR.parent / "demo" / "index.html"

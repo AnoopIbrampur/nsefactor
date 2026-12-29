@@ -7,52 +7,90 @@ answers.
 ranking. The answer, out of sample, is that a Nifty 500 index fund beats it.
 Reported in full below rather than tuned away.
 
-**How volatile will each stock be next month?** This one works. Gradient
-boosting on a log-volatility-ratio target beats RiskMetrics EWMA by 11.5% on
-RMSE, naive persistence by 18.4%, and GARCH(1,1) by 27.3% — significant when
-clustered by date (16/19 months, p = 0.0003). But the edge is entirely mean
-reversion: it predicts elevated volatility subsiding, not volatility spiking.
+**How volatile will each stock be next month?** This one works, and it has held
+up on forecasts published before the month happened. Since August 2026 a nightly
+job has committed the forecast in public. In the four separate months scored so
+far it beat RiskMetrics EWMA every time, by 16.0% on average. Four months is
+encouraging, not proof. Most of that edge is one simple fact, that volatility
+drifts back to normal: a regression with four numbers gets nearly as far.
 
 The through-line is the useful part: at these horizons *returns* are close to
 noise while *risk* is forecastable. The same thing was true of hourly crypto,
 where this repo's author found the price task a three-way tie with persistence
 and the volatility task an 8–14% win.
 
-> **Numbers below predate the ISIN-bridging fix.** 368 companies had their
-> price history split in two by an ISIN change (usually a face-value split), so
-> momentum was null or truncated for those names. The tables in both result
-> sections were produced before that was found and are not yet regenerated.
->
-> This matters, and not hypothetically: on the buggy data, risk-weighted
-> 60-name construction appeared to beat the equal-weighted 20-name book on
-> Sharpe (0.47 vs 0.39). After the fix it is the reverse — 0.28 vs 0.43. The
-> headline conclusions are unchanged (volatility is forecastable, the factor
-> ranking loses to a Nifty 500 index fund), but the individual figures will
-> move. Regenerate with `python scripts/vol_model.py` and
-> `python scripts/backtest.py`.
+> **Some tables below predate the ISIN-bridging fix**: the GARCH comparison in
+> Result 1 and everything in Results 2 and 3. 368 companies had their price
+> history split in two by an ISIN change (usually a face-value split), so
+> momentum was null or truncated for those names. On the buggy data,
+> risk-weighted 60-name construction appeared to beat the equal-weighted 20-name
+> book on Sharpe (0.47 vs 0.39). After the fix it is the reverse, 0.28 vs 0.43.
+> The conclusions are unchanged but those individual figures will move.
 
 ---
 
 ## Result 1: volatility forecasting (works)
 
-21-day-ahead realised volatility, chronological 70/15/15 split, evaluated on
-**non-overlapping** forward windows in 2024-12 → 2026-07.
+### The live record
+
+Every weekday evening the job commits a forecast for about 500 stocks, before the
+21 sessions it describes. The rules for scoring them were
+[written and committed](docs/track-record-protocol.md) before any was scored.
+
+| published | month ended | model | EWMA | better by |
+|---|---|---|---|---|
+| 2026-08-03 | 2026-09-01 | 12.8 | 14.9 | **+14.2%** |
+| 2026-09-01 | 2026-10-01 | 11.0 | 13.6 | **+18.9%** |
+| 2026-10-08 | 2026-11-08 | 12.6 | 14.0 | **+9.7%** |
+| 2026-11-09 | 2026-12-10 | 12.6 | 16.0 | **+21.3%** |
+
+The two middle columns are the typical miss (RMSE), in points of annualised volatility.
+
+- **Better so far: 4 of 4 separate months, +16.0% on average** against EWMA and
+  +22.9% against last month's volatility.
+- Four wins out of four would happen by luck 1 time in 16, so this is not proof.
+  The real test comes at 12 separate months, about August 2027, and needs 10 wins.
+- 65 evenings have been scored and the model won 63 of them, but they overlap
+  almost completely, so that is not 65 tests.
+- 15 sessions in that stretch have no forecast. At least nine were lost to a
+  scheduling bug, now fixed ([details](docs/automation.md)). They were not filled in.
+- The first forecast was committed by hand and the rest by the scheduled job.
+  Counting only the scheduled ones, from 10 August, it still wins 4 of 4, but the
+  weakest month is just +1.5%.
+- When the market got choppier than the forecast assumed, in September and
+  October, it guessed 4 points too low on average. It still beat EWMA.
+
+Every forecast is in [`artifacts/track`](artifacts/track), with the
+[first report](artifacts/track/first_report.json) and
+[all 32,403 scored rows](artifacts/track/first_report_rows.csv).
+
+### The back-test
+
+21-day-ahead realised volatility, chronological 70/15/15 split. The table covers
+all 409 dates from 2024-11-12 to 2026-07-09, which is about 19 separate months.
 
 | | RMSE | MAE | corr | bias |
 |---|---|---|---|---|
-| persistence (trailing 21d vol) | 0.16162 | 0.11209 | 0.448 | +0.003 |
-| EWMA (RiskMetrics, λ=0.94) | 0.14898 | 0.10347 | 0.486 | +0.008 |
-| **gradient boosting** | **0.13184** | **0.09211** | **0.528** | −0.021 |
+| persistence (trailing 21d vol) | 0.1662 | 0.1134 | 0.435 | +0.005 |
+| EWMA (RiskMetrics, λ=0.94) | 0.1531 | 0.1048 | 0.479 | +0.012 |
+| HAR regression (four numbers) | 0.1343 | 0.0939 | 0.506 | −0.003 |
+| **gradient boosting** | **0.1320** | **0.0908** | **0.539** | −0.015 |
 
-**+18.4% vs persistence, +11.5% vs EWMA.**
+Average improvement per date. The intervals resample blocks of 21 sessions,
+because neighbouring dates share most of their outcome:
 
-Significance is computed per date, not per row. 9,531 stock-months is not 9,531
-independent observations — stocks move together, so the effective sample is
-closer to the 19 evaluation dates:
+| | improvement | 95% interval |
+|---|---|---|
+| gradient boosting vs EWMA | **+15.1%** | 11.4 to 17.9 |
+| HAR vs EWMA | +13.2% | 10.2 to 15.6 |
+| **gradient boosting vs HAR** | **+2.3%** | 0.8 to 3.5 |
 
-- beats EWMA on **16 of 19** months
-- sign test p = 0.0022, paired t-test t = −4.45, p = **0.00031**
-- mean per-date improvement 13.3%, worst month −13.9%, best +30.6%
+**The last row is the one to look at.** HAR is a straight-line fit on the 5, 21
+and 63-day volatility, and it was missing from this comparison until December
+2026. It gets most of the improvement by itself. Boosting does add something, but
+it is small. In the live record the gap is the same size, +2.3% across all 65
+evenings, though HAR was worked out afterwards there and is saved nightly only
+from now on. Reproduce with `python scripts/compare_har.py`.
 
 ### Against GARCH(1,1)
 
@@ -77,15 +115,15 @@ reporting rather than quietly dropping the baseline that lost.
 
 The edge is mean reversion, and it is concentrated where it is least needed:
 
-| | months | mean improvement |
-|---|---|---|
-| volatility **fell** month-over-month | 13 | **+18.3%** |
-| volatility **rose** month-over-month | 6 | **+2.3%** |
+| back-test dates | number | vs EWMA | vs HAR |
+|---|---|---|---|
+| volatility **fell** | 293 | **+18.5%** | +3.3% |
+| volatility **rose** | 116 | **+6.5%** | −0.1% |
 
-Correlation between month-over-month vol change and model improvement is
-**−0.63 (p = 0.004)**. The model is good at knowing when elevated volatility
-will subside and adds almost nothing when volatility jumps — which is exactly
-when a risk forecast matters most.
+Correlation between the change in volatility and the improvement over EWMA is
+**−0.59**. The model is good at knowing when elevated volatility will subside. When
+volatility rises it adds nothing over the four-number regression, and that is
+exactly when a risk forecast matters most.
 
 So this is a **position-sizing tool, not a crash warning system.** Worth being
 blunt about, because the failure mode of a risk model that quietly stops
@@ -350,7 +388,8 @@ python scripts/fetch.py 2015-01-01     # ~2,900 sessions, cached to disk
 python scripts/validate.py             # data-quality report
 python scripts/vol_model.py            # volatility forecast vs baselines
 python scripts/backtest.py             # factor ranking vs index
-pytest -q                              # 62 tests
+python scripts/compare_har.py          # does boosting beat a simple regression?
+pytest -q
 ```
 
 ## Layout
@@ -363,6 +402,8 @@ src/nsefactor/
   universe.py     point-in-time liquidity-ranked universe
   benchmark.py    NSE index levels + total-return approximation
   volatility.py   vol estimators, features, log-ratio target, baselines
+  volmodel.py     the nightly model: universe, split, fit
+  track.py        log of published forecasts, and their scores
   factors.py      cross-sectional price factors
   backtest.py     walk-forward engine with costs and rank buffering
   metrics.py      CAGR, Sharpe, drawdown, monthly alignment
@@ -371,6 +412,8 @@ scripts/
   fetch.py        build the panel
   validate.py     coverage, corporate actions, universe churn
   vol_model.py    volatility forecast vs persistence / EWMA / GARCH
+  compare_har.py  boosted model vs a four-number regression
+  score_track.py  score the published forecasts
   backtest.py     factor ranking vs index, train/test split
 tests/
   test_data.py        causality, adjustment, calendar invariants
@@ -384,7 +427,7 @@ The volatility model works and the factor model does not, so the roadmap
 follows the volatility result.
 
 1. **Spike detection is the real gap.** The model's edge vanishes when
-   volatility rises (+1.8% vs +18.3%), and that is the regime a risk tool is
+   volatility rises (nothing over HAR), and that is the regime a risk tool is
    for. Jump-robust estimators (bipower variation), implied volatility from the
    NIFTY options chain, and asymmetric targets that separate upside from
    downside realised vol are the candidates. Whether any of them help is an
@@ -393,9 +436,8 @@ follows the volatility result.
    for: inverse-volatility weights on a paper portfolio, benchmarked against
    equal weighting. This is where the forecast either earns its keep or does
    not, and it is a fairer test than RMSE.
-3. **Forward test.** Publish the monthly forecast and score it as the months
-   arrive, so the repo eventually reports genuine out-of-sample results rather
-   than a held-out split.
+3. **Finish the forward test.** It is running and scored every night. The
+   decision comes at 12 separate months, about August 2027.
 
 For the factor side, the known gap is **fundamentals**. With daily bars alone
 there is no size, value, or quality factor, because the bhavcopy carries no
