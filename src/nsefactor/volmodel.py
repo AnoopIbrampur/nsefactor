@@ -13,7 +13,7 @@ import numpy as np
 import pandas as pd
 from sklearn.ensemble import HistGradientBoostingRegressor
 
-from nsefactor import backtest, universe, volatility as vol
+from nsefactor import adjust, backtest, universe, volatility as vol
 from nsefactor.config import DEFAULT_CONFIG, Config
 
 HORIZON = 21
@@ -103,3 +103,25 @@ def finished(rows: pd.DataFrame, days: pd.DatetimeIndex) -> np.ndarray:
     end of the data, where it scores a forecast against ten days as if they were twenty-one.
     """
     return rows["date"].to_numpy() <= np.datetime64(days[-1 - HORIZON])
+
+
+def har_as_of(panel: pd.DataFrame, dates: list[pd.Timestamp]) -> pd.DataFrame:
+    """HAR for days when it was not saved yet, in percent, using only what was known on each date.
+
+    Features look backwards, so one table serves every date. What changes from night to night is which targets
+    existed, and so where the training period ended, and which stocks had ever been in the universe.
+    """
+    panel = adjust.adjusted_close(adjust.apply_isin_links(panel))
+    days = pd.DatetimeIndex(sorted(panel["date"].unique()))
+    spans = membership(panel)
+    full = dataset(panel, spans)
+    out = []
+    for date in dates:
+        known = full[full["isin"].isin(spans.loc[spans["start"] <= date, "isin"])]
+        # that night the newest usable target was the one with half its window filled
+        newest = days[days.searchsorted(date) - HORIZON // 2]
+        parts = split(known[known["date"] <= newest])
+        coef = vol.fit_har(pd.concat([parts.train, parts.val]))
+        today = known[known["date"] == date]
+        out.append(pd.DataFrame({"as_of": date, "isin": today["isin"], "har": vol.predict_har(coef, today) * 100}))
+    return pd.concat(out, ignore_index=True)
