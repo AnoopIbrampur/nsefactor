@@ -178,7 +178,7 @@ def adjusted_close(panel: pd.DataFrame, cfg: Config = DEFAULT_CONFIG) -> pd.Data
 def adjusted_returns(panel: pd.DataFrame) -> pd.DataFrame:
     """Daily simple returns from the adjusted close, per ISIN."""
     df = panel.sort_values(["isin", "date"]).copy()
-    df["ret"] = df.groupby("isin", sort=False)["adj_close"].pct_change()
+    df["ret"] = df.groupby("isin", sort=False)["adj_close"].pct_change(fill_method=None)
     # Guard against the residual junk that survives adjustment: a return
     # outside +-50% in one session on a liquid name is almost always a data
     # artefact, not a price move.

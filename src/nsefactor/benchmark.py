@@ -127,7 +127,7 @@ def series(index_data: pd.DataFrame, name: str = "Nifty 50") -> pd.DataFrame:
     if one.empty:
         raise KeyError(f"index {name!r} not found; available e.g. {sorted(index_data['index_name'].unique())[:5]}")
     out = one.set_index("date")[["close", "div_yield"]].copy()
-    out["ret"] = out["close"].pct_change()
+    out["ret"] = out["close"].pct_change(fill_method=None)
     return out
 
 

@@ -95,7 +95,7 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add artifacts/site/index.html artifacts/demo/index.html \
-                  artifacts/reports/vol_demo.json
+                  artifacts/reports/vol_demo.json artifacts/track
           if git diff --cached --quiet; then
             echo "Page unchanged; nothing to commit."
           else

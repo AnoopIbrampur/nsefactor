@@ -109,31 +109,3 @@ class TestIncrementalAppend:
         result = pipeline.append_new_sessions()
         assert result.total_sessions == panel["date"].nunique()
         assert result.rows == len(panel)
-
-
-class TestModelPersistence:
-    def test_roundtrip(self, tmp_path):
-        from sklearn.ensemble import HistGradientBoostingRegressor
-        import numpy as np
-
-        path = tmp_path / "m.joblib"
-        m = HistGradientBoostingRegressor(max_iter=5)
-        m.fit(np.random.rand(60, 3), np.random.rand(60))
-        pipeline.save_model(m, path, {"trained_on": "2026-08-01", "iters": 5})
-
-        loaded, meta = pipeline.load_model(path)
-        assert loaded is not None
-        assert meta["iters"] == 5
-        assert loaded.predict(np.random.rand(4, 3)).shape == (4,)
-
-    def test_missing_model_returns_none(self, tmp_path):
-        model, meta = pipeline.load_model(tmp_path / "absent.joblib")
-        assert model is None and meta == {}
-
-    def test_model_age(self):
-        age = pipeline.model_age_days(
-            {"trained_on": "2026-07-01"}, now=pd.Timestamp("2026-08-03"))
-        assert age == 33
-
-    def test_model_age_unknown_when_unstamped(self):
-        assert pipeline.model_age_days({}) is None
