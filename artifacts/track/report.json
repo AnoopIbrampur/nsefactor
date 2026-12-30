@@ -1,9 +1,9 @@
 {
- "through": "2026-12-29",
- "saved_days": 84,
+ "through": "2026-12-30",
+ "saved_days": 85,
  "late_days": 6,
  "scored_days": 66,
- "waiting_days": 12,
+ "waiting_days": 13,
  "verdict": "better so far",
  "wins": 4,
  "mean_gain_ewma": 0.16007984674079812,
