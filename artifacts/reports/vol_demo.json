@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-31",
-  "panel_rows": 4723350,
-  "sessions": 2973,
+  "as_of": "2027-01-01",
+  "panel_rows": 4725810,
+  "sessions": 2974,
   "stocks_modelled": 500,
   "train_rows": 1729538,
   "best_iter": 173,
   "split": {
-    "train_end": "2023-06-14",
+    "train_end": "2023-06-15",
     "val_end": "2025-03-13",
     "test_end": "2026-11-27"
   },
@@ -23,58 +23,58 @@
     },
     {
       "model": "HAR regression",
-      "rmse": 0.14577,
+      "rmse": 0.14576,
       "corr": 0.465
     },
     {
       "model": "gradient boosting",
-      "rmse": 0.14086,
-      "corr": 0.521
+      "rmse": 0.14088,
+      "corr": 0.52
     }
   ],
   "improvement": {
     "vs_persistence": 20.5,
-    "vs_ewma": 13.3,
+    "vs_ewma": 13.2,
     "vs_har": 3.4
   },
   "significance": {
     "wins": 21,
     "months": 21,
     "sign_p": 0.0,
-    "t_stat": -11.23,
+    "t_stat": -11.15,
     "t_p": 0.0,
-    "mean_impr": 13.23
+    "mean_impr": 13.22
   },
   "regime": {
-    "corr": -0.629,
-    "corr_p": 0.0022,
+    "corr": -0.621,
+    "corr_p": 0.0026,
     "fell_n": 13,
-    "fell_impr": 15.21,
+    "fell_impr": 15.19,
     "rose_n": 8,
-    "rose_impr": 10.02
+    "rose_impr": 10.03
   },
   "per_date": [
     {
       "date": "2025-03-17",
-      "impr": 5.93,
+      "impr": 6.18,
       "vol_change": 6.6,
       "realized": 45.5
     },
     {
       "date": "2025-04-21",
-      "impr": 16.42,
+      "impr": 16.16,
       "vol_change": -13.0,
       "realized": 40.1
     },
     {
       "date": "2025-05-21",
-      "impr": 23.03,
+      "impr": 23.11,
       "vol_change": -29.9,
       "realized": 30.1
     },
     {
       "date": "2025-06-19",
-      "impr": 12.21,
+      "impr": 12.16,
       "vol_change": -24.4,
       "realized": 26.1
     },
@@ -86,4675 +86,4675 @@
     },
     {
       "date": "2025-08-19",
-      "impr": 19.13,
+      "impr": 18.95,
       "vol_change": -17.1,
       "realized": 26.0
     },
     {
       "date": "2025-09-18",
-      "impr": 10.6,
+      "impr": 10.45,
       "vol_change": -1.8,
       "realized": 27.2
     },
     {
       "date": "2025-10-20",
-      "impr": 14.02,
+      "impr": 14.17,
       "vol_change": -5.0,
       "realized": 26.7
     },
     {
       "date": "2025-11-20",
-      "impr": 12.06,
+      "impr": 11.82,
       "vol_change": -4.2,
       "realized": 27.1
     },
     {
       "date": "2025-12-19",
-      "impr": 12.97,
+      "impr": 13.12,
       "vol_change": 4.1,
       "realized": 29.4
     },
     {
       "date": "2026-01-21",
-      "impr": 8.9,
+      "impr": 8.99,
       "vol_change": 27.9,
       "realized": 40.2
     },
     {
       "date": "2026-02-19",
-      "impr": 3.7,
+      "impr": 3.77,
       "vol_change": 8.6,
       "realized": 40.1
     },
     {
       "date": "2026-03-23",
-      "impr": 4.5,
+      "impr": 3.85,
       "vol_change": 6.1,
       "realized": 45.9
     },
     {
       "date": "2026-04-27",
-      "impr": 13.72,
+      "impr": 14.09,
       "vol_change": -18.5,
       "realized": 36.3
     },
     {
       "date": "2026-05-27",
-      "impr": 11.64,
+      "impr": 11.69,
       "vol_change": -10.6,
       "realized": 34.9
     },
     {
       "date": "2026-06-29",
-      "impr": 19.96,
+      "impr": 19.88,
       "vol_change": -16.1,
       "realized": 30.3
     },
     {
       "date": "2026-07-28",
-      "impr": 13.13,
+      "impr": 13.08,
       "vol_change": -7.6,
       "realized": 30.4
     },
     {
       "date": "2026-08-26",
-      "impr": 15.26,
+      "impr": 15.37,
       "vol_change": -6.4,
       "realized": 29.5
     },
     {
       "date": "2026-09-25",
-      "impr": 15.43,
+      "impr": 15.74,
       "vol_change": 12.8,
       "realized": 35.3
     },
     {
       "date": "2026-10-28",
-      "impr": 12.98,
+      "impr": 12.86,
       "vol_change": 1.4,
       "realized": 36.2
     },
     {
       "date": "2026-11-27",
-      "impr": 16.6,
-      "vol_change": -18.7,
+      "impr": 16.49,
+      "vol_change": -18.8,
       "realized": 28.8
     }
   ],
   "forecasts": [
     {
       "symbol": "CASTROLIND",
-      "price": 191.18,
-      "trailing": 9.6,
-      "ewma": 11.2,
-      "har": 18.5,
-      "forecast": 15.6,
-      "change": 39.0
+      "price": 190.21,
+      "trailing": 8.8,
+      "ewma": 11.1,
+      "har": 18.4,
+      "forecast": 15.7,
+      "change": 41.7
     },
     {
       "symbol": "ONGC",
-      "price": 217.33,
-      "trailing": 14.8,
-      "ewma": 15.9,
-      "har": 23.0,
-      "forecast": 18.2,
-      "change": 14.4
-    },
-    {
-      "symbol": "COALINDIA",
-      "price": 387.0,
-      "trailing": 11.5,
-      "ewma": 14.4,
-      "har": 21.5,
-      "forecast": 18.8,
-      "change": 30.6
-    },
-    {
-      "symbol": "ANANDRATHI",
-      "price": 2490.0,
-      "trailing": 17.9,
-      "ewma": 17.4,
-      "har": 22.1,
-      "forecast": 19.2,
-      "change": 10.7
-    },
-    {
-      "symbol": "LT",
-      "price": 4200.0,
-      "trailing": 13.1,
-      "ewma": 15.7,
-      "har": 22.1,
-      "forecast": 19.3,
-      "change": 23.2
-    },
-    {
-      "symbol": "IRCTC",
-      "price": 431.8,
-      "trailing": 12.7,
+      "price": 216.65,
+      "trailing": 14.5,
       "ewma": 15.5,
-      "har": 22.4,
-      "forecast": 19.9,
-      "change": 28.6
-    },
-    {
-      "symbol": "MRF",
-      "price": 135025.0,
-      "trailing": 12.7,
-      "ewma": 16.5,
-      "har": 21.5,
-      "forecast": 20.0,
-      "change": 21.6
-    },
-    {
-      "symbol": "BAJAJHFL",
-      "price": 77.36,
-      "trailing": 14.8,
-      "ewma": 17.3,
-      "har": 24.2,
-      "forecast": 20.3,
-      "change": 17.2
-    },
-    {
-      "symbol": "CIPLA",
-      "price": 1508.3,
-      "trailing": 29.1,
-      "ewma": 26.5,
-      "har": 25.6,
-      "forecast": 20.3,
-      "change": -23.3
-    },
-    {
-      "symbol": "NTPC",
-      "price": 316.0,
-      "trailing": 17.9,
-      "ewma": 20.2,
-      "har": 25.2,
-      "forecast": 20.8,
-      "change": 3.2
-    },
-    {
-      "symbol": "ICICIBANK",
-      "price": 1623.8,
-      "trailing": 15.5,
-      "ewma": 23.5,
-      "har": 27.1,
-      "forecast": 21.4,
-      "change": -8.8
-    },
-    {
-      "symbol": "IOC",
-      "price": 147.3,
-      "trailing": 17.6,
-      "ewma": 19.1,
-      "har": 23.6,
-      "forecast": 21.4,
-      "change": 12.2
-    },
-    {
-      "symbol": "AJANTPHARM",
-      "price": 3324.6,
-      "trailing": 16.3,
-      "ewma": 17.6,
-      "har": 24.7,
-      "forecast": 21.7,
-      "change": 22.9
-    },
-    {
-      "symbol": "ICICIAMC",
-      "price": 2967.5,
-      "trailing": 14.4,
-      "ewma": 17.9,
-      "har": 25.0,
-      "forecast": 21.8,
-      "change": 21.4
-    },
-    {
-      "symbol": "SBILIFE",
-      "price": 1725.0,
-      "trailing": 15.4,
-      "ewma": 17.3,
-      "har": 22.2,
-      "forecast": 21.9,
-      "change": 26.7
-    },
-    {
-      "symbol": "TATAPOWER",
-      "price": 321.0,
-      "trailing": 17.8,
-      "ewma": 21.1,
-      "har": 26.4,
-      "forecast": 21.9,
-      "change": 3.9
-    },
-    {
-      "symbol": "ALKEM",
-      "price": 5304.5,
-      "trailing": 19.1,
-      "ewma": 21.5,
-      "har": 25.0,
-      "forecast": 22.0,
-      "change": 2.3
-    },
-    {
-      "symbol": "JSWSTEEL",
-      "price": 1307.1,
-      "trailing": 22.4,
-      "ewma": 22.0,
-      "har": 28.8,
-      "forecast": 22.1,
-      "change": 0.4
-    },
-    {
-      "symbol": "ASIANPAINT",
-      "price": 2451.1,
-      "trailing": 18.3,
-      "ewma": 20.8,
-      "har": 25.8,
-      "forecast": 22.4,
-      "change": 8.0
-    },
-    {
-      "symbol": "POWERGRID",
-      "price": 272.9,
-      "trailing": 20.6,
-      "ewma": 22.4,
-      "har": 27.0,
-      "forecast": 22.5,
-      "change": 0.2
-    },
-    {
-      "symbol": "BPCL",
-      "price": 295.0,
-      "trailing": 21.4,
-      "ewma": 20.7,
-      "har": 26.3,
-      "forecast": 22.5,
-      "change": 8.4
-    },
-    {
-      "symbol": "ITC",
-      "price": 296.3,
-      "trailing": 18.6,
-      "ewma": 20.6,
-      "har": 27.7,
-      "forecast": 22.5,
-      "change": 9.2
-    },
-    {
-      "symbol": "APOLLOHOSP",
-      "price": 9618.0,
-      "trailing": 17.4,
-      "ewma": 21.1,
-      "har": 28.6,
-      "forecast": 22.6,
-      "change": 7.0
-    },
-    {
-      "symbol": "HDFCBANK",
-      "price": 847.9,
-      "trailing": 15.3,
-      "ewma": 21.1,
-      "har": 26.4,
-      "forecast": 22.6,
-      "change": 7.1
-    },
-    {
-      "symbol": "BHARTIARTL",
-      "price": 1962.0,
-      "trailing": 16.3,
-      "ewma": 19.8,
-      "har": 25.7,
-      "forecast": 22.8,
-      "change": 15.1
-    },
-    {
-      "symbol": "TORNTPHARM",
-      "price": 5185.0,
-      "trailing": 19.6,
-      "ewma": 20.2,
-      "har": 23.6,
-      "forecast": 22.8,
-      "change": 13.0
-    },
-    {
-      "symbol": "OIL",
-      "price": 427.9,
-      "trailing": 19.9,
-      "ewma": 20.6,
-      "har": 24.4,
-      "forecast": 22.8,
-      "change": 11.0
-    },
-    {
-      "symbol": "LICI",
-      "price": 390.25,
-      "trailing": 18.8,
-      "ewma": 21.0,
-      "har": 25.6,
-      "forecast": 22.9,
-      "change": 9.0
-    },
-    {
-      "symbol": "AXISBANK",
-      "price": 1401.7,
-      "trailing": 18.7,
-      "ewma": 21.3,
-      "har": 24.8,
-      "forecast": 22.9,
-      "change": 7.7
-    },
-    {
-      "symbol": "TITAN",
-      "price": 4721.0,
-      "trailing": 21.9,
-      "ewma": 21.7,
-      "har": 27.0,
-      "forecast": 22.9,
-      "change": 5.7
-    },
-    {
-      "symbol": "NHPC",
-      "price": 77.5,
-      "trailing": 18.6,
-      "ewma": 22.5,
-      "har": 27.7,
-      "forecast": 23.0,
-      "change": 1.9
-    },
-    {
-      "symbol": "EICHERMOT",
-      "price": 8485.5,
-      "trailing": 12.9,
-      "ewma": 18.6,
-      "har": 25.2,
-      "forecast": 23.0,
-      "change": 24.0
-    },
-    {
-      "symbol": "RELIANCE",
-      "price": 1231.0,
-      "trailing": 16.1,
-      "ewma": 20.9,
-      "har": 27.6,
-      "forecast": 23.1,
-      "change": 10.7
-    },
-    {
-      "symbol": "BEL",
-      "price": 406.3,
-      "trailing": 22.6,
-      "ewma": 23.3,
-      "har": 27.3,
-      "forecast": 23.2,
-      "change": -0.6
-    },
-    {
-      "symbol": "NMDC",
-      "price": 63.79,
-      "trailing": 18.5,
-      "ewma": 22.4,
-      "har": 26.6,
-      "forecast": 23.2,
-      "change": 3.7
-    },
-    {
-      "symbol": "NESTLEIND",
-      "price": 1283.8,
-      "trailing": 14.1,
-      "ewma": 20.0,
-      "har": 27.2,
-      "forecast": 23.2,
-      "change": 16.1
-    },
-    {
-      "symbol": "KOTAKBANK",
-      "price": 521.7,
-      "trailing": 20.9,
-      "ewma": 22.9,
-      "har": 27.2,
-      "forecast": 23.3,
-      "change": 1.8
-    },
-    {
-      "symbol": "HINDPETRO",
-      "price": 396.0,
-      "trailing": 18.7,
-      "ewma": 19.9,
-      "har": 25.0,
-      "forecast": 23.4,
-      "change": 17.2
-    },
-    {
-      "symbol": "PIDILITIND",
-      "price": 1589.1,
-      "trailing": 19.5,
-      "ewma": 21.0,
-      "har": 26.3,
-      "forecast": 23.4,
-      "change": 11.5
-    },
-    {
-      "symbol": "JINDALSTEL",
-      "price": 1093.0,
-      "trailing": 21.6,
-      "ewma": 21.1,
-      "har": 27.6,
-      "forecast": 23.4,
-      "change": 11.1
-    },
-    {
-      "symbol": "SUNPHARMA",
-      "price": 2136.0,
-      "trailing": 28.4,
-      "ewma": 28.8,
-      "har": 28.6,
-      "forecast": 23.5,
-      "change": -18.5
-    },
-    {
-      "symbol": "TATACAP",
-      "price": 343.85,
-      "trailing": 12.7,
-      "ewma": 18.1,
-      "har": 24.6,
-      "forecast": 23.5,
-      "change": 29.4
-    },
-    {
-      "symbol": "AUROPHARMA",
-      "price": 1922.6,
-      "trailing": 20.3,
-      "ewma": 21.2,
-      "har": 26.3,
-      "forecast": 23.6,
-      "change": 11.1
-    },
-    {
-      "symbol": "GRASIM",
-      "price": 3120.2,
-      "trailing": 19.7,
-      "ewma": 22.1,
-      "har": 26.7,
-      "forecast": 23.6,
-      "change": 7.0
-    },
-    {
-      "symbol": "KAJARIACER",
-      "price": 1091.9,
-      "trailing": 18.6,
-      "ewma": 19.5,
-      "har": 25.5,
-      "forecast": 23.7,
-      "change": 21.3
-    },
-    {
-      "symbol": "SBIN",
-      "price": 1083.0,
-      "trailing": 23.5,
-      "ewma": 24.9,
-      "har": 27.1,
-      "forecast": 23.8,
-      "change": -4.3
-    },
-    {
-      "symbol": "INDUSTOWER",
-      "price": 358.1,
-      "trailing": 18.9,
-      "ewma": 20.4,
-      "har": 25.6,
-      "forecast": 24.0,
+      "har": 22.7,
+      "forecast": 18.2,
       "change": 17.4
     },
     {
-      "symbol": "ADANIPORTS",
-      "price": 1858.0,
-      "trailing": 15.8,
-      "ewma": 18.7,
-      "har": 26.5,
-      "forecast": 24.0,
-      "change": 28.1
+      "symbol": "LT",
+      "price": 4193.5,
+      "trailing": 13.0,
+      "ewma": 15.2,
+      "har": 21.2,
+      "forecast": 18.7,
+      "change": 22.9
     },
     {
-      "symbol": "MARICO",
-      "price": 937.05,
-      "trailing": 22.1,
-      "ewma": 24.9,
-      "har": 29.5,
-      "forecast": 24.1,
-      "change": -3.1
+      "symbol": "COALINDIA",
+      "price": 390.0,
+      "trailing": 11.8,
+      "ewma": 14.3,
+      "har": 21.7,
+      "forecast": 18.8,
+      "change": 31.7
     },
     {
-      "symbol": "HINDUNILVR",
-      "price": 2122.0,
-      "trailing": 19.3,
-      "ewma": 23.7,
-      "har": 27.9,
-      "forecast": 24.2,
-      "change": 2.1
+      "symbol": "ANANDRATHI",
+      "price": 2475.0,
+      "trailing": 17.8,
+      "ewma": 17.0,
+      "har": 22.0,
+      "forecast": 18.9,
+      "change": 11.1
     },
     {
-      "symbol": "DLF",
-      "price": 788.15,
-      "trailing": 19.7,
-      "ewma": 20.3,
-      "har": 26.5,
-      "forecast": 24.2,
-      "change": 19.4
+      "symbol": "BAJAJHFL",
+      "price": 77.07,
+      "trailing": 14.7,
+      "ewma": 16.8,
+      "har": 23.6,
+      "forecast": 19.8,
+      "change": 17.7
     },
     {
-      "symbol": "HINDALCO",
-      "price": 908.95,
-      "trailing": 24.1,
-      "ewma": 26.9,
-      "har": 29.3,
-      "forecast": 24.3,
-      "change": -9.7
+      "symbol": "MRF",
+      "price": 134870.0,
+      "trailing": 11.0,
+      "ewma": 16.0,
+      "har": 21.2,
+      "forecast": 20.3,
+      "change": 27.3
     },
     {
-      "symbol": "LALPATHLAB",
-      "price": 1980.2,
-      "trailing": 15.6,
-      "ewma": 18.2,
-      "har": 24.3,
-      "forecast": 24.4,
-      "change": 34.3
+      "symbol": "NTPC",
+      "price": 315.9,
+      "trailing": 17.8,
+      "ewma": 19.6,
+      "har": 25.1,
+      "forecast": 20.5,
+      "change": 4.9
     },
     {
-      "symbol": "PETRONET",
-      "price": 336.95,
-      "trailing": 30.6,
-      "ewma": 28.4,
-      "har": 30.2,
-      "forecast": 24.5,
-      "change": -13.8
+      "symbol": "IRCTC",
+      "price": 426.95,
+      "trailing": 11.1,
+      "ewma": 15.6,
+      "har": 22.1,
+      "forecast": 20.7,
+      "change": 32.3
     },
     {
-      "symbol": "ARE&M",
-      "price": 697.65,
-      "trailing": 14.3,
-      "ewma": 18.4,
-      "har": 24.9,
-      "forecast": 24.5,
-      "change": 33.4
+      "symbol": "CIPLA",
+      "price": 1482.1,
+      "trailing": 29.3,
+      "ewma": 26.6,
+      "har": 25.4,
+      "forecast": 20.7,
+      "change": -22.3
     },
     {
-      "symbol": "INDIGO",
-      "price": 5385.0,
-      "trailing": 22.5,
-      "ewma": 23.5,
-      "har": 28.9,
-      "forecast": 24.5,
-      "change": 4.1
+      "symbol": "ICICIAMC",
+      "price": 2971.8,
+      "trailing": 13.7,
+      "ewma": 17.4,
+      "har": 24.5,
+      "forecast": 21.0,
+      "change": 21.0
     },
     {
-      "symbol": "ULTRACEMCO",
-      "price": 11590.0,
-      "trailing": 24.3,
-      "ewma": 25.7,
-      "har": 28.9,
-      "forecast": 24.5,
-      "change": -4.7
-    },
-    {
-      "symbol": "BAJAJFINSV",
-      "price": 1822.7,
-      "trailing": 17.4,
-      "ewma": 18.7,
-      "har": 23.1,
-      "forecast": 24.6,
-      "change": 31.4
-    },
-    {
-      "symbol": "LUPIN",
-      "price": 2114.2,
-      "trailing": 30.2,
-      "ewma": 29.4,
-      "har": 28.7,
-      "forecast": 24.7,
-      "change": -15.9
-    },
-    {
-      "symbol": "DRREDDY",
-      "price": 1314.8,
-      "trailing": 31.9,
-      "ewma": 27.6,
-      "har": 29.8,
-      "forecast": 24.7,
-      "change": -10.4
-    },
-    {
-      "symbol": "JIOFIN",
-      "price": 199.89,
-      "trailing": 17.0,
-      "ewma": 21.1,
-      "har": 26.1,
-      "forecast": 24.8,
-      "change": 17.2
-    },
-    {
-      "symbol": "GAIL",
-      "price": 182.26,
-      "trailing": 31.9,
-      "ewma": 28.9,
-      "har": 30.2,
-      "forecast": 24.8,
-      "change": -14.3
-    },
-    {
-      "symbol": "IDBI",
-      "price": 70.91,
-      "trailing": 14.4,
-      "ewma": 19.8,
-      "har": 29.3,
-      "forecast": 24.8,
-      "change": 24.8
-    },
-    {
-      "symbol": "AWL",
-      "price": 153.73,
-      "trailing": 15.2,
-      "ewma": 19.5,
-      "har": 26.6,
-      "forecast": 24.8,
-      "change": 27.7
-    },
-    {
-      "symbol": "DELHIVERY",
-      "price": 464.0,
-      "trailing": 12.7,
-      "ewma": 18.2,
-      "har": 25.2,
-      "forecast": 24.9,
-      "change": 36.3
-    },
-    {
-      "symbol": "MANKIND",
-      "price": 2846.5,
-      "trailing": 18.2,
+      "symbol": "ICICIBANK",
+      "price": 1627.4,
+      "trailing": 15.4,
       "ewma": 22.8,
-      "har": 29.6,
-      "forecast": 24.9,
-      "change": 9.0
+      "har": 27.0,
+      "forecast": 21.2,
+      "change": -6.7
     },
     {
-      "symbol": "PFC",
-      "price": 308.6,
+      "symbol": "APOLLOHOSP",
+      "price": 9628.5,
       "trailing": 17.4,
-      "ewma": 21.6,
-      "har": 25.9,
-      "forecast": 25.0,
-      "change": 15.7
+      "ewma": 20.4,
+      "har": 27.3,
+      "forecast": 21.7,
+      "change": 6.1
     },
     {
-      "symbol": "JSL",
-      "price": 699.25,
-      "trailing": 23.2,
-      "ewma": 24.0,
-      "har": 28.7,
-      "forecast": 25.1,
+      "symbol": "JSWSTEEL",
+      "price": 1296.7,
+      "trailing": 22.4,
+      "ewma": 21.6,
+      "har": 28.8,
+      "forecast": 21.8,
+      "change": 0.9
+    },
+    {
+      "symbol": "IOC",
+      "price": 144.71,
+      "trailing": 17.6,
+      "ewma": 19.7,
+      "har": 25.2,
+      "forecast": 21.9,
+      "change": 10.8
+    },
+    {
+      "symbol": "TATAPOWER",
+      "price": 324.75,
+      "trailing": 18.0,
+      "ewma": 21.0,
+      "har": 26.5,
+      "forecast": 22.0,
+      "change": 5.0
+    },
+    {
+      "symbol": "ALKEM",
+      "price": 5275.0,
+      "trailing": 18.8,
+      "ewma": 20.9,
+      "har": 24.8,
+      "forecast": 22.0,
+      "change": 5.3
+    },
+    {
+      "symbol": "HDFCBANK",
+      "price": 842.5,
+      "trailing": 15.0,
+      "ewma": 20.6,
+      "har": 26.2,
+      "forecast": 22.1,
+      "change": 7.6
+    },
+    {
+      "symbol": "LICI",
+      "price": 390.9,
+      "trailing": 18.6,
+      "ewma": 20.4,
+      "har": 25.5,
+      "forecast": 22.2,
+      "change": 8.9
+    },
+    {
+      "symbol": "AJANTPHARM",
+      "price": 3265.4,
+      "trailing": 17.4,
+      "ewma": 18.4,
+      "har": 25.3,
+      "forecast": 22.2,
+      "change": 20.5
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "price": 2451.0,
+      "trailing": 18.3,
+      "ewma": 20.1,
+      "har": 25.5,
+      "forecast": 22.3,
+      "change": 10.6
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "price": 1963.1,
+      "trailing": 14.7,
+      "ewma": 19.2,
+      "har": 21.9,
+      "forecast": 22.3,
+      "change": 16.4
+    },
+    {
+      "symbol": "ITC",
+      "price": 297.25,
+      "trailing": 18.0,
+      "ewma": 20.0,
+      "har": 26.9,
+      "forecast": 22.4,
+      "change": 11.7
+    },
+    {
+      "symbol": "POWERGRID",
+      "price": 272.25,
+      "trailing": 19.2,
+      "ewma": 21.8,
+      "har": 26.8,
+      "forecast": 22.5,
+      "change": 3.2
+    },
+    {
+      "symbol": "BEL",
+      "price": 404.75,
+      "trailing": 22.6,
+      "ewma": 22.7,
+      "har": 27.0,
+      "forecast": 22.6,
+      "change": -0.4
+    },
+    {
+      "symbol": "TORNTPHARM",
+      "price": 5130.0,
+      "trailing": 20.0,
+      "ewma": 20.0,
+      "har": 23.8,
+      "forecast": 22.7,
+      "change": 13.3
+    },
+    {
+      "symbol": "BPCL",
+      "price": 288.8,
+      "trailing": 18.2,
+      "ewma": 21.7,
+      "har": 27.1,
+      "forecast": 22.7,
       "change": 4.6
     },
     {
-      "symbol": "CESC",
-      "price": 122.95,
-      "trailing": 19.5,
-      "ewma": 21.4,
-      "har": 27.2,
-      "forecast": 25.1,
-      "change": 17.3
+      "symbol": "NESTLEIND",
+      "price": 1310.0,
+      "trailing": 15.2,
+      "ewma": 21.0,
+      "har": 28.1,
+      "forecast": 22.8,
+      "change": 8.6
     },
     {
-      "symbol": "TATASTEEL",
-      "price": 156.8,
-      "trailing": 14.7,
-      "ewma": 24.2,
-      "har": 28.1,
-      "forecast": 25.2,
+      "symbol": "RELIANCE",
+      "price": 1230.7,
+      "trailing": 15.8,
+      "ewma": 20.2,
+      "har": 27.4,
+      "forecast": 22.8,
+      "change": 12.6
+    },
+    {
+      "symbol": "TATACAP",
+      "price": 342.65,
+      "trailing": 12.7,
+      "ewma": 17.6,
+      "har": 24.9,
+      "forecast": 22.8,
+      "change": 29.3
+    },
+    {
+      "symbol": "NHPC",
+      "price": 76.73,
+      "trailing": 17.1,
+      "ewma": 22.2,
+      "har": 27.5,
+      "forecast": 22.8,
+      "change": 2.7
+    },
+    {
+      "symbol": "AXISBANK",
+      "price": 1423.2,
+      "trailing": 19.4,
+      "ewma": 21.5,
+      "har": 25.9,
+      "forecast": 22.8,
+      "change": 6.4
+    },
+    {
+      "symbol": "NMDC",
+      "price": 63.23,
+      "trailing": 18.6,
+      "ewma": 22.0,
+      "har": 26.7,
+      "forecast": 22.9,
       "change": 4.2
     },
     {
-      "symbol": "HINDZINC",
-      "price": 527.5,
-      "trailing": 22.8,
+      "symbol": "SBIN",
+      "price": 1070.0,
+      "trailing": 23.7,
       "ewma": 24.6,
-      "har": 29.0,
-      "forecast": 25.2,
-      "change": 2.4
-    },
-    {
-      "symbol": "RECLTD",
-      "price": 277.5,
-      "trailing": 16.5,
-      "ewma": 21.7,
-      "har": 26.9,
-      "forecast": 25.3,
-      "change": 16.6
-    },
-    {
-      "symbol": "NATCOPHARM",
-      "price": 872.1,
-      "trailing": 33.9,
-      "ewma": 30.2,
-      "har": 28.0,
-      "forecast": 25.3,
-      "change": -16.2
-    },
-    {
-      "symbol": "SHREECEM",
-      "price": 22000.0,
-      "trailing": 20.0,
-      "ewma": 23.5,
-      "har": 26.5,
-      "forecast": 25.3,
-      "change": 7.9
-    },
-    {
-      "symbol": "IEX",
-      "price": 105.91,
-      "trailing": 21.4,
-      "ewma": 23.1,
-      "har": 28.5,
-      "forecast": 25.3,
-      "change": 9.6
-    },
-    {
-      "symbol": "DMART",
-      "price": 3480.0,
-      "trailing": 21.8,
-      "ewma": 24.5,
-      "har": 29.7,
-      "forecast": 25.4,
-      "change": 3.5
-    },
-    {
-      "symbol": "ICICIGI",
-      "price": 1733.3,
-      "trailing": 20.0,
-      "ewma": 21.9,
       "har": 27.4,
-      "forecast": 25.4,
+      "forecast": 23.0,
+      "change": -6.5
+    },
+    {
+      "symbol": "JINDALSTEL",
+      "price": 1084.0,
+      "trailing": 21.6,
+      "ewma": 20.7,
+      "har": 27.7,
+      "forecast": 23.1,
+      "change": 11.5
+    },
+    {
+      "symbol": "OIL",
+      "price": 417.6,
+      "trailing": 21.1,
+      "ewma": 22.0,
+      "har": 25.8,
+      "forecast": 23.1,
+      "change": 5.0
+    },
+    {
+      "symbol": "PIDILITIND",
+      "price": 1585.6,
+      "trailing": 19.5,
+      "ewma": 20.3,
+      "har": 25.9,
+      "forecast": 23.1,
+      "change": 13.7
+    },
+    {
+      "symbol": "AUROPHARMA",
+      "price": 1913.2,
+      "trailing": 19.8,
+      "ewma": 20.7,
+      "har": 26.2,
+      "forecast": 23.1,
+      "change": 12.0
+    },
+    {
+      "symbol": "TITAN",
+      "price": 4750.0,
+      "trailing": 20.3,
+      "ewma": 21.2,
+      "har": 26.5,
+      "forecast": 23.2,
+      "change": 9.4
+    },
+    {
+      "symbol": "INDUSTOWER",
+      "price": 355.3,
+      "trailing": 17.8,
+      "ewma": 20.0,
+      "har": 23.8,
+      "forecast": 23.3,
       "change": 16.1
     },
     {
-      "symbol": "CONCOR",
-      "price": 392.0,
-      "trailing": 18.8,
-      "ewma": 20.3,
-      "har": 25.7,
-      "forecast": 25.5,
-      "change": 25.7
+      "symbol": "HINDALCO",
+      "price": 906.0,
+      "trailing": 23.7,
+      "ewma": 26.1,
+      "har": 29.1,
+      "forecast": 23.4,
+      "change": -10.5
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "price": 519.1,
+      "trailing": 21.0,
+      "ewma": 22.3,
+      "har": 27.0,
+      "forecast": 23.4,
+      "change": 5.2
+    },
+    {
+      "symbol": "LALPATHLAB",
+      "price": 1962.5,
+      "trailing": 15.9,
+      "ewma": 17.9,
+      "har": 24.9,
+      "forecast": 23.4,
+      "change": 30.6
+    },
+    {
+      "symbol": "ARE&M",
+      "price": 699.95,
+      "trailing": 14.3,
+      "ewma": 17.9,
+      "har": 24.8,
+      "forecast": 23.5,
+      "change": 31.3
+    },
+    {
+      "symbol": "GRASIM",
+      "price": 3132.0,
+      "trailing": 19.2,
+      "ewma": 21.5,
+      "har": 26.5,
+      "forecast": 23.6,
+      "change": 9.7
+    },
+    {
+      "symbol": "HINDPETRO",
+      "price": 387.0,
+      "trailing": 16.7,
+      "ewma": 21.3,
+      "har": 28.3,
+      "forecast": 23.7,
+      "change": 11.4
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "price": 2139.0,
+      "trailing": 28.0,
+      "ewma": 27.9,
+      "har": 28.1,
+      "forecast": 23.7,
+      "change": -15.1
+    },
+    {
+      "symbol": "MARICO",
+      "price": 949.5,
+      "trailing": 21.5,
+      "ewma": 24.6,
+      "har": 29.6,
+      "forecast": 23.7,
+      "change": -3.8
+    },
+    {
+      "symbol": "HINDUNILVR",
+      "price": 2134.8,
+      "trailing": 19.0,
+      "ewma": 23.1,
+      "har": 27.3,
+      "forecast": 23.8,
+      "change": 3.1
+    },
+    {
+      "symbol": "BAJAJFINSV",
+      "price": 1804.9,
+      "trailing": 17.0,
+      "ewma": 18.5,
+      "har": 23.8,
+      "forecast": 23.9,
+      "change": 28.8
+    },
+    {
+      "symbol": "ULTRACEMCO",
+      "price": 11529.0,
+      "trailing": 23.9,
+      "ewma": 25.0,
+      "har": 28.8,
+      "forecast": 23.9,
+      "change": -4.5
+    },
+    {
+      "symbol": "ADANIPORTS",
+      "price": 1817.9,
+      "trailing": 15.8,
+      "ewma": 20.0,
+      "har": 26.8,
+      "forecast": 23.9,
+      "change": 19.6
+    },
+    {
+      "symbol": "IDBI",
+      "price": 71.58,
+      "trailing": 15.0,
+      "ewma": 19.6,
+      "har": 29.7,
+      "forecast": 23.9,
+      "change": 22.2
+    },
+    {
+      "symbol": "DLF",
+      "price": 780.0,
+      "trailing": 19.5,
+      "ewma": 20.1,
+      "har": 26.1,
+      "forecast": 24.1,
+      "change": 19.9
+    },
+    {
+      "symbol": "EICHERMOT",
+      "price": 8846.0,
+      "trailing": 18.9,
+      "ewma": 24.4,
+      "har": 28.0,
+      "forecast": 24.1,
+      "change": -1.4
+    },
+    {
+      "symbol": "JIOFIN",
+      "price": 201.34,
+      "trailing": 16.8,
+      "ewma": 20.7,
+      "har": 26.2,
+      "forecast": 24.1,
+      "change": 16.7
+    },
+    {
+      "symbol": "LUPIN",
+      "price": 2111.2,
+      "trailing": 30.1,
+      "ewma": 28.5,
+      "har": 28.5,
+      "forecast": 24.3,
+      "change": -14.8
+    },
+    {
+      "symbol": "MANKIND",
+      "price": 2835.0,
+      "trailing": 17.9,
+      "ewma": 22.2,
+      "har": 29.3,
+      "forecast": 24.4,
+      "change": 9.8
+    },
+    {
+      "symbol": "SBILIFE",
+      "price": 1677.7,
+      "trailing": 16.2,
+      "ewma": 19.9,
+      "har": 24.2,
+      "forecast": 24.5,
+      "change": 23.2
+    },
+    {
+      "symbol": "TATASTEEL",
+      "price": 155.2,
+      "trailing": 14.7,
+      "ewma": 23.8,
+      "har": 28.1,
+      "forecast": 24.6,
+      "change": 3.3
+    },
+    {
+      "symbol": "DRREDDY",
+      "price": 1313.8,
+      "trailing": 31.8,
+      "ewma": 26.8,
+      "har": 29.7,
+      "forecast": 24.6,
+      "change": -8.1
+    },
+    {
+      "symbol": "PFC",
+      "price": 310.5,
+      "trailing": 15.6,
+      "ewma": 21.1,
+      "har": 25.6,
+      "forecast": 24.6,
+      "change": 16.8
+    },
+    {
+      "symbol": "INDIGO",
+      "price": 5300.0,
+      "trailing": 20.6,
+      "ewma": 23.6,
+      "har": 28.2,
+      "forecast": 24.7,
+      "change": 4.6
+    },
+    {
+      "symbol": "HINDZINC",
+      "price": 527.0,
+      "trailing": 22.8,
+      "ewma": 23.9,
+      "har": 29.0,
+      "forecast": 24.8,
+      "change": 3.8
+    },
+    {
+      "symbol": "GAIL",
+      "price": 179.0,
+      "trailing": 32.3,
+      "ewma": 28.9,
+      "har": 30.6,
+      "forecast": 24.8,
+      "change": -13.9
+    },
+    {
+      "symbol": "CESC",
+      "price": 122.94,
+      "trailing": 19.0,
+      "ewma": 20.8,
+      "har": 27.2,
+      "forecast": 24.9,
+      "change": 19.8
+    },
+    {
+      "symbol": "SHREECEM",
+      "price": 22100.0,
+      "trailing": 20.1,
+      "ewma": 22.8,
+      "har": 26.1,
+      "forecast": 24.9,
+      "change": 9.3
+    },
+    {
+      "symbol": "DMART",
+      "price": 3486.5,
+      "trailing": 21.7,
+      "ewma": 23.8,
+      "har": 29.5,
+      "forecast": 24.9,
+      "change": 4.9
+    },
+    {
+      "symbol": "BRITANNIA",
+      "price": 4599.0,
+      "trailing": 22.5,
+      "ewma": 27.4,
+      "har": 30.7,
+      "forecast": 24.9,
+      "change": -9.1
+    },
+    {
+      "symbol": "JSL",
+      "price": 698.65,
+      "trailing": 21.3,
+      "ewma": 23.3,
+      "har": 28.3,
+      "forecast": 24.9,
+      "change": 7.2
+    },
+    {
+      "symbol": "NYKAA",
+      "price": 388.25,
+      "trailing": 26.5,
+      "ewma": 24.4,
+      "har": 29.2,
+      "forecast": 25.0,
+      "change": 2.5
+    },
+    {
+      "symbol": "PETRONET",
+      "price": 327.7,
+      "trailing": 32.2,
+      "ewma": 29.6,
+      "har": 31.2,
+      "forecast": 25.0,
+      "change": -15.3
+    },
+    {
+      "symbol": "NATCOPHARM",
+      "price": 881.35,
+      "trailing": 33.9,
+      "ewma": 29.6,
+      "har": 27.9,
+      "forecast": 25.1,
+      "change": -15.3
+    },
+    {
+      "symbol": "ICICIGI",
+      "price": 1726.7,
+      "trailing": 18.1,
+      "ewma": 21.3,
+      "har": 26.1,
+      "forecast": 25.2,
+      "change": 18.2
     },
     {
       "symbol": "WIPRO",
-      "price": 185.26,
-      "trailing": 26.0,
-      "ewma": 26.4,
-      "har": 31.2,
+      "price": 184.0,
+      "trailing": 25.8,
+      "ewma": 25.7,
+      "har": 30.6,
+      "forecast": 25.2,
+      "change": -2.2
+    },
+    {
+      "symbol": "AWL",
+      "price": 156.82,
+      "trailing": 16.5,
+      "ewma": 20.4,
+      "har": 27.4,
+      "forecast": 25.2,
+      "change": 23.5
+    },
+    {
+      "symbol": "RECLTD",
+      "price": 279.3,
+      "trailing": 16.1,
+      "ewma": 21.2,
+      "har": 26.7,
+      "forecast": 25.3,
+      "change": 19.4
+    },
+    {
+      "symbol": "M&M",
+      "price": 3467.3,
+      "trailing": 17.8,
+      "ewma": 22.9,
+      "har": 28.7,
       "forecast": 25.5,
-      "change": -3.3
+      "change": 11.5
+    },
+    {
+      "symbol": "INDHOTEL",
+      "price": 911.0,
+      "trailing": 21.1,
+      "ewma": 22.5,
+      "har": 27.7,
+      "forecast": 25.6,
+      "change": 13.7
+    },
+    {
+      "symbol": "IEX",
+      "price": 105.03,
+      "trailing": 21.5,
+      "ewma": 22.6,
+      "har": 28.6,
+      "forecast": 25.6,
+      "change": 13.0
+    },
+    {
+      "symbol": "ETERNAL",
+      "price": 417.95,
+      "trailing": 27.3,
+      "ewma": 27.2,
+      "har": 28.7,
+      "forecast": 25.6,
+      "change": -5.8
+    },
+    {
+      "symbol": "SRF",
+      "price": 2493.0,
+      "trailing": 26.5,
+      "ewma": 24.5,
+      "har": 25.5,
+      "forecast": 25.7,
+      "change": 4.8
+    },
+    {
+      "symbol": "KAJARIACER",
+      "price": 1074.7,
+      "trailing": 17.9,
+      "ewma": 19.9,
+      "har": 25.0,
+      "forecast": 25.7,
+      "change": 29.1
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "price": 575.0,
+      "trailing": 18.8,
+      "ewma": 22.4,
+      "har": 27.3,
+      "forecast": 25.7,
+      "change": 14.7
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "price": 10845.0,
+      "trailing": 23.5,
+      "ewma": 25.1,
+      "har": 30.1,
+      "forecast": 25.8,
+      "change": 2.6
+    },
+    {
+      "symbol": "LEMONTREE",
+      "price": 113.86,
+      "trailing": 22.3,
+      "ewma": 24.7,
+      "har": 27.8,
+      "forecast": 25.8,
+      "change": 4.5
+    },
+    {
+      "symbol": "SBIFUNDS",
+      "price": 504.3,
+      "trailing": 24.5,
+      "ewma": 26.3,
+      "har": 29.1,
+      "forecast": 25.8,
+      "change": -2.0
+    },
+    {
+      "symbol": "MARUTI",
+      "price": 13000.0,
+      "trailing": 13.0,
+      "ewma": 21.7,
+      "har": 27.2,
+      "forecast": 25.9,
+      "change": 19.4
     },
     {
       "symbol": "HDBFS",
       "price": 476.15,
-      "trailing": 22.1,
-      "ewma": 23.5,
-      "har": 28.4,
-      "forecast": 25.6,
-      "change": 8.9
-    },
-    {
-      "symbol": "NYKAA",
-      "price": 385.6,
-      "trailing": 26.5,
-      "ewma": 25.0,
-      "har": 29.6,
-      "forecast": 25.6,
-      "change": 2.5
-    },
-    {
-      "symbol": "INDHOTEL",
-      "price": 925.3,
-      "trailing": 20.4,
-      "ewma": 22.3,
-      "har": 27.1,
-      "forecast": 25.6,
-      "change": 14.6
-    },
-    {
-      "symbol": "HDFCLIFE",
-      "price": 581.85,
-      "trailing": 18.8,
-      "ewma": 22.6,
-      "har": 27.1,
-      "forecast": 25.6,
-      "change": 13.3
-    },
-    {
-      "symbol": "M&M",
-      "price": 3480.3,
-      "trailing": 17.7,
-      "ewma": 23.6,
-      "har": 29.0,
-      "forecast": 25.7,
-      "change": 9.1
-    },
-    {
-      "symbol": "SCHAEFFLER",
-      "price": 3656.8,
-      "trailing": 22.8,
-      "ewma": 26.0,
-      "har": 28.8,
-      "forecast": 25.7,
-      "change": -1.0
-    },
-    {
-      "symbol": "BAJAJ-AUTO",
-      "price": 10840.0,
-      "trailing": 23.5,
-      "ewma": 25.9,
-      "har": 30.0,
-      "forecast": 25.8,
-      "change": -0.3
-    },
-    {
-      "symbol": "TORNTPOWER",
-      "price": 1254.5,
-      "trailing": 25.6,
-      "ewma": 27.5,
-      "har": 28.8,
-      "forecast": 26.0,
-      "change": -5.3
-    },
-    {
-      "symbol": "TVSMOTOR",
-      "price": 4328.1,
-      "trailing": 24.2,
-      "ewma": 26.1,
+      "trailing": 20.1,
+      "ewma": 22.8,
       "har": 28.6,
-      "forecast": 26.2,
-      "change": 0.2
-    },
-    {
-      "symbol": "AIAENG",
-      "price": 3111.2,
-      "trailing": 26.2,
-      "ewma": 28.3,
-      "har": 30.8,
-      "forecast": 26.2,
-      "change": -7.5
-    },
-    {
-      "symbol": "LEMONTREE",
-      "price": 113.06,
-      "trailing": 22.0,
-      "ewma": 25.3,
-      "har": 28.1,
-      "forecast": 26.2,
-      "change": 3.6
-    },
-    {
-      "symbol": "LGEINDIA",
-      "price": 1668.4,
-      "trailing": 29.3,
-      "ewma": 29.7,
-      "har": 30.5,
-      "forecast": 26.3,
-      "change": -11.5
-    },
-    {
-      "symbol": "BRITANNIA",
-      "price": 4594.4,
-      "trailing": 24.0,
-      "ewma": 28.3,
-      "har": 30.9,
-      "forecast": 26.3,
-      "change": -7.1
-    },
-    {
-      "symbol": "ETERNAL",
-      "price": 417.0,
-      "trailing": 27.3,
-      "ewma": 28.1,
-      "har": 29.9,
-      "forecast": 26.4,
-      "change": -6.0
-    },
-    {
-      "symbol": "FEDERALBNK",
-      "price": 343.25,
-      "trailing": 22.1,
-      "ewma": 26.3,
-      "har": 29.5,
-      "forecast": 26.5,
-      "change": 0.6
-    },
-    {
-      "symbol": "RATNAVEER",
-      "price": 216.8,
-      "trailing": 115.2,
-      "ewma": 123.3,
-      "har": 61.1,
-      "forecast": 26.5,
-      "change": -78.5
-    },
-    {
-      "symbol": "SRF",
-      "price": 2480.2,
-      "trailing": 26.6,
-      "ewma": 25.2,
-      "har": 27.7,
-      "forecast": 26.5,
-      "change": 5.4
-    },
-    {
-      "symbol": "APOLLOTYRE",
-      "price": 429.85,
-      "trailing": 30.3,
-      "ewma": 27.1,
-      "har": 29.8,
-      "forecast": 26.6,
-      "change": -1.5
-    },
-    {
-      "symbol": "INFY",
-      "price": 1086.4,
-      "trailing": 29.0,
-      "ewma": 28.4,
-      "har": 32.0,
-      "forecast": 26.8,
-      "change": -5.8
-    },
-    {
-      "symbol": "ABB",
-      "price": 7599.0,
-      "trailing": 20.7,
-      "ewma": 24.4,
-      "har": 30.6,
-      "forecast": 26.8,
-      "change": 9.9
-    },
-    {
-      "symbol": "HEROMOTOCO",
-      "price": 5330.0,
-      "trailing": 27.1,
-      "ewma": 28.2,
-      "har": 30.5,
-      "forecast": 27.0,
-      "change": -4.5
-    },
-    {
-      "symbol": "MARUTI",
-      "price": 12878.0,
-      "trailing": 12.4,
-      "ewma": 22.0,
-      "har": 26.7,
-      "forecast": 27.0,
-      "change": 22.3
-    },
-    {
-      "symbol": "HYUNDAI",
-      "price": 1818.0,
-      "trailing": 14.5,
-      "ewma": 22.3,
-      "har": 25.6,
-      "forecast": 27.0,
-      "change": 20.8
-    },
-    {
-      "symbol": "MUTHOOTFIN",
-      "price": 2444.9,
-      "trailing": 25.6,
-      "ewma": 28.2,
-      "har": 33.0,
-      "forecast": 27.0,
-      "change": -4.2
-    },
-    {
-      "symbol": "KIMS",
-      "price": 792.1,
-      "trailing": 24.5,
-      "ewma": 26.1,
-      "har": 29.9,
-      "forecast": 27.0,
-      "change": 3.5
-    },
-    {
-      "symbol": "HDFCAMC",
-      "price": 2686.3,
-      "trailing": 20.7,
-      "ewma": 24.6,
-      "har": 29.6,
-      "forecast": 27.1,
-      "change": 9.9
-    },
-    {
-      "symbol": "HAVELLS",
-      "price": 1037.8,
-      "trailing": 17.6,
-      "ewma": 25.1,
-      "har": 30.0,
-      "forecast": 27.1,
-      "change": 7.8
-    },
-    {
-      "symbol": "LENSKART",
-      "price": 721.0,
-      "trailing": 23.6,
-      "ewma": 27.4,
-      "har": 31.0,
-      "forecast": 27.1,
-      "change": -1.1
-    },
-    {
-      "symbol": "IPCALAB",
-      "price": 1812.4,
-      "trailing": 31.6,
-      "ewma": 26.9,
-      "har": 29.3,
-      "forecast": 27.1,
-      "change": 0.9
-    },
-    {
-      "symbol": "POLYCAB",
-      "price": 7300.0,
-      "trailing": 40.4,
-      "ewma": 43.2,
-      "har": 36.4,
-      "forecast": 27.2,
-      "change": -37.0
-    },
-    {
-      "symbol": "SIEMENS",
-      "price": 3781.3,
-      "trailing": 21.5,
-      "ewma": 24.2,
-      "har": 30.4,
-      "forecast": 27.3,
-      "change": 12.8
-    },
-    {
-      "symbol": "DEEPAKNTR",
-      "price": 1597.5,
-      "trailing": 25.4,
-      "ewma": 26.2,
-      "har": 30.6,
-      "forecast": 27.4,
-      "change": 4.6
-    },
-    {
-      "symbol": "TATACONSUM",
-      "price": 1083.1,
-      "trailing": 26.5,
-      "ewma": 30.5,
-      "har": 31.8,
-      "forecast": 27.4,
-      "change": -10.1
-    },
-    {
-      "symbol": "IDFCFIRSTB",
-      "price": 80.8,
-      "trailing": 23.7,
-      "ewma": 26.1,
-      "har": 29.9,
-      "forecast": 27.4,
-      "change": 5.1
-    },
-    {
-      "symbol": "JMFINANCIL",
-      "price": 111.41,
-      "trailing": 12.8,
-      "ewma": 18.8,
-      "har": 27.2,
-      "forecast": 27.4,
-      "change": 45.7
-    },
-    {
-      "symbol": "GLAND",
-      "price": 3377.0,
-      "trailing": 20.3,
-      "ewma": 22.7,
-      "har": 28.4,
-      "forecast": 27.4,
-      "change": 21.1
-    },
-    {
-      "symbol": "ANTHEM",
-      "price": 1063.5,
-      "trailing": 41.1,
-      "ewma": 32.9,
-      "har": 31.7,
-      "forecast": 27.5,
-      "change": -16.6
-    },
-    {
-      "symbol": "IRFC",
-      "price": 74.7,
-      "trailing": 13.7,
-      "ewma": 20.6,
-      "har": 26.8,
-      "forecast": 27.6,
-      "change": 34.2
-    },
-    {
-      "symbol": "CHOLAFIN",
-      "price": 1732.0,
-      "trailing": 18.1,
-      "ewma": 21.8,
-      "har": 29.2,
-      "forecast": 27.6,
-      "change": 26.8
-    },
-    {
-      "symbol": "SBICARD",
-      "price": 522.0,
-      "trailing": 20.4,
-      "ewma": 23.5,
-      "har": 28.1,
-      "forecast": 27.6,
-      "change": 17.7
-    },
-    {
-      "symbol": "PRIVISCL",
-      "price": 4109.7,
-      "trailing": 26.4,
-      "ewma": 27.5,
-      "har": 31.0,
-      "forecast": 27.6,
-      "change": 0.3
-    },
-    {
-      "symbol": "UNITDSPR",
-      "price": 1340.0,
-      "trailing": 22.4,
-      "ewma": 25.5,
-      "har": 30.6,
-      "forecast": 27.6,
-      "change": 8.4
-    },
-    {
-      "symbol": "MAXHEALTH",
-      "price": 1115.8,
-      "trailing": 29.0,
-      "ewma": 27.7,
-      "har": 32.1,
-      "forecast": 27.7,
-      "change": -0.1
-    },
-    {
-      "symbol": "DIVISLAB",
-      "price": 13080.0,
-      "trailing": 21.4,
-      "ewma": 27.2,
-      "har": 30.5,
-      "forecast": 27.7,
-      "change": 1.9
-    },
-    {
-      "symbol": "FORTIS",
-      "price": 910.25,
-      "trailing": 36.6,
-      "ewma": 31.3,
-      "har": 34.1,
-      "forecast": 27.7,
-      "change": -11.4
-    },
-    {
-      "symbol": "PNBHOUSING",
-      "price": 1109.9,
-      "trailing": 26.8,
-      "ewma": 27.1,
-      "har": 30.9,
-      "forecast": 27.7,
-      "change": 2.4
-    },
-    {
-      "symbol": "HAL",
-      "price": 5433.0,
-      "trailing": 28.5,
-      "ewma": 32.3,
-      "har": 31.3,
-      "forecast": 27.8,
-      "change": -14.0
-    },
-    {
-      "symbol": "COLPAL",
-      "price": 1595.8,
-      "trailing": 20.4,
-      "ewma": 25.8,
-      "har": 29.4,
-      "forecast": 27.8,
-      "change": 7.8
-    },
-    {
-      "symbol": "TCS",
-      "price": 2518.9,
-      "trailing": 32.2,
-      "ewma": 30.9,
-      "har": 33.5,
-      "forecast": 27.8,
-      "change": -10.2
-    },
-    {
-      "symbol": "LTM",
-      "price": 4104.0,
-      "trailing": 29.6,
-      "ewma": 26.5,
-      "har": 30.5,
-      "forecast": 27.8,
-      "change": 5.1
-    },
-    {
-      "symbol": "PNB",
-      "price": 143.55,
-      "trailing": 33.1,
-      "ewma": 32.1,
-      "har": 32.7,
-      "forecast": 28.0,
-      "change": -12.8
-    },
-    {
-      "symbol": "RBLBANK",
-      "price": 408.4,
-      "trailing": 27.1,
-      "ewma": 25.1,
-      "har": 31.2,
-      "forecast": 28.0,
-      "change": 11.9
-    },
-    {
-      "symbol": "BHARATFORG",
-      "price": 1829.4,
-      "trailing": 40.8,
-      "ewma": 36.0,
-      "har": 34.8,
-      "forecast": 28.1,
-      "change": -21.9
-    },
-    {
-      "symbol": "PERSISTENT",
-      "price": 6136.0,
-      "trailing": 27.5,
-      "ewma": 27.0,
-      "har": 30.4,
-      "forecast": 28.1,
-      "change": 4.0
-    },
-    {
-      "symbol": "ITCHOTELS",
-      "price": 201.05,
-      "trailing": 17.8,
-      "ewma": 23.7,
-      "har": 27.7,
-      "forecast": 28.2,
-      "change": 18.7
-    },
-    {
-      "symbol": "CANBK",
-      "price": 120.47,
-      "trailing": 30.5,
-      "ewma": 30.0,
-      "har": 31.9,
-      "forecast": 28.2,
-      "change": -6.0
-    },
-    {
-      "symbol": "ZYDUSLIFE",
-      "price": 1296.0,
-      "trailing": 26.5,
-      "ewma": 26.9,
-      "har": 28.7,
-      "forecast": 28.2,
-      "change": 4.9
-    },
-    {
-      "symbol": "DABUR",
-      "price": 376.95,
-      "trailing": 23.8,
-      "ewma": 31.1,
-      "har": 32.2,
-      "forecast": 28.3,
-      "change": -9.1
-    },
-    {
-      "symbol": "BANKBARODA",
-      "price": 289.55,
-      "trailing": 33.1,
-      "ewma": 32.6,
-      "har": 32.0,
-      "forecast": 28.3,
-      "change": -13.2
-    },
-    {
-      "symbol": "VEDL",
-      "price": 229.0,
-      "trailing": 30.6,
-      "ewma": 32.8,
-      "har": 34.2,
-      "forecast": 28.3,
-      "change": -13.7
-    },
-    {
-      "symbol": "AUBANK",
-      "price": 965.5,
-      "trailing": 15.9,
-      "ewma": 23.5,
-      "har": 29.4,
-      "forecast": 28.3,
-      "change": 20.6
-    },
-    {
-      "symbol": "GMRAIRPORT",
-      "price": 91.8,
-      "trailing": 22.0,
-      "ewma": 25.8,
-      "har": 29.9,
-      "forecast": 28.4,
-      "change": 10.1
-    },
-    {
-      "symbol": "ADANIPOWER",
-      "price": 186.65,
-      "trailing": 29.0,
-      "ewma": 28.6,
-      "har": 33.1,
-      "forecast": 28.4,
-      "change": -0.4
-    },
-    {
-      "symbol": "OFSS",
-      "price": 9164.0,
-      "trailing": 27.2,
-      "ewma": 28.1,
-      "har": 30.2,
-      "forecast": 28.5,
-      "change": 1.3
-    },
-    {
-      "symbol": "ABCAPITAL",
-      "price": 408.2,
-      "trailing": 21.0,
-      "ewma": 25.7,
-      "har": 29.6,
-      "forecast": 28.5,
-      "change": 10.7
-    },
-    {
-      "symbol": "VBL",
-      "price": 415.0,
-      "trailing": 27.9,
-      "ewma": 27.7,
-      "har": 31.6,
-      "forecast": 28.5,
-      "change": 3.0
-    },
-    {
-      "symbol": "MFSL",
-      "price": 1407.4,
-      "trailing": 23.1,
-      "ewma": 24.5,
-      "har": 28.7,
-      "forecast": 28.6,
-      "change": 16.5
-    },
-    {
-      "symbol": "BAJFINANCE",
-      "price": 1104.1,
-      "trailing": 23.5,
-      "ewma": 26.6,
-      "har": 30.7,
-      "forecast": 28.6,
-      "change": 7.5
-    },
-    {
-      "symbol": "CDSL",
-      "price": 1340.0,
-      "trailing": 25.2,
-      "ewma": 26.9,
-      "har": 30.1,
-      "forecast": 28.6,
-      "change": 6.4
-    },
-    {
-      "symbol": "SUPREMEIND",
-      "price": 2896.4,
-      "trailing": 18.2,
-      "ewma": 23.7,
-      "har": 28.3,
-      "forecast": 28.6,
-      "change": 20.7
-    },
-    {
-      "symbol": "TATACOMM",
-      "price": 1661.9,
-      "trailing": 38.9,
-      "ewma": 35.0,
-      "har": 34.1,
-      "forecast": 28.6,
-      "change": -18.2
-    },
-    {
-      "symbol": "MAZDOCK",
-      "price": 1866.0,
-      "trailing": 18.5,
-      "ewma": 22.4,
-      "har": 28.7,
-      "forecast": 28.7,
-      "change": 28.2
-    },
-    {
-      "symbol": "TRENT",
-      "price": 3378.0,
-      "trailing": 24.7,
-      "ewma": 25.0,
-      "har": 32.2,
-      "forecast": 28.9,
-      "change": 15.4
-    },
-    {
-      "symbol": "GRSE",
-      "price": 2110.0,
-      "trailing": 22.1,
-      "ewma": 25.5,
-      "har": 30.9,
-      "forecast": 28.9,
-      "change": 13.1
-    },
-    {
-      "symbol": "GODREJCP",
-      "price": 835.0,
-      "trailing": 16.6,
-      "ewma": 22.9,
-      "har": 26.9,
-      "forecast": 28.9,
-      "change": 26.3
-    },
-    {
-      "symbol": "EMAMILTD",
-      "price": 436.8,
-      "trailing": 29.9,
-      "ewma": 32.1,
-      "har": 31.7,
-      "forecast": 29.1,
-      "change": -9.5
-    },
-    {
-      "symbol": "ASTRAL",
-      "price": 1105.0,
-      "trailing": 19.4,
-      "ewma": 25.0,
-      "har": 29.1,
-      "forecast": 29.1,
-      "change": 16.3
-    },
-    {
-      "symbol": "ICICILIFE",
-      "price": 435.0,
-      "trailing": 17.0,
-      "ewma": 23.4,
-      "har": 26.5,
-      "forecast": 29.1,
-      "change": 24.6
-    },
-    {
-      "symbol": "GRAVITA",
-      "price": 1348.8,
-      "trailing": 23.0,
-      "ewma": 24.9,
-      "har": 30.3,
-      "forecast": 29.1,
-      "change": 16.8
-    },
-    {
-      "symbol": "KPRMILL",
-      "price": 1243.4,
-      "trailing": 17.6,
-      "ewma": 21.5,
-      "har": 28.3,
-      "forecast": 29.2,
-      "change": 35.7
-    },
-    {
-      "symbol": "HUDCO",
-      "price": 148.83,
-      "trailing": 32.8,
-      "ewma": 34.5,
-      "har": 34.8,
-      "forecast": 29.2,
-      "change": -15.4
-    },
-    {
-      "symbol": "JUBLFOOD",
-      "price": 404.55,
-      "trailing": 26.3,
-      "ewma": 26.0,
-      "har": 30.1,
-      "forecast": 29.2,
-      "change": 12.4
-    },
-    {
-      "symbol": "SONACOMS",
-      "price": 1034.0,
-      "trailing": 25.8,
-      "ewma": 28.6,
-      "har": 32.0,
-      "forecast": 29.3,
-      "change": 2.5
-    },
-    {
-      "symbol": "JSWENERGY",
-      "price": 487.6,
-      "trailing": 21.9,
-      "ewma": 25.8,
-      "har": 31.5,
-      "forecast": 29.3,
-      "change": 13.4
-    },
-    {
-      "symbol": "RADICO",
-      "price": 4350.0,
-      "trailing": 28.3,
-      "ewma": 31.0,
-      "har": 33.1,
-      "forecast": 29.3,
-      "change": -5.4
-    },
-    {
-      "symbol": "COROMANDEL",
-      "price": 1984.0,
-      "trailing": 30.1,
-      "ewma": 30.4,
-      "har": 32.0,
-      "forecast": 29.4,
-      "change": -3.6
-    },
-    {
-      "symbol": "HINDCOPPER",
-      "price": 372.1,
-      "trailing": 37.4,
-      "ewma": 42.7,
-      "har": 37.6,
-      "forecast": 29.4,
-      "change": -31.1
-    },
-    {
-      "symbol": "ADANIENT",
-      "price": 2248.5,
-      "trailing": 19.6,
-      "ewma": 23.9,
-      "har": 27.8,
-      "forecast": 29.4,
-      "change": 23.2
-    },
-    {
-      "symbol": "HCLTECH",
-      "price": 1434.5,
-      "trailing": 39.4,
-      "ewma": 34.3,
-      "har": 35.5,
-      "forecast": 29.5,
-      "change": -14.1
-    },
-    {
-      "symbol": "BALKRISIND",
-      "price": 2224.0,
-      "trailing": 25.3,
-      "ewma": 25.7,
-      "har": 29.4,
-      "forecast": 29.5,
-      "change": 15.0
-    },
-    {
-      "symbol": "INDGN",
-      "price": 716.15,
-      "trailing": 28.6,
-      "ewma": 29.5,
-      "har": 32.7,
-      "forecast": 29.5,
-      "change": 0.2
-    },
-    {
-      "symbol": "ANURAS",
-      "price": 1274.3,
-      "trailing": 27.6,
-      "ewma": 30.6,
-      "har": 31.9,
-      "forecast": 29.5,
-      "change": -3.6
-    },
-    {
-      "symbol": "INDIANB",
-      "price": 845.0,
-      "trailing": 29.4,
-      "ewma": 30.4,
-      "har": 30.6,
-      "forecast": 29.5,
-      "change": -2.8
-    },
-    {
-      "symbol": "NEULANDLAB",
-      "price": 23050.0,
-      "trailing": 31.0,
-      "ewma": 29.3,
-      "har": 28.6,
-      "forecast": 29.7,
-      "change": 1.3
-    },
-    {
-      "symbol": "GUJENERGY",
-      "price": 224.57,
-      "trailing": 29.7,
-      "ewma": 30.1,
-      "har": 32.4,
-      "forecast": 29.7,
-      "change": -1.4
-    },
-    {
-      "symbol": "360ONE",
-      "price": 1285.0,
-      "trailing": 26.8,
-      "ewma": 30.4,
-      "har": 33.2,
-      "forecast": 29.7,
-      "change": -2.3
-    },
-    {
-      "symbol": "STAR",
-      "price": 992.15,
-      "trailing": 22.3,
-      "ewma": 26.2,
-      "har": 30.5,
-      "forecast": 29.8,
+      "forecast": 25.9,
       "change": 13.9
     },
     {
-      "symbol": "HAPPSTMNDS",
-      "price": 283.0,
+      "symbol": "ABB",
+      "price": 7505.0,
+      "trailing": 20.6,
+      "ewma": 24.2,
+      "har": 30.7,
+      "forecast": 26.1,
+      "change": 8.0
+    },
+    {
+      "symbol": "AIAENG",
+      "price": 3089.2,
+      "trailing": 25.5,
+      "ewma": 27.6,
+      "har": 30.7,
+      "forecast": 26.1,
+      "change": -5.3
+    },
+    {
+      "symbol": "LGEINDIA",
+      "price": 1654.4,
+      "trailing": 28.9,
+      "ewma": 29.0,
+      "har": 30.6,
+      "forecast": 26.2,
+      "change": -9.6
+    },
+    {
+      "symbol": "TVSMOTOR",
+      "price": 4399.0,
+      "trailing": 24.4,
+      "ewma": 26.1,
+      "har": 28.5,
+      "forecast": 26.2,
+      "change": 0.3
+    },
+    {
+      "symbol": "FEDERALBNK",
+      "price": 341.2,
+      "trailing": 21.5,
+      "ewma": 25.6,
+      "har": 29.4,
+      "forecast": 26.4,
+      "change": 2.9
+    },
+    {
+      "symbol": "INFY",
+      "price": 1074.0,
+      "trailing": 28.7,
+      "ewma": 27.9,
+      "har": 31.1,
+      "forecast": 26.4,
+      "change": -5.6
+    },
+    {
+      "symbol": "HDFCAMC",
+      "price": 2677.0,
+      "trailing": 20.2,
+      "ewma": 23.9,
+      "har": 28.8,
+      "forecast": 26.4,
+      "change": 10.6
+    },
+    {
+      "symbol": "APOLLOTYRE",
+      "price": 433.2,
+      "trailing": 27.3,
+      "ewma": 26.4,
+      "har": 29.6,
+      "forecast": 26.5,
+      "change": 0.2
+    },
+    {
+      "symbol": "LENSKART",
+      "price": 730.0,
+      "trailing": 23.6,
+      "ewma": 27.0,
+      "har": 31.0,
+      "forecast": 26.6,
+      "change": -1.7
+    },
+    {
+      "symbol": "TATACONSUM",
+      "price": 1088.1,
+      "trailing": 25.9,
+      "ewma": 29.6,
+      "har": 31.7,
+      "forecast": 26.6,
+      "change": -10.2
+    },
+    {
+      "symbol": "CONCOR",
+      "price": 387.0,
+      "trailing": 16.9,
+      "ewma": 20.3,
+      "har": 25.4,
+      "forecast": 26.7,
+      "change": 31.9
+    },
+    {
+      "symbol": "HYUNDAI",
+      "price": 1820.1,
+      "trailing": 14.4,
+      "ewma": 21.7,
+      "har": 25.0,
+      "forecast": 26.8,
+      "change": 23.5
+    },
+    {
+      "symbol": "UNITDSPR",
+      "price": 1346.7,
+      "trailing": 22.4,
+      "ewma": 24.8,
+      "har": 29.6,
+      "forecast": 26.8,
+      "change": 8.0
+    },
+    {
+      "symbol": "GODREJCP",
+      "price": 841.9,
+      "trailing": 17.2,
+      "ewma": 22.4,
+      "har": 26.4,
+      "forecast": 26.8,
+      "change": 19.5
+    },
+    {
+      "symbol": "PRIVISCL",
+      "price": 4063.5,
+      "trailing": 27.0,
+      "ewma": 27.1,
+      "har": 31.2,
+      "forecast": 26.9,
+      "change": -0.7
+    },
+    {
+      "symbol": "KIMS",
+      "price": 781.2,
+      "trailing": 24.6,
+      "ewma": 25.9,
+      "har": 29.3,
+      "forecast": 26.9,
+      "change": 3.8
+    },
+    {
+      "symbol": "HAVELLS",
+      "price": 1029.0,
+      "trailing": 17.7,
+      "ewma": 24.6,
+      "har": 29.6,
+      "forecast": 26.9,
+      "change": 9.6
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "price": 1100.0,
+      "trailing": 29.5,
+      "ewma": 27.4,
+      "har": 31.3,
+      "forecast": 27.0,
+      "change": -1.6
+    },
+    {
+      "symbol": "TORNTPOWER",
+      "price": 1226.3,
+      "trailing": 27.1,
+      "ewma": 28.0,
+      "har": 30.3,
+      "forecast": 27.0,
+      "change": -3.7
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "price": 5260.0,
+      "trailing": 26.7,
+      "ewma": 27.8,
+      "har": 30.8,
+      "forecast": 27.0,
+      "change": -2.9
+    },
+    {
+      "symbol": "SIEMENS",
+      "price": 3739.7,
+      "trailing": 21.6,
+      "ewma": 23.9,
+      "har": 30.3,
+      "forecast": 27.1,
+      "change": 13.4
+    },
+    {
+      "symbol": "CHOLAFIN",
+      "price": 1742.7,
+      "trailing": 17.8,
+      "ewma": 21.2,
+      "har": 29.2,
+      "forecast": 27.2,
+      "change": 27.9
+    },
+    {
+      "symbol": "POLYCAB",
+      "price": 7195.0,
       "trailing": 40.7,
-      "ewma": 30.5,
+      "ewma": 42.2,
+      "har": 36.5,
+      "forecast": 27.3,
+      "change": -35.4
+    },
+    {
+      "symbol": "RBLBANK",
+      "price": 410.4,
+      "trailing": 27.1,
+      "ewma": 24.4,
+      "har": 30.5,
+      "forecast": 27.3,
+      "change": 12.0
+    },
+    {
+      "symbol": "BHARATFORG",
+      "price": 1833.3,
+      "trailing": 40.4,
+      "ewma": 34.9,
+      "har": 34.5,
+      "forecast": 27.3,
+      "change": -21.7
+    },
+    {
+      "symbol": "COLPAL",
+      "price": 1588.2,
+      "trailing": 19.4,
+      "ewma": 25.0,
+      "har": 29.1,
+      "forecast": 27.4,
+      "change": 9.4
+    },
+    {
+      "symbol": "HAL",
+      "price": 5380.5,
+      "trailing": 28.5,
+      "ewma": 31.5,
+      "har": 31.2,
+      "forecast": 27.4,
+      "change": -13.1
+    },
+    {
+      "symbol": "PNBHOUSING",
+      "price": 1113.7,
+      "trailing": 26.3,
+      "ewma": 26.3,
+      "har": 30.7,
+      "forecast": 27.4,
+      "change": 4.3
+    },
+    {
+      "symbol": "PNB",
+      "price": 141.2,
+      "trailing": 33.4,
+      "ewma": 31.7,
+      "har": 33.2,
+      "forecast": 27.5,
+      "change": -13.5
+    },
+    {
+      "symbol": "LTM",
+      "price": 4078.1,
+      "trailing": 27.9,
+      "ewma": 25.8,
+      "har": 29.7,
+      "forecast": 27.5,
+      "change": 6.5
+    },
+    {
+      "symbol": "TCS",
+      "price": 2506.0,
+      "trailing": 29.2,
+      "ewma": 30.1,
+      "har": 33.1,
+      "forecast": 27.5,
+      "change": -8.5
+    },
+    {
+      "symbol": "IPCALAB",
+      "price": 1802.2,
+      "trailing": 26.6,
+      "ewma": 26.2,
+      "har": 28.8,
+      "forecast": 27.5,
+      "change": 5.2
+    },
+    {
+      "symbol": "ZYDUSLIFE",
+      "price": 1303.0,
+      "trailing": 26.5,
+      "ewma": 26.2,
+      "har": 27.9,
+      "forecast": 27.6,
+      "change": 5.2
+    },
+    {
+      "symbol": "SBICARD",
+      "price": 519.0,
+      "trailing": 20.0,
+      "ewma": 22.9,
+      "har": 27.8,
+      "forecast": 27.6,
+      "change": 20.7
+    },
+    {
+      "symbol": "CDSL",
+      "price": 1341.3,
+      "trailing": 23.9,
+      "ewma": 26.1,
+      "har": 30.0,
+      "forecast": 27.6,
+      "change": 5.9
+    },
+    {
+      "symbol": "DEEPAKNTR",
+      "price": 1623.4,
+      "trailing": 25.3,
+      "ewma": 26.1,
+      "har": 30.3,
+      "forecast": 27.6,
+      "change": 5.7
+    },
+    {
+      "symbol": "IDFCFIRSTB",
+      "price": 82.18,
+      "trailing": 24.8,
+      "ewma": 26.1,
+      "har": 30.0,
+      "forecast": 27.6,
+      "change": 5.7
+    },
+    {
+      "symbol": "AUBANK",
+      "price": 968.8,
+      "trailing": 15.7,
+      "ewma": 22.8,
+      "har": 29.3,
+      "forecast": 27.7,
+      "change": 21.4
+    },
+    {
+      "symbol": "OFSS",
+      "price": 9059.0,
+      "trailing": 27.2,
+      "ewma": 27.6,
+      "har": 29.3,
+      "forecast": 27.7,
+      "change": 0.2
+    },
+    {
+      "symbol": "BANKBARODA",
+      "price": 286.8,
+      "trailing": 33.4,
+      "ewma": 31.8,
+      "har": 32.1,
+      "forecast": 27.7,
+      "change": -13.0
+    },
+    {
+      "symbol": "SUPREMEIND",
+      "price": 2875.0,
+      "trailing": 17.8,
+      "ewma": 23.2,
+      "har": 27.7,
+      "forecast": 27.7,
+      "change": 19.4
+    },
+    {
+      "symbol": "JMFINANCIL",
+      "price": 113.57,
+      "trailing": 14.2,
+      "ewma": 19.7,
+      "har": 27.1,
+      "forecast": 27.7,
+      "change": 40.3
+    },
+    {
+      "symbol": "CANBK",
+      "price": 120.53,
+      "trailing": 30.5,
+      "ewma": 29.1,
+      "har": 31.9,
+      "forecast": 27.7,
+      "change": -4.6
+    },
+    {
+      "symbol": "PERSISTENT",
+      "price": 6240.0,
+      "trailing": 27.6,
+      "ewma": 27.0,
+      "har": 28.8,
+      "forecast": 27.8,
+      "change": 2.9
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "price": 2499.0,
+      "trailing": 26.5,
+      "ewma": 28.7,
+      "har": 33.5,
+      "forecast": 27.9,
+      "change": -2.8
+    },
+    {
+      "symbol": "ANTHEM",
+      "price": 1041.1,
+      "trailing": 41.1,
+      "ewma": 33.0,
       "har": 33.0,
-      "forecast": 29.8,
-      "change": -2.2
+      "forecast": 27.9,
+      "change": -15.4
+    },
+    {
+      "symbol": "GLAND",
+      "price": 3378.3,
+      "trailing": 19.4,
+      "ewma": 22.0,
+      "har": 27.9,
+      "forecast": 27.9,
+      "change": 27.2
+    },
+    {
+      "symbol": "DIVISLAB",
+      "price": 13097.0,
+      "trailing": 19.8,
+      "ewma": 26.4,
+      "har": 30.1,
+      "forecast": 28.0,
+      "change": 6.0
+    },
+    {
+      "symbol": "RATNAVEER",
+      "price": 205.96,
+      "trailing": 114.0,
+      "ewma": 121.1,
+      "har": 61.2,
+      "forecast": 28.0,
+      "change": -76.9
+    },
+    {
+      "symbol": "ABCAPITAL",
+      "price": 411.85,
+      "trailing": 20.2,
+      "ewma": 25.2,
+      "har": 29.5,
+      "forecast": 28.1,
+      "change": 11.4
+    },
+    {
+      "symbol": "IRFC",
+      "price": 75.0,
+      "trailing": 12.0,
+      "ewma": 20.0,
+      "har": 26.4,
+      "forecast": 28.1,
+      "change": 40.6
+    },
+    {
+      "symbol": "ADANIPOWER",
+      "price": 187.09,
+      "trailing": 29.0,
+      "ewma": 27.7,
+      "har": 32.5,
+      "forecast": 28.2,
+      "change": 1.9
+    },
+    {
+      "symbol": "VEDL",
+      "price": 225.06,
+      "trailing": 30.5,
+      "ewma": 32.5,
+      "har": 34.4,
+      "forecast": 28.3,
+      "change": -13.0
+    },
+    {
+      "symbol": "GMRAIRPORT",
+      "price": 90.5,
+      "trailing": 22.1,
+      "ewma": 25.6,
+      "har": 30.2,
+      "forecast": 28.3,
+      "change": 10.7
+    },
+    {
+      "symbol": "ICICILIFE",
+      "price": 434.6,
+      "trailing": 17.1,
+      "ewma": 22.7,
+      "har": 26.5,
+      "forecast": 28.4,
+      "change": 25.2
+    },
+    {
+      "symbol": "TATACOMM",
+      "price": 1675.8,
+      "trailing": 39.0,
+      "ewma": 34.1,
+      "har": 34.2,
+      "forecast": 28.5,
+      "change": -16.5
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "price": 1102.0,
+      "trailing": 23.5,
+      "ewma": 25.8,
+      "har": 30.4,
+      "forecast": 28.5,
+      "change": 10.5
+    },
+    {
+      "symbol": "DABUR",
+      "price": 372.2,
+      "trailing": 23.7,
+      "ewma": 30.6,
+      "har": 32.2,
+      "forecast": 28.5,
+      "change": -6.6
+    },
+    {
+      "symbol": "SONACOMS",
+      "price": 1025.3,
+      "trailing": 26.1,
+      "ewma": 27.9,
+      "har": 32.1,
+      "forecast": 28.6,
+      "change": 2.6
+    },
+    {
+      "symbol": "GRAVITA",
+      "price": 1350.8,
+      "trailing": 23.1,
+      "ewma": 24.2,
+      "har": 29.8,
+      "forecast": 28.6,
+      "change": 18.4
+    },
+    {
+      "symbol": "GRSE",
+      "price": 2101.6,
+      "trailing": 20.8,
+      "ewma": 24.8,
+      "har": 30.7,
+      "forecast": 28.7,
+      "change": 15.6
+    },
+    {
+      "symbol": "KPRMILL",
+      "price": 1245.9,
+      "trailing": 17.1,
+      "ewma": 20.8,
+      "har": 27.7,
+      "forecast": 28.7,
+      "change": 37.6
+    },
+    {
+      "symbol": "MFSL",
+      "price": 1393.3,
+      "trailing": 22.5,
+      "ewma": 24.1,
+      "har": 28.6,
+      "forecast": 28.7,
+      "change": 19.2
+    },
+    {
+      "symbol": "ITCHOTELS",
+      "price": 203.69,
+      "trailing": 16.8,
+      "ewma": 23.6,
+      "har": 26.4,
+      "forecast": 28.7,
+      "change": 21.8
+    },
+    {
+      "symbol": "FORTIS",
+      "price": 913.2,
+      "trailing": 35.1,
+      "ewma": 30.3,
+      "har": 32.9,
+      "forecast": 28.7,
+      "change": -5.3
+    },
+    {
+      "symbol": "MAZDOCK",
+      "price": 1859.1,
+      "trailing": 17.7,
+      "ewma": 21.7,
+      "har": 28.2,
+      "forecast": 28.7,
+      "change": 32.2
+    },
+    {
+      "symbol": "RADICO",
+      "price": 4310.0,
+      "trailing": 28.4,
+      "ewma": 30.3,
+      "har": 33.0,
+      "forecast": 28.8,
+      "change": -4.9
+    },
+    {
+      "symbol": "HCLTECH",
+      "price": 1418.0,
+      "trailing": 38.4,
+      "ewma": 33.5,
+      "har": 35.1,
+      "forecast": 28.8,
+      "change": -14.1
+    },
+    {
+      "symbol": "SAGILITY",
+      "price": 40.75,
+      "trailing": 33.3,
+      "ewma": 30.8,
+      "har": 32.8,
+      "forecast": 28.8,
+      "change": -6.4
+    },
+    {
+      "symbol": "HUDCO",
+      "price": 148.61,
+      "trailing": 30.9,
+      "ewma": 33.4,
+      "har": 34.5,
+      "forecast": 28.9,
+      "change": -13.6
+    },
+    {
+      "symbol": "INDGN",
+      "price": 715.7,
+      "trailing": 28.6,
+      "ewma": 28.6,
+      "har": 31.8,
+      "forecast": 29.0,
+      "change": 1.3
+    },
+    {
+      "symbol": "VBL",
+      "price": 404.0,
+      "trailing": 28.8,
+      "ewma": 28.8,
+      "har": 32.3,
+      "forecast": 29.0,
+      "change": 0.8
+    },
+    {
+      "symbol": "JSWENERGY",
+      "price": 485.55,
+      "trailing": 21.4,
+      "ewma": 25.1,
+      "har": 30.7,
+      "forecast": 29.0,
+      "change": 15.6
+    },
+    {
+      "symbol": "ADANIENT",
+      "price": 2237.0,
+      "trailing": 19.5,
+      "ewma": 23.3,
+      "har": 26.3,
+      "forecast": 29.1,
+      "change": 25.0
+    },
+    {
+      "symbol": "MPHASIS",
+      "price": 2276.0,
+      "trailing": 34.6,
+      "ewma": 30.8,
+      "har": 31.7,
+      "forecast": 29.1,
+      "change": -5.6
     },
     {
       "symbol": "BIOCON",
-      "price": 431.1,
-      "trailing": 30.5,
-      "ewma": 32.0,
-      "har": 32.5,
-      "forecast": 29.9,
-      "change": -6.7
+      "price": 427.45,
+      "trailing": 29.6,
+      "ewma": 31.2,
+      "har": 32.2,
+      "forecast": 29.1,
+      "change": -6.9
+    },
+    {
+      "symbol": "ANURAS",
+      "price": 1306.2,
+      "trailing": 29.1,
+      "ewma": 31.3,
+      "har": 33.1,
+      "forecast": 29.1,
+      "change": -7.0
+    },
+    {
+      "symbol": "360ONE",
+      "price": 1292.0,
+      "trailing": 26.6,
+      "ewma": 29.6,
+      "har": 32.8,
+      "forecast": 29.1,
+      "change": -1.5
+    },
+    {
+      "symbol": "HAPPSTMNDS",
+      "price": 282.95,
+      "trailing": 39.8,
+      "ewma": 29.6,
+      "har": 32.7,
+      "forecast": 29.2,
+      "change": -1.3
+    },
+    {
+      "symbol": "NEULANDLAB",
+      "price": 23305.0,
+      "trailing": 31.0,
+      "ewma": 28.7,
+      "har": 29.4,
+      "forecast": 29.2,
+      "change": 1.7
     },
     {
       "symbol": "TATAELXSI",
       "price": 3676.0,
-      "trailing": 46.4,
-      "ewma": 36.1,
-      "har": 35.5,
-      "forecast": 30.0,
-      "change": -17.0
+      "trailing": 46.3,
+      "ewma": 35.0,
+      "har": 35.1,
+      "forecast": 29.3,
+      "change": -16.4
     },
     {
       "symbol": "NH",
-      "price": 2003.6,
-      "trailing": 34.4,
-      "ewma": 34.4,
-      "har": 33.3,
-      "forecast": 30.0,
-      "change": -13.0
-    },
-    {
-      "symbol": "IKS",
-      "price": 1469.7,
-      "trailing": 30.4,
-      "ewma": 30.1,
-      "har": 31.1,
-      "forecast": 30.0,
-      "change": -0.1
-    },
-    {
-      "symbol": "NUVAMA",
-      "price": 1787.3,
-      "trailing": 18.1,
-      "ewma": 22.6,
-      "har": 30.7,
-      "forecast": 30.0,
-      "change": 33.0
-    },
-    {
-      "symbol": "COCHINSHIP",
-      "price": 1046.7,
-      "trailing": 12.7,
-      "ewma": 22.6,
-      "har": 28.4,
-      "forecast": 30.0,
-      "change": 32.6
-    },
-    {
-      "symbol": "PAGEIND",
-      "price": 29000.0,
-      "trailing": 16.1,
-      "ewma": 27.1,
-      "har": 30.2,
-      "forecast": 30.1,
-      "change": 10.9
-    },
-    {
-      "symbol": "CAMS",
-      "price": 699.1,
-      "trailing": 29.6,
-      "ewma": 31.1,
-      "har": 33.2,
-      "forecast": 30.1,
-      "change": -3.0
-    },
-    {
-      "symbol": "NAM-INDIA",
-      "price": 981.2,
-      "trailing": 29.2,
-      "ewma": 30.4,
-      "har": 32.9,
-      "forecast": 30.2,
-      "change": -0.5
+      "price": 1967.3,
+      "trailing": 35.0,
+      "ewma": 34.1,
+      "har": 33.6,
+      "forecast": 29.3,
+      "change": -14.1
     },
     {
       "symbol": "TI",
-      "price": 515.95,
-      "trailing": 32.7,
-      "ewma": 30.7,
-      "har": 32.3,
-      "forecast": 30.3,
-      "change": -1.5
+      "price": 522.2,
+      "trailing": 33.0,
+      "ewma": 30.1,
+      "har": 32.4,
+      "forecast": 29.3,
+      "change": -2.7
+    },
+    {
+      "symbol": "BALKRISIND",
+      "price": 2193.6,
+      "trailing": 22.7,
+      "ewma": 25.5,
+      "har": 28.6,
+      "forecast": 29.4,
+      "change": 15.5
+    },
+    {
+      "symbol": "STAR",
+      "price": 993.15,
+      "trailing": 22.1,
+      "ewma": 25.4,
+      "har": 29.6,
+      "forecast": 29.5,
+      "change": 16.1
+    },
+    {
+      "symbol": "CAMS",
+      "price": 701.45,
+      "trailing": 29.3,
+      "ewma": 30.2,
+      "har": 33.1,
+      "forecast": 29.5,
+      "change": -2.0
+    },
+    {
+      "symbol": "NUVAMA",
+      "price": 1794.8,
+      "trailing": 18.0,
+      "ewma": 21.9,
+      "har": 30.4,
+      "forecast": 29.6,
+      "change": 34.7
+    },
+    {
+      "symbol": "JUBLFOOD",
+      "price": 394.6,
+      "trailing": 26.7,
+      "ewma": 27.0,
+      "har": 31.1,
+      "forecast": 29.6,
+      "change": 9.8
+    },
+    {
+      "symbol": "DELHIVERY",
+      "price": 430.15,
+      "trailing": 28.4,
+      "ewma": 33.4,
+      "har": 33.1,
+      "forecast": 29.6,
+      "change": -11.4
+    },
+    {
+      "symbol": "INDIANB",
+      "price": 834.5,
+      "trailing": 29.5,
+      "ewma": 29.9,
+      "har": 30.6,
+      "forecast": 29.6,
+      "change": -0.7
+    },
+    {
+      "symbol": "AARTIIND",
+      "price": 434.95,
+      "trailing": 33.1,
+      "ewma": 31.7,
+      "har": 33.7,
+      "forecast": 29.6,
+      "change": -6.6
     },
     {
       "symbol": "PHOENIXLTD",
-      "price": 2414.5,
-      "trailing": 30.3,
-      "ewma": 32.7,
-      "har": 32.8,
-      "forecast": 30.3,
-      "change": -7.3
+      "price": 2392.0,
+      "trailing": 30.6,
+      "ewma": 31.9,
+      "har": 33.0,
+      "forecast": 29.6,
+      "change": -7.0
     },
     {
-      "symbol": "TITAGARH",
-      "price": 722.0,
-      "trailing": 28.0,
-      "ewma": 31.7,
-      "har": 33.8,
-      "forecast": 30.3,
-      "change": -4.5
+      "symbol": "ASTRAL",
+      "price": 1087.6,
+      "trailing": 19.6,
+      "ewma": 25.0,
+      "har": 28.3,
+      "forecast": 29.7,
+      "change": 18.7
     },
     {
       "symbol": "LLOYDSME",
-      "price": 1490.6,
-      "trailing": 38.6,
+      "price": 1453.1,
+      "trailing": 39.4,
       "ewma": 39.8,
-      "har": 35.4,
-      "forecast": 30.3,
-      "change": -23.9
+      "har": 35.6,
+      "forecast": 29.8,
+      "change": -25.3
     },
     {
-      "symbol": "INDUSINDBK",
-      "price": 1008.3,
-      "trailing": 30.6,
-      "ewma": 33.3,
-      "har": 34.6,
-      "forecast": 30.3,
-      "change": -9.1
+      "symbol": "COROMANDEL",
+      "price": 1953.6,
+      "trailing": 30.4,
+      "ewma": 30.1,
+      "har": 31.9,
+      "forecast": 29.8,
+      "change": -1.1
+    },
+    {
+      "symbol": "TRENT",
+      "price": 3423.0,
+      "trailing": 21.4,
+      "ewma": 24.8,
+      "har": 31.3,
+      "forecast": 29.8,
+      "change": 20.1
     },
     {
       "symbol": "NBCC",
-      "price": 69.45,
-      "trailing": 19.1,
-      "ewma": 26.2,
-      "har": 31.7,
-      "forecast": 30.3,
-      "change": 15.7
+      "price": 69.66,
+      "trailing": 18.3,
+      "ewma": 25.4,
+      "har": 31.6,
+      "forecast": 29.8,
+      "change": 17.3
     },
     {
-      "symbol": "JSWINFRA",
-      "price": 329.4,
-      "trailing": 32.3,
-      "ewma": 30.4,
-      "har": 32.6,
-      "forecast": 30.3,
-      "change": -0.3
+      "symbol": "GUJENERGY",
+      "price": 220.95,
+      "trailing": 26.3,
+      "ewma": 29.9,
+      "har": 32.1,
+      "forecast": 29.9,
+      "change": 0.1
+    },
+    {
+      "symbol": "GRANULES",
+      "price": 818.15,
+      "trailing": 31.4,
+      "ewma": 32.9,
+      "har": 33.1,
+      "forecast": 29.9,
+      "change": -8.9
+    },
+    {
+      "symbol": "TMPV",
+      "price": 247.75,
+      "trailing": 20.2,
+      "ewma": 27.2,
+      "har": 30.5,
+      "forecast": 29.9,
+      "change": 10.0
+    },
+    {
+      "symbol": "IKS",
+      "price": 1468.9,
+      "trailing": 29.4,
+      "ewma": 29.1,
+      "har": 30.8,
+      "forecast": 29.9,
+      "change": 2.8
+    },
+    {
+      "symbol": "TITAGARH",
+      "price": 725.55,
+      "trailing": 28.1,
+      "ewma": 30.8,
+      "har": 33.8,
+      "forecast": 30.0,
+      "change": -2.7
     },
     {
       "symbol": "NAUKRI",
       "price": 1150.0,
-      "trailing": 35.4,
-      "ewma": 30.5,
-      "har": 32.4,
-      "forecast": 30.4,
-      "change": -0.2
+      "trailing": 34.5,
+      "ewma": 29.6,
+      "har": 32.2,
+      "forecast": 30.0,
+      "change": 1.5
     },
     {
-      "symbol": "TMPV",
-      "price": 246.4,
-      "trailing": 21.5,
-      "ewma": 28.0,
-      "har": 30.8,
-      "forecast": 30.5,
-      "change": 9.1
+      "symbol": "COCHINSHIP",
+      "price": 1044.5,
+      "trailing": 12.4,
+      "ewma": 22.0,
+      "har": 27.9,
+      "forecast": 30.1,
+      "change": 36.9
     },
     {
       "symbol": "LTTS",
-      "price": 4390.5,
-      "trailing": 29.0,
-      "ewma": 30.8,
-      "har": 34.1,
-      "forecast": 30.7,
-      "change": -0.3
-    },
-    {
-      "symbol": "SHYAMMETL",
-      "price": 1243.6,
-      "trailing": 19.1,
-      "ewma": 24.6,
-      "har": 28.9,
-      "forecast": 30.7,
-      "change": 24.9
-    },
-    {
-      "symbol": "UNIONBANK",
-      "price": 197.15,
-      "trailing": 37.9,
-      "ewma": 35.9,
-      "har": 32.4,
-      "forecast": 30.7,
-      "change": -14.6
-    },
-    {
-      "symbol": "AARTIIND",
-      "price": 437.0,
-      "trailing": 33.1,
-      "ewma": 32.7,
-      "har": 34.4,
-      "forecast": 30.7,
-      "change": -5.9
+      "price": 4415.8,
+      "trailing": 28.9,
+      "ewma": 29.9,
+      "har": 32.9,
+      "forecast": 30.1,
+      "change": 0.6
     },
     {
       "symbol": "ARVIND",
-      "price": 553.55,
-      "trailing": 34.6,
-      "ewma": 33.1,
-      "har": 33.1,
-      "forecast": 30.8,
-      "change": -7.0
-    },
-    {
-      "symbol": "M&MFIN",
-      "price": 263.05,
-      "trailing": 18.7,
-      "ewma": 23.0,
-      "har": 29.4,
-      "forecast": 30.8,
-      "change": 34.0
-    },
-    {
-      "symbol": "GRANULES",
-      "price": 811.9,
-      "trailing": 31.6,
-      "ewma": 33.8,
-      "har": 33.2,
-      "forecast": 30.8,
-      "change": -8.8
-    },
-    {
-      "symbol": "CUMMINSIND",
-      "price": 4212.8,
-      "trailing": 28.7,
-      "ewma": 36.7,
-      "har": 38.1,
-      "forecast": 30.8,
-      "change": -16.1
-    },
-    {
-      "symbol": "OBEROIRLTY",
-      "price": 1727.8,
-      "trailing": 24.2,
-      "ewma": 28.1,
-      "har": 29.8,
-      "forecast": 30.8,
-      "change": 9.5
-    },
-    {
-      "symbol": "SAGILITY",
-      "price": 40.45,
+      "price": 550.3,
       "trailing": 34.3,
-      "ewma": 31.6,
-      "har": 33.9,
-      "forecast": 31.0,
-      "change": -2.0
+      "ewma": 32.1,
+      "har": 32.9,
+      "forecast": 30.1,
+      "change": -6.2
     },
     {
-      "symbol": "MEDANTA",
-      "price": 1600.4,
-      "trailing": 27.6,
-      "ewma": 28.2,
-      "har": 30.7,
-      "forecast": 31.0,
-      "change": 9.9
-    },
-    {
-      "symbol": "SAIL",
-      "price": 145.9,
-      "trailing": 32.5,
-      "ewma": 36.9,
-      "har": 35.0,
-      "forecast": 31.1,
-      "change": -15.7
-    },
-    {
-      "symbol": "MPHASIS",
-      "price": 2279.5,
-      "trailing": 35.0,
-      "ewma": 31.8,
+      "symbol": "INDUSINDBK",
+      "price": 1004.5,
+      "trailing": 28.8,
+      "ewma": 32.4,
       "har": 34.0,
-      "forecast": 31.1,
-      "change": -2.0
-    },
-    {
-      "symbol": "EMCURE",
-      "price": 2201.9,
-      "trailing": 37.2,
-      "ewma": 35.0,
-      "har": 34.1,
-      "forecast": 31.2,
-      "change": -11.1
+      "forecast": 30.2,
+      "change": -6.7
     },
     {
       "symbol": "AMBUJACEM",
-      "price": 320.0,
-      "trailing": 24.2,
-      "ewma": 28.0,
+      "price": 321.85,
+      "trailing": 24.4,
+      "ewma": 27.2,
       "har": 30.3,
-      "forecast": 31.2,
-      "change": 11.3
+      "forecast": 30.2,
+      "change": 10.8
+    },
+    {
+      "symbol": "STARHEALTH",
+      "price": 650.45,
+      "trailing": 31.0,
+      "ewma": 31.4,
+      "har": 33.0,
+      "forecast": 30.2,
+      "change": -3.8
+    },
+    {
+      "symbol": "JSWINFRA",
+      "price": 332.35,
+      "trailing": 31.8,
+      "ewma": 29.7,
+      "har": 32.3,
+      "forecast": 30.4,
+      "change": 2.3
+    },
+    {
+      "symbol": "MEDANTA",
+      "price": 1584.5,
+      "trailing": 28.1,
+      "ewma": 27.6,
+      "har": 30.2,
+      "forecast": 30.5,
+      "change": 10.3
     },
     {
       "symbol": "UNOMINDA",
-      "price": 1420.0,
-      "trailing": 29.7,
-      "ewma": 33.3,
+      "price": 1413.4,
+      "trailing": 29.8,
+      "ewma": 32.3,
       "har": 35.6,
-      "forecast": 31.2,
-      "change": -6.1
-    },
-    {
-      "symbol": "ASTERDM",
-      "price": 857.7,
-      "trailing": 33.2,
-      "ewma": 33.6,
-      "har": 33.8,
-      "forecast": 31.3,
-      "change": -6.9
-    },
-    {
-      "symbol": "LTF",
-      "price": 261.75,
-      "trailing": 30.4,
-      "ewma": 34.0,
-      "har": 34.2,
-      "forecast": 31.3,
-      "change": -7.9
-    },
-    {
-      "symbol": "POONAWALLA",
-      "price": 523.0,
-      "trailing": 26.7,
-      "ewma": 29.0,
-      "har": 33.0,
-      "forecast": 31.3,
-      "change": 8.1
-    },
-    {
-      "symbol": "BANKINDIA",
-      "price": 160.2,
-      "trailing": 48.3,
-      "ewma": 42.5,
-      "har": 37.3,
-      "forecast": 31.3,
-      "change": -26.2
+      "forecast": 30.5,
+      "change": -5.7
     },
     {
       "symbol": "GODREJPROP",
-      "price": 1767.9,
-      "trailing": 30.4,
-      "ewma": 30.3,
-      "har": 33.2,
-      "forecast": 31.4,
-      "change": 3.6
+      "price": 1765.8,
+      "trailing": 29.2,
+      "ewma": 29.3,
+      "har": 32.6,
+      "forecast": 30.5,
+      "change": 3.9
     },
     {
-      "symbol": "ACMESOLAR",
-      "price": 409.35,
-      "trailing": 23.7,
-      "ewma": 24.9,
+      "symbol": "CUMMINSIND",
+      "price": 4191.9,
+      "trailing": 28.7,
+      "ewma": 35.7,
+      "har": 38.0,
+      "forecast": 30.5,
+      "change": -14.5
+    },
+    {
+      "symbol": "UNIONBANK",
+      "price": 195.2,
+      "trailing": 37.6,
+      "ewma": 35.1,
+      "har": 32.6,
+      "forecast": 30.6,
+      "change": -12.7
+    },
+    {
+      "symbol": "NAM-INDIA",
+      "price": 983.0,
+      "trailing": 26.6,
+      "ewma": 29.4,
       "har": 31.9,
-      "forecast": 31.4,
-      "change": 26.0
+      "forecast": 30.6,
+      "change": 3.9
     },
     {
-      "symbol": "COFORGE",
-      "price": 2290.0,
-      "trailing": 34.2,
-      "ewma": 33.0,
-      "har": 34.4,
-      "forecast": 31.4,
-      "change": -4.8
-    },
-    {
-      "symbol": "TMCV",
-      "price": 388.5,
-      "trailing": 33.3,
-      "ewma": 32.4,
-      "har": 34.0,
-      "forecast": 31.4,
-      "change": -3.1
-    },
-    {
-      "symbol": "ASHOKLEY",
-      "price": 133.44,
-      "trailing": 24.5,
-      "ewma": 30.8,
-      "har": 33.4,
-      "forecast": 31.4,
-      "change": 1.9
-    },
-    {
-      "symbol": "GLENMARK",
-      "price": 3361.3,
-      "trailing": 32.8,
-      "ewma": 34.1,
-      "har": 33.7,
-      "forecast": 31.4,
-      "change": -7.9
-    },
-    {
-      "symbol": "GPIL",
-      "price": 199.04,
-      "trailing": 28.6,
-      "ewma": 30.6,
-      "har": 33.4,
-      "forecast": 31.5,
-      "change": 2.8
-    },
-    {
-      "symbol": "KFINTECH",
-      "price": 995.0,
-      "trailing": 27.7,
-      "ewma": 30.4,
-      "har": 33.5,
-      "forecast": 31.5,
-      "change": 3.4
-    },
-    {
-      "symbol": "TATATECH",
-      "price": 657.9,
-      "trailing": 20.3,
-      "ewma": 26.2,
-      "har": 30.3,
-      "forecast": 31.5,
-      "change": 20.0
-    },
-    {
-      "symbol": "LICHSGFIN",
-      "price": 558.0,
-      "trailing": 36.4,
-      "ewma": 37.2,
-      "har": 36.7,
-      "forecast": 31.5,
-      "change": -15.3
-    },
-    {
-      "symbol": "KPITTECH",
-      "price": 528.0,
-      "trailing": 43.6,
-      "ewma": 34.8,
-      "har": 34.0,
-      "forecast": 31.6,
-      "change": -9.3
-    },
-    {
-      "symbol": "RVNL",
-      "price": 173.9,
-      "trailing": 21.7,
-      "ewma": 27.6,
-      "har": 31.2,
-      "forecast": 31.7,
-      "change": 14.6
-    },
-    {
-      "symbol": "MOTHERSON",
-      "price": 164.46,
-      "trailing": 23.8,
-      "ewma": 30.3,
-      "har": 32.4,
-      "forecast": 31.8,
-      "change": 4.8
-    },
-    {
-      "symbol": "TECHM",
-      "price": 918.0,
-      "trailing": 32.2,
-      "ewma": 98.3,
-      "har": 56.6,
-      "forecast": 31.8,
-      "change": -67.6
+      "symbol": "SHRIRAMFIN",
+      "price": 845.0,
+      "trailing": 24.0,
+      "ewma": 30.2,
+      "har": 34.8,
+      "forecast": 30.6,
+      "change": 1.5
     },
     {
       "symbol": "APLAPOLLO",
-      "price": 1570.0,
-      "trailing": 27.3,
-      "ewma": 50.6,
-      "har": 38.7,
+      "price": 1538.0,
+      "trailing": 27.0,
+      "ewma": 49.7,
+      "har": 40.1,
+      "forecast": 30.6,
+      "change": -38.4
+    },
+    {
+      "symbol": "EMCURE",
+      "price": 2218.1,
+      "trailing": 32.6,
+      "ewma": 34.1,
+      "har": 32.6,
+      "forecast": 30.6,
+      "change": -10.1
+    },
+    {
+      "symbol": "GLENMARK",
+      "price": 3374.7,
+      "trailing": 32.7,
+      "ewma": 33.1,
+      "har": 32.8,
+      "forecast": 30.7,
+      "change": -7.4
+    },
+    {
+      "symbol": "PAGEIND",
+      "price": 28745.0,
+      "trailing": 16.2,
+      "ewma": 26.5,
+      "har": 30.2,
+      "forecast": 30.7,
+      "change": 15.8
+    },
+    {
+      "symbol": "BANKINDIA",
+      "price": 160.55,
+      "trailing": 48.4,
+      "ewma": 41.2,
+      "har": 37.2,
+      "forecast": 30.7,
+      "change": -25.4
+    },
+    {
+      "symbol": "TIINDIA",
+      "price": 1969.7,
+      "trailing": 21.7,
+      "ewma": 27.1,
+      "har": 32.1,
+      "forecast": 30.8,
+      "change": 13.3
+    },
+    {
+      "symbol": "COFORGE",
+      "price": 2271.2,
+      "trailing": 34.2,
+      "ewma": 32.1,
+      "har": 32.5,
+      "forecast": 30.8,
+      "change": -4.3
+    },
+    {
+      "symbol": "EMAMILTD",
+      "price": 449.85,
+      "trailing": 31.4,
+      "ewma": 33.3,
+      "har": 31.5,
+      "forecast": 30.8,
+      "change": -7.4
+    },
+    {
+      "symbol": "TMCV",
+      "price": 400.7,
+      "trailing": 35.0,
+      "ewma": 33.7,
+      "har": 35.3,
+      "forecast": 30.8,
+      "change": -8.5
+    },
+    {
+      "symbol": "ASTERDM",
+      "price": 843.35,
+      "trailing": 34.2,
+      "ewma": 33.2,
+      "har": 32.3,
+      "forecast": 30.9,
+      "change": -6.9
+    },
+    {
+      "symbol": "GPIL",
+      "price": 198.47,
+      "trailing": 28.4,
+      "ewma": 29.7,
+      "har": 33.3,
+      "forecast": 31.0,
+      "change": 4.5
+    },
+    {
+      "symbol": "RVNL",
+      "price": 173.5,
+      "trailing": 19.9,
+      "ewma": 26.8,
+      "har": 30.8,
+      "forecast": 31.1,
+      "change": 15.9
+    },
+    {
+      "symbol": "WABAG",
+      "price": 1810.8,
+      "trailing": 21.1,
+      "ewma": 26.8,
+      "har": 32.0,
+      "forecast": 31.1,
+      "change": 16.1
+    },
+    {
+      "symbol": "KPITTECH",
+      "price": 530.85,
+      "trailing": 42.6,
+      "ewma": 33.8,
+      "har": 34.5,
+      "forecast": 31.3,
+      "change": -7.7
+    },
+    {
+      "symbol": "EXIDEIND",
+      "price": 407.6,
+      "trailing": 28.7,
+      "ewma": 31.8,
+      "har": 34.9,
+      "forecast": 31.3,
+      "change": -1.7
+    },
+    {
+      "symbol": "MOTHERSON",
+      "price": 163.3,
+      "trailing": 23.7,
+      "ewma": 29.5,
+      "har": 32.1,
+      "forecast": 31.3,
+      "change": 6.0
+    },
+    {
+      "symbol": "KFINTECH",
+      "price": 999.0,
+      "trailing": 26.8,
+      "ewma": 29.6,
+      "har": 31.7,
+      "forecast": 31.3,
+      "change": 6.0
+    },
+    {
+      "symbol": "SAIL",
+      "price": 143.9,
+      "trailing": 32.4,
+      "ewma": 36.2,
+      "har": 35.0,
+      "forecast": 31.3,
+      "change": -13.4
+    },
+    {
+      "symbol": "HINDCOPPER",
+      "price": 373.95,
+      "trailing": 36.9,
+      "ewma": 41.4,
+      "har": 37.5,
+      "forecast": 31.4,
+      "change": -24.3
+    },
+    {
+      "symbol": "LTF",
+      "price": 264.8,
+      "trailing": 30.6,
+      "ewma": 33.3,
+      "har": 34.0,
+      "forecast": 31.4,
+      "change": -5.7
+    },
+    {
+      "symbol": "OBEROIRLTY",
+      "price": 1702.0,
+      "trailing": 24.3,
+      "ewma": 27.9,
+      "har": 29.7,
+      "forecast": 31.4,
+      "change": 12.5
+    },
+    {
+      "symbol": "M&MFIN",
+      "price": 268.7,
+      "trailing": 19.5,
+      "ewma": 23.8,
+      "har": 29.6,
+      "forecast": 31.4,
+      "change": 32.1
+    },
+    {
+      "symbol": "MSUMI",
+      "price": 38.61,
+      "trailing": 33.6,
+      "ewma": 36.7,
+      "har": 35.5,
+      "forecast": 31.5,
+      "change": -14.1
+    },
+    {
+      "symbol": "GRWRHITECH",
+      "price": 7082.5,
+      "trailing": 37.1,
+      "ewma": 33.5,
+      "har": 34.8,
+      "forecast": 31.6,
+      "change": -5.6
+    },
+    {
+      "symbol": "TECHM",
+      "price": 914.5,
+      "trailing": 31.5,
+      "ewma": 95.4,
+      "har": 53.1,
+      "forecast": 31.6,
+      "change": -66.8
+    },
+    {
+      "symbol": "SOLARINDS",
+      "price": 20400.0,
+      "trailing": 18.7,
+      "ewma": 25.5,
+      "har": 28.9,
+      "forecast": 31.6,
+      "change": 23.9
+    },
+    {
+      "symbol": "GROWW",
+      "price": 248.95,
+      "trailing": 33.7,
+      "ewma": 33.3,
+      "har": 35.0,
+      "forecast": 31.6,
+      "change": -4.9
+    },
+    {
+      "symbol": "UPL",
+      "price": 473.05,
+      "trailing": 24.4,
+      "ewma": 27.9,
+      "har": 32.8,
+      "forecast": 31.7,
+      "change": 13.7
+    },
+    {
+      "symbol": "POONAWALLA",
+      "price": 528.05,
+      "trailing": 24.0,
+      "ewma": 28.4,
+      "har": 32.7,
+      "forecast": 31.7,
+      "change": 11.8
+    },
+    {
+      "symbol": "CGPOWER",
+      "price": 749.9,
+      "trailing": 29.1,
+      "ewma": 33.0,
+      "har": 34.8,
       "forecast": 31.8,
-      "change": -37.1
+      "change": -3.7
+    },
+    {
+      "symbol": "DALBHARAT",
+      "price": 1323.4,
+      "trailing": 18.0,
+      "ewma": 25.3,
+      "har": 31.6,
+      "forecast": 31.8,
+      "change": 25.7
+    },
+    {
+      "symbol": "TATATECH",
+      "price": 658.1,
+      "trailing": 19.7,
+      "ewma": 25.4,
+      "har": 29.9,
+      "forecast": 31.9,
+      "change": 25.3
     },
     {
       "symbol": "TRITURBINE",
-      "price": 472.0,
-      "trailing": 32.3,
-      "ewma": 31.1,
-      "har": 34.1,
+      "price": 462.5,
+      "trailing": 32.9,
+      "ewma": 31.2,
+      "har": 33.8,
       "forecast": 31.9,
       "change": 2.4
     },
     {
-      "symbol": "WABAG",
-      "price": 1810.2,
-      "trailing": 21.8,
-      "ewma": 27.7,
-      "har": 32.5,
-      "forecast": 31.9,
-      "change": 15.2
-    },
-    {
-      "symbol": "PAYTM",
-      "price": 1695.8,
-      "trailing": 32.7,
-      "ewma": 38.5,
-      "har": 37.9,
-      "forecast": 31.9,
-      "change": -17.2
-    },
-    {
-      "symbol": "EXIDEIND",
-      "price": 408.55,
-      "trailing": 29.8,
-      "ewma": 32.8,
-      "har": 35.1,
-      "forecast": 31.9,
-      "change": -2.7
-    },
-    {
-      "symbol": "SHRIPISTON",
-      "price": 4750.5,
-      "trailing": 36.7,
-      "ewma": 34.6,
-      "har": 32.8,
-      "forecast": 32.0,
-      "change": -7.5
-    },
-    {
-      "symbol": "CGPOWER",
-      "price": 762.0,
-      "trailing": 28.8,
-      "ewma": 33.4,
-      "har": 34.7,
-      "forecast": 32.0,
-      "change": -4.4
-    },
-    {
-      "symbol": "DALBHARAT",
-      "price": 1321.2,
-      "trailing": 17.9,
-      "ewma": 26.1,
-      "har": 31.8,
-      "forecast": 32.1,
-      "change": 22.9
-    },
-    {
-      "symbol": "BHEL",
-      "price": 443.25,
-      "trailing": 32.1,
-      "ewma": 37.0,
-      "har": 37.4,
-      "forecast": 32.1,
-      "change": -13.2
-    },
-    {
-      "symbol": "SOLARINDS",
-      "price": 20250.0,
-      "trailing": 18.5,
-      "ewma": 26.2,
-      "har": 30.1,
-      "forecast": 32.1,
-      "change": 22.8
-    },
-    {
-      "symbol": "HONASA",
-      "price": 582.0,
-      "trailing": 33.4,
-      "ewma": 33.2,
-      "har": 33.8,
-      "forecast": 32.2,
-      "change": -3.3
-    },
-    {
-      "symbol": "NATIONALUM",
-      "price": 283.6,
-      "trailing": 33.7,
-      "ewma": 38.8,
-      "har": 36.8,
-      "forecast": 32.2,
-      "change": -17.1
-    },
-    {
-      "symbol": "SYNGENE",
-      "price": 442.15,
-      "trailing": 46.3,
-      "ewma": 42.7,
-      "har": 40.8,
-      "forecast": 32.3,
-      "change": -24.4
-    },
-    {
-      "symbol": "TIINDIA",
-      "price": 1961.3,
-      "trailing": 21.5,
-      "ewma": 27.9,
-      "har": 32.1,
-      "forecast": 32.3,
-      "change": 15.6
-    },
-    {
       "symbol": "BAJAJHLDNG",
-      "price": 11823.0,
-      "trailing": 29.8,
-      "ewma": 32.3,
-      "har": 33.4,
-      "forecast": 32.3,
-      "change": 0.2
-    },
-    {
-      "symbol": "MSUMI",
-      "price": 38.03,
-      "trailing": 33.1,
-      "ewma": 37.3,
-      "har": 35.4,
-      "forecast": 32.3,
-      "change": -13.4
-    },
-    {
-      "symbol": "GROWW",
-      "price": 249.0,
-      "trailing": 33.7,
-      "ewma": 34.3,
-      "har": 35.2,
-      "forecast": 32.4,
-      "change": -5.6
-    },
-    {
-      "symbol": "BSE",
-      "price": 4149.9,
-      "trailing": 47.8,
-      "ewma": 47.4,
-      "har": 39.9,
-      "forecast": 32.6,
-      "change": -31.3
-    },
-    {
-      "symbol": "GRWRHITECH",
-      "price": 7103.0,
-      "trailing": 37.2,
-      "ewma": 34.5,
-      "har": 34.9,
-      "forecast": 32.6,
-      "change": -5.6
-    },
-    {
-      "symbol": "CLEANMAX",
-      "price": 1290.4,
-      "trailing": 27.0,
-      "ewma": 31.9,
-      "har": 34.2,
-      "forecast": 32.6,
-      "change": 2.1
-    },
-    {
-      "symbol": "ENDURANCE",
-      "price": 3148.6,
-      "trailing": 42.2,
-      "ewma": 40.6,
-      "har": 36.3,
-      "forecast": 32.7,
-      "change": -19.6
-    },
-    {
-      "symbol": "EDELWEISS",
-      "price": 109.6,
-      "trailing": 31.8,
-      "ewma": 31.2,
-      "har": 33.7,
-      "forecast": 32.7,
-      "change": 4.8
-    },
-    {
-      "symbol": "CRAFTSMAN",
-      "price": 14001.0,
-      "trailing": 36.5,
-      "ewma": 35.1,
-      "har": 34.9,
-      "forecast": 32.7,
-      "change": -7.0
-    },
-    {
-      "symbol": "BLUEJET",
-      "price": 478.8,
-      "trailing": 33.7,
-      "ewma": 32.4,
-      "har": 35.4,
-      "forecast": 32.7,
-      "change": 1.2
-    },
-    {
-      "symbol": "NAVINFLUOR",
-      "price": 11193.0,
-      "trailing": 31.8,
-      "ewma": 33.9,
-      "har": 35.4,
-      "forecast": 32.8,
-      "change": -3.3
-    },
-    {
-      "symbol": "PIRAMALFIN",
-      "price": 1794.5,
-      "trailing": 40.7,
-      "ewma": 40.1,
-      "har": 38.8,
-      "forecast": 32.8,
-      "change": -18.2
-    },
-    {
-      "symbol": "SHRIRAMFIN",
-      "price": 841.8,
-      "trailing": 23.9,
-      "ewma": 31.1,
-      "har": 34.7,
-      "forecast": 32.9,
-      "change": 5.8
-    },
-    {
-      "symbol": "SKIPPER",
-      "price": 477.15,
-      "trailing": 25.7,
-      "ewma": 28.5,
-      "har": 33.5,
-      "forecast": 33.0,
-      "change": 15.8
-    },
-    {
-      "symbol": "UPL",
-      "price": 473.2,
-      "trailing": 24.3,
-      "ewma": 28.7,
-      "har": 32.8,
-      "forecast": 33.0,
-      "change": 14.9
-    },
-    {
-      "symbol": "MOTILALOFS",
-      "price": 1352.0,
-      "trailing": 28.0,
-      "ewma": 30.8,
-      "har": 35.4,
-      "forecast": 33.0,
-      "change": 7.3
-    },
-    {
-      "symbol": "BDL",
-      "price": 1070.7,
-      "trailing": 16.4,
-      "ewma": 24.8,
-      "har": 29.2,
-      "forecast": 33.0,
-      "change": 33.0
-    },
-    {
-      "symbol": "YATHARTH",
-      "price": 1062.5,
-      "trailing": 33.8,
-      "ewma": 32.5,
-      "har": 35.8,
-      "forecast": 33.0,
+      "price": 11738.0,
+      "trailing": 28.5,
+      "ewma": 31.4,
+      "har": 33.0,
+      "forecast": 31.9,
       "change": 1.7
     },
     {
-      "symbol": "SWANCORP",
-      "price": 248.05,
-      "trailing": 44.4,
-      "ewma": 36.7,
-      "har": 37.1,
-      "forecast": 33.3,
-      "change": -9.5
-    },
-    {
-      "symbol": "CROMPTON",
-      "price": 213.17,
-      "trailing": 49.0,
-      "ewma": 42.3,
-      "har": 39.6,
-      "forecast": 33.4,
-      "change": -21.0
-    },
-    {
-      "symbol": "MEESHO",
-      "price": 277.95,
-      "trailing": 26.2,
-      "ewma": 28.3,
-      "har": 33.3,
-      "forecast": 33.5,
-      "change": 18.1
-    },
-    {
-      "symbol": "GESHIP",
-      "price": 1510.6,
-      "trailing": 44.4,
-      "ewma": 39.2,
-      "har": 37.4,
-      "forecast": 33.5,
-      "change": -14.7
-    },
-    {
-      "symbol": "FORCEMOT",
-      "price": 27200.0,
-      "trailing": 33.5,
-      "ewma": 33.2,
-      "har": 32.5,
-      "forecast": 33.6,
-      "change": 1.0
-    },
-    {
-      "symbol": "SAMMAANCAP",
-      "price": 117.8,
-      "trailing": 44.4,
-      "ewma": 39.1,
-      "har": 39.3,
-      "forecast": 33.6,
-      "change": -14.2
-    },
-    {
-      "symbol": "PRICOLLTD",
-      "price": 570.0,
-      "trailing": 21.7,
-      "ewma": 37.5,
-      "har": 37.1,
-      "forecast": 33.6,
-      "change": -10.4
-    },
-    {
-      "symbol": "NLCINDIA",
-      "price": 208.66,
-      "trailing": 34.0,
-      "ewma": 37.9,
-      "har": 37.2,
-      "forecast": 33.7,
-      "change": -11.2
-    },
-    {
-      "symbol": "VIYASH",
-      "price": 221.76,
-      "trailing": 32.1,
-      "ewma": 34.6,
-      "har": 35.0,
-      "forecast": 33.7,
-      "change": -2.7
-    },
-    {
-      "symbol": "HBLENGINE",
-      "price": 738.4,
-      "trailing": 26.6,
-      "ewma": 32.8,
-      "har": 39.2,
-      "forecast": 33.8,
-      "change": 3.2
-    },
-    {
-      "symbol": "PVRINOX",
-      "price": 1607.5,
-      "trailing": 29.3,
-      "ewma": 31.9,
-      "har": 34.5,
-      "forecast": 33.9,
-      "change": 6.3
-    },
-    {
-      "symbol": "THELEELA",
-      "price": 779.5,
-      "trailing": 31.2,
-      "ewma": 32.3,
-      "har": 36.0,
-      "forecast": 33.9,
-      "change": 5.0
-    },
-    {
-      "symbol": "FSL",
-      "price": 283.7,
-      "trailing": 31.6,
-      "ewma": 29.6,
-      "har": 32.2,
-      "forecast": 34.0,
-      "change": 15.0
-    },
-    {
-      "symbol": "ENRIN",
-      "price": 3318.0,
-      "trailing": 22.8,
-      "ewma": 29.9,
-      "har": 33.5,
-      "forecast": 34.0,
-      "change": 13.6
-    },
-    {
-      "symbol": "MCX",
-      "price": 3908.5,
-      "trailing": 30.4,
-      "ewma": 36.0,
-      "har": 36.8,
-      "forecast": 34.1,
-      "change": -5.4
-    },
-    {
-      "symbol": "FLUOROCHEM",
-      "price": 5527.1,
-      "trailing": 40.9,
-      "ewma": 41.9,
-      "har": 37.5,
-      "forecast": 34.1,
-      "change": -18.5
-    },
-    {
-      "symbol": "JAINREC",
-      "price": 307.2,
-      "trailing": 34.4,
-      "ewma": 33.6,
-      "har": 32.7,
-      "forecast": 34.4,
-      "change": 2.1
-    },
-    {
-      "symbol": "KEC",
-      "price": 302.55,
-      "trailing": 42.7,
-      "ewma": 39.8,
-      "har": 39.4,
-      "forecast": 34.4,
-      "change": -13.5
-    },
-    {
-      "symbol": "CAPLIPOINT",
-      "price": 2010.7,
-      "trailing": 28.4,
-      "ewma": 33.1,
-      "har": 34.0,
-      "forecast": 34.4,
-      "change": 4.0
-    },
-    {
-      "symbol": "OLECTRA",
-      "price": 955.1,
-      "trailing": 66.1,
-      "ewma": 63.8,
-      "har": 44.8,
-      "forecast": 34.4,
-      "change": -46.0
-    },
-    {
-      "symbol": "ABDL",
-      "price": 850.25,
-      "trailing": 33.8,
-      "ewma": 32.7,
-      "har": 33.4,
-      "forecast": 34.5,
-      "change": 5.5
-    },
-    {
-      "symbol": "ADANIENSOL",
-      "price": 1231.3,
-      "trailing": 31.6,
-      "ewma": 34.2,
-      "har": 35.9,
-      "forecast": 34.5,
-      "change": 0.9
-    },
-    {
-      "symbol": "SJS",
-      "price": 2229.3,
-      "trailing": 24.6,
-      "ewma": 33.5,
-      "har": 35.8,
-      "forecast": 34.5,
-      "change": 2.9
-    },
-    {
-      "symbol": "NAZARA",
-      "price": 371.75,
-      "trailing": 33.8,
-      "ewma": 36.7,
-      "har": 34.7,
-      "forecast": 34.5,
-      "change": -5.8
-    },
-    {
-      "symbol": "ATGL",
-      "price": 454.2,
-      "trailing": 31.0,
-      "ewma": 37.6,
-      "har": 32.3,
-      "forecast": 34.6,
-      "change": -8.2
-    },
-    {
-      "symbol": "TIMETECHNO",
-      "price": 202.47,
-      "trailing": 35.9,
-      "ewma": 36.3,
-      "har": 36.7,
-      "forecast": 34.6,
-      "change": -4.5
-    },
-    {
-      "symbol": "KEI",
-      "price": 3718.0,
-      "trailing": 39.0,
-      "ewma": 42.5,
-      "har": 39.1,
-      "forecast": 34.7,
-      "change": -18.4
-    },
-    {
-      "symbol": "VOLTAS",
-      "price": 1074.4,
-      "trailing": 30.7,
-      "ewma": 36.2,
-      "har": 36.1,
-      "forecast": 34.8,
-      "change": -4.1
-    },
-    {
-      "symbol": "ZENSARTECH",
-      "price": 557.45,
-      "trailing": 32.7,
-      "ewma": 32.8,
-      "har": 35.6,
-      "forecast": 34.8,
-      "change": 6.0
-    },
-    {
-      "symbol": "CREDITACC",
-      "price": 879.6,
-      "trailing": 24.8,
-      "ewma": 31.3,
-      "har": 34.4,
-      "forecast": 34.8,
-      "change": 11.3
-    },
-    {
-      "symbol": "PREMIERENE",
-      "price": 694.0,
-      "trailing": 35.0,
-      "ewma": 36.0,
-      "har": 32.2,
-      "forecast": 34.9,
-      "change": -3.1
-    },
-    {
-      "symbol": "GODFRYPHLP",
-      "price": 1568.0,
-      "trailing": 21.8,
-      "ewma": 27.9,
-      "har": 29.2,
-      "forecast": 35.0,
-      "change": 25.3
-    },
-    {
-      "symbol": "PPLPHARMA",
-      "price": 270.42,
-      "trailing": 29.7,
-      "ewma": 36.0,
-      "har": 39.1,
-      "forecast": 35.1,
-      "change": -2.6
-    },
-    {
-      "symbol": "PRESTIGE",
-      "price": 1670.0,
-      "trailing": 26.8,
-      "ewma": 34.4,
-      "har": 34.9,
-      "forecast": 35.1,
-      "change": 1.8
-    },
-    {
-      "symbol": "PAISALO",
-      "price": 70.45,
-      "trailing": 38.7,
-      "ewma": 40.2,
-      "har": 35.8,
-      "forecast": 35.2,
-      "change": -12.4
-    },
-    {
-      "symbol": "ANGELONE",
-      "price": 388.8,
-      "trailing": 36.2,
-      "ewma": 39.4,
-      "har": 37.9,
-      "forecast": 35.3,
-      "change": -10.6
-    },
-    {
-      "symbol": "CHOICEIN",
-      "price": 363.85,
-      "trailing": 171.3,
-      "ewma": 151.7,
-      "har": 59.7,
-      "forecast": 35.3,
-      "change": -76.7
-    },
-    {
-      "symbol": "JINDALSAW",
-      "price": 226.81,
-      "trailing": 30.6,
-      "ewma": 35.1,
-      "har": 39.4,
-      "forecast": 35.3,
-      "change": 0.4
-    },
-    {
-      "symbol": "DIXON",
-      "price": 11699.0,
-      "trailing": 41.1,
-      "ewma": 41.2,
-      "har": 39.9,
-      "forecast": 35.3,
-      "change": -14.3
-    },
-    {
-      "symbol": "THERMAX",
-      "price": 2606.9,
-      "trailing": 31.7,
-      "ewma": 37.6,
-      "har": 40.1,
-      "forecast": 35.3,
-      "change": -6.1
-    },
-    {
-      "symbol": "BSOFT",
-      "price": 261.4,
-      "trailing": 32.2,
-      "ewma": 32.0,
-      "har": 36.4,
-      "forecast": 35.3,
-      "change": 10.5
-    },
-    {
-      "symbol": "VMM",
-      "price": 84.9,
-      "trailing": 45.7,
-      "ewma": 43.1,
-      "har": 38.2,
-      "forecast": 35.3,
-      "change": -18.0
-    },
-    {
-      "symbol": "MIDHANI",
-      "price": 382.25,
-      "trailing": 30.1,
-      "ewma": 31.8,
-      "har": 34.2,
-      "forecast": 35.5,
-      "change": 11.7
-    },
-    {
-      "symbol": "SENORES",
-      "price": 1170.6,
-      "trailing": 27.0,
-      "ewma": 33.3,
-      "har": 37.6,
-      "forecast": 35.5,
-      "change": 6.5
-    },
-    {
-      "symbol": "ACE",
-      "price": 1359.0,
-      "trailing": 25.3,
-      "ewma": 31.7,
-      "har": 33.6,
-      "forecast": 35.5,
-      "change": 12.0
-    },
-    {
-      "symbol": "SUZLON",
-      "price": 30.8,
-      "trailing": 30.1,
-      "ewma": 35.1,
-      "har": 36.2,
-      "forecast": 35.6,
-      "change": 1.4
-    },
-    {
-      "symbol": "JAYNECOIND",
-      "price": 85.65,
-      "trailing": 36.1,
-      "ewma": 35.5,
-      "har": 35.9,
-      "forecast": 35.6,
-      "change": 0.3
-    },
-    {
-      "symbol": "IREDA",
-      "price": 114.16,
-      "trailing": 37.9,
-      "ewma": 41.6,
-      "har": 38.0,
-      "forecast": 35.6,
-      "change": -14.5
-    },
-    {
-      "symbol": "BLUESTARCO",
-      "price": 1567.0,
-      "trailing": 29.1,
-      "ewma": 34.1,
-      "har": 34.4,
-      "forecast": 35.7,
-      "change": 4.6
-    },
-    {
-      "symbol": "UJJIVANSFB",
-      "price": 52.4,
-      "trailing": 30.5,
-      "ewma": 33.4,
-      "har": 36.9,
-      "forecast": 35.8,
-      "change": 7.3
-    },
-    {
-      "symbol": "GRAPHITE",
-      "price": 770.4,
-      "trailing": 42.1,
-      "ewma": 40.3,
-      "har": 35.9,
-      "forecast": 35.9,
-      "change": -11.1
-    },
-    {
-      "symbol": "TATACHEM",
-      "price": 638.25,
-      "trailing": 40.8,
-      "ewma": 36.5,
-      "har": 36.3,
-      "forecast": 35.9,
-      "change": -1.5
-    },
-    {
-      "symbol": "SANSERA",
-      "price": 5486.9,
-      "trailing": 27.4,
-      "ewma": 33.4,
-      "har": 35.6,
-      "forecast": 35.9,
-      "change": 7.6
-    },
-    {
-      "symbol": "FIVESTAR",
-      "price": 344.8,
-      "trailing": 27.7,
-      "ewma": 32.9,
-      "har": 35.4,
-      "forecast": 35.9,
-      "change": 9.1
-    },
-    {
-      "symbol": "BANDHANBNK",
-      "price": 148.5,
-      "trailing": 27.3,
-      "ewma": 30.6,
-      "har": 35.6,
-      "forecast": 35.9,
-      "change": 17.3
-    },
-    {
-      "symbol": "GMDCLTD",
-      "price": 430.4,
-      "trailing": 45.1,
-      "ewma": 48.7,
-      "har": 42.1,
-      "forecast": 36.0,
-      "change": -26.2
-    },
-    {
-      "symbol": "POWERINDIA",
-      "price": 30400.0,
-      "trailing": 38.8,
-      "ewma": 44.3,
-      "har": 41.5,
-      "forecast": 36.0,
-      "change": -18.6
-    },
-    {
-      "symbol": "LAURUSLABS",
-      "price": 2687.0,
-      "trailing": 52.9,
-      "ewma": 53.2,
-      "har": 43.5,
-      "forecast": 36.1,
-      "change": -32.2
-    },
-    {
-      "symbol": "GVT&D",
-      "price": 3934.9,
-      "trailing": 37.6,
-      "ewma": 39.9,
-      "har": 38.3,
-      "forecast": 36.1,
-      "change": -9.4
-    },
-    {
-      "symbol": "AKUMS",
-      "price": 906.9,
-      "trailing": 41.3,
-      "ewma": 41.8,
-      "har": 38.3,
-      "forecast": 36.2,
-      "change": -13.3
-    },
-    {
-      "symbol": "PGEL",
-      "price": 517.95,
-      "trailing": 33.2,
-      "ewma": 36.6,
-      "har": 37.8,
-      "forecast": 36.2,
-      "change": -1.0
-    },
-    {
-      "symbol": "JYOTICNC",
-      "price": 1229.8,
-      "trailing": 32.5,
-      "ewma": 34.2,
-      "har": 36.6,
-      "forecast": 36.5,
-      "change": 6.7
-    },
-    {
-      "symbol": "MARKSANS",
-      "price": 272.0,
-      "trailing": 35.0,
-      "ewma": 36.2,
-      "har": 35.9,
-      "forecast": 36.7,
-      "change": 1.4
-    },
-    {
-      "symbol": "ONESOURCE",
-      "price": 1378.2,
-      "trailing": 31.8,
-      "ewma": 35.7,
-      "har": 38.1,
-      "forecast": 36.8,
-      "change": 3.3
-    },
-    {
-      "symbol": "SOUTHBANK",
-      "price": 45.9,
-      "trailing": 43.5,
-      "ewma": 41.2,
-      "har": 36.8,
-      "forecast": 36.9,
-      "change": -10.5
-    },
-    {
-      "symbol": "NETWEB",
-      "price": 3983.9,
-      "trailing": 35.3,
-      "ewma": 36.6,
-      "har": 38.4,
-      "forecast": 36.9,
-      "change": 0.8
-    },
-    {
-      "symbol": "APTUS",
-      "price": 162.69,
-      "trailing": 27.1,
-      "ewma": 34.8,
-      "har": 36.7,
-      "forecast": 36.9,
+      "symbol": "SKIPPER",
+      "price": 485.15,
+      "trailing": 25.7,
+      "ewma": 28.4,
+      "har": 33.8,
+      "forecast": 31.9,
+      "change": 12.6
+    },
+    {
+      "symbol": "EDELWEISS",
+      "price": 109.71,
+      "trailing": 31.4,
+      "ewma": 30.2,
+      "har": 33.1,
+      "forecast": 32.0,
       "change": 5.9
     },
     {
-      "symbol": "PTCIL",
-      "price": 25670.0,
-      "trailing": 48.4,
-      "ewma": 42.1,
-      "har": 39.2,
-      "forecast": 36.9,
-      "change": -12.3
-    },
-    {
-      "symbol": "FRACTAL",
-      "price": 849.9,
-      "trailing": 32.7,
-      "ewma": 38.3,
-      "har": 41.0,
-      "forecast": 36.9,
-      "change": -3.6
-    },
-    {
-      "symbol": "SAILIFE",
-      "price": 2186.3,
-      "trailing": 35.4,
-      "ewma": 38.6,
-      "har": 37.5,
-      "forecast": 37.0,
-      "change": -4.1
-    },
-    {
-      "symbol": "SHADOWFAX",
-      "price": 333.95,
+      "symbol": "NATIONALUM",
+      "price": 280.3,
       "trailing": 33.8,
-      "ewma": 36.5,
-      "har": 37.5,
-      "forecast": 37.0,
-      "change": 1.6
-    },
-    {
-      "symbol": "WAAREEENER",
-      "price": 1826.0,
-      "trailing": 41.3,
-      "ewma": 42.6,
-      "har": 36.1,
-      "forecast": 37.1,
-      "change": -13.1
-    },
-    {
-      "symbol": "ASTRAMICRO",
-      "price": 1870.7,
-      "trailing": 38.0,
-      "ewma": 38.5,
-      "har": 37.8,
-      "forecast": 37.1,
-      "change": -3.7
-    },
-    {
-      "symbol": "SEDEMAC",
-      "price": 3754.7,
-      "trailing": 41.2,
-      "ewma": 41.5,
-      "har": 37.7,
-      "forecast": 37.1,
-      "change": -10.5
-    },
-    {
-      "symbol": "VAML",
-      "price": 346.25,
-      "trailing": 38.4,
-      "ewma": 38.4,
+      "ewma": 37.9,
       "har": 36.8,
-      "forecast": 37.2,
-      "change": -3.2
+      "forecast": 32.1,
+      "change": -15.2
     },
     {
-      "symbol": "SAMBHV",
-      "price": 183.0,
-      "trailing": 25.5,
-      "ewma": 35.5,
-      "har": 35.3,
-      "forecast": 37.2,
-      "change": 5.0
-    },
-    {
-      "symbol": "KISSHT",
-      "price": 314.65,
-      "trailing": 20.6,
-      "ewma": 27.3,
-      "har": 32.1,
-      "forecast": 37.3,
-      "change": 36.3
-    },
-    {
-      "symbol": "AZAD",
-      "price": 2552.0,
-      "trailing": 34.4,
-      "ewma": 38.6,
-      "har": 37.2,
-      "forecast": 37.3,
-      "change": -3.5
-    },
-    {
-      "symbol": "WELSPUNLIV",
-      "price": 271.65,
-      "trailing": 38.0,
-      "ewma": 42.8,
-      "har": 40.2,
-      "forecast": 37.3,
-      "change": -12.8
-    },
-    {
-      "symbol": "FIRSTCRY",
-      "price": 161.97,
-      "trailing": 38.1,
-      "ewma": 40.4,
-      "har": 39.2,
-      "forecast": 37.4,
-      "change": -7.4
-    },
-    {
-      "symbol": "PWL",
-      "price": 141.86,
-      "trailing": 35.5,
-      "ewma": 36.6,
-      "har": 37.8,
-      "forecast": 37.4,
-      "change": 2.2
-    },
-    {
-      "symbol": "ACUTAAS",
-      "price": 4255.0,
-      "trailing": 31.8,
-      "ewma": 37.0,
-      "har": 39.4,
-      "forecast": 37.4,
-      "change": 1.1
-    },
-    {
-      "symbol": "KARURVYSYA",
-      "price": 304.0,
-      "trailing": 45.9,
-      "ewma": 42.5,
-      "har": 39.4,
-      "forecast": 37.5,
-      "change": -11.8
-    },
-    {
-      "symbol": "CYIENT",
-      "price": 1433.9,
-      "trailing": 48.6,
-      "ewma": 43.2,
-      "har": 40.8,
-      "forecast": 37.5,
-      "change": -13.2
-    },
-    {
-      "symbol": "SENCO",
-      "price": 266.6,
-      "trailing": 20.2,
-      "ewma": 29.5,
-      "har": 31.8,
-      "forecast": 37.5,
-      "change": 27.3
-    },
-    {
-      "symbol": "RBA",
-      "price": 87.68,
-      "trailing": 37.4,
-      "ewma": 34.1,
-      "har": 36.2,
-      "forecast": 37.5,
-      "change": 10.1
-    },
-    {
-      "symbol": "ADANIGREEN",
-      "price": 1061.4,
-      "trailing": 25.0,
-      "ewma": 32.1,
-      "har": 34.5,
-      "forecast": 37.6,
-      "change": 17.1
-    },
-    {
-      "symbol": "AMBER",
-      "price": 6100.0,
-      "trailing": 25.8,
-      "ewma": 34.6,
-      "har": 36.8,
-      "forecast": 37.6,
-      "change": 8.7
-    },
-    {
-      "symbol": "KTKBANK",
-      "price": 265.05,
+      "symbol": "SHRIPISTON",
+      "price": 4716.7,
       "trailing": 36.3,
-      "ewma": 39.5,
-      "har": 35.6,
-      "forecast": 37.7,
-      "change": -4.4
-    },
-    {
-      "symbol": "LODHA",
-      "price": 1280.0,
-      "trailing": 36.4,
-      "ewma": 39.0,
-      "har": 38.4,
-      "forecast": 37.7,
-      "change": -3.2
-    },
-    {
-      "symbol": "BOSCHLTD",
-      "price": 2855.0,
-      "trailing": 52.1,
-      "ewma": 53.3,
-      "har": 41.8,
-      "forecast": 37.7,
-      "change": -29.2
-    },
-    {
-      "symbol": "REDINGTON",
-      "price": 316.15,
-      "trailing": 38.7,
-      "ewma": 40.9,
-      "har": 41.4,
-      "forecast": 37.7,
-      "change": -7.6
-    },
-    {
-      "symbol": "AVANTIFEED",
-      "price": 731.35,
-      "trailing": 59.1,
-      "ewma": 52.2,
-      "har": 42.1,
-      "forecast": 37.8,
-      "change": -27.5
-    },
-    {
-      "symbol": "AEGISVOPAK",
-      "price": 311.75,
-      "trailing": 19.0,
-      "ewma": 30.7,
+      "ewma": 33.6,
       "har": 33.6,
-      "forecast": 37.8,
-      "change": 23.3
+      "forecast": 32.2,
+      "change": -4.3
     },
     {
-      "symbol": "PARADEEP",
-      "price": 140.83,
-      "trailing": 39.9,
-      "ewma": 38.1,
+      "symbol": "PIRAMALFIN",
+      "price": 1844.4,
+      "trailing": 41.6,
+      "ewma": 40.4,
+      "har": 38.8,
+      "forecast": 32.2,
+      "change": -20.2
+    },
+    {
+      "symbol": "BSE",
+      "price": 4170.0,
+      "trailing": 46.7,
+      "ewma": 46.0,
+      "har": 39.4,
+      "forecast": 32.2,
+      "change": -29.9
+    },
+    {
+      "symbol": "BDL",
+      "price": 1067.0,
+      "trailing": 16.3,
+      "ewma": 24.1,
+      "har": 29.0,
+      "forecast": 32.2,
+      "change": 33.6
+    },
+    {
+      "symbol": "YATHARTH",
+      "price": 1062.9,
+      "trailing": 33.5,
+      "ewma": 31.5,
+      "har": 34.3,
+      "forecast": 32.2,
+      "change": 2.3
+    },
+    {
+      "symbol": "BHEL",
+      "price": 430.0,
+      "trailing": 33.8,
+      "ewma": 37.7,
+      "har": 37.9,
+      "forecast": 32.4,
+      "change": -14.1
+    },
+    {
+      "symbol": "AGIIL",
+      "price": 153.33,
+      "trailing": 121.3,
+      "ewma": 122.0,
+      "har": 63.7,
+      "forecast": 32.4,
+      "change": -73.4
+    },
+    {
+      "symbol": "LICHSGFIN",
+      "price": 551.35,
+      "trailing": 36.4,
+      "ewma": 36.4,
+      "har": 35.1,
+      "forecast": 32.4,
+      "change": -10.8
+    },
+    {
+      "symbol": "ENDURANCE",
+      "price": 3151.3,
+      "trailing": 41.6,
+      "ewma": 39.4,
+      "har": 35.6,
+      "forecast": 32.6,
+      "change": -17.3
+    },
+    {
+      "symbol": "CRAFTSMAN",
+      "price": 13788.0,
+      "trailing": 36.7,
+      "ewma": 34.6,
+      "har": 35.3,
+      "forecast": 32.7,
+      "change": -5.4
+    },
+    {
+      "symbol": "SYNGENE",
+      "price": 446.9,
+      "trailing": 46.1,
+      "ewma": 41.6,
+      "har": 40.6,
+      "forecast": 32.7,
+      "change": -21.3
+    },
+    {
+      "symbol": "ASHOKLEY",
+      "price": 134.47,
+      "trailing": 22.6,
+      "ewma": 30.0,
+      "har": 33.4,
+      "forecast": 32.7,
+      "change": 9.0
+    },
+    {
+      "symbol": "PAYTM",
+      "price": 1708.0,
+      "trailing": 30.3,
+      "ewma": 37.5,
       "har": 36.5,
-      "forecast": 37.9,
-      "change": -0.5
+      "forecast": 32.7,
+      "change": -12.6
     },
     {
-      "symbol": "AFFLE",
-      "price": 1536.8,
-      "trailing": 46.0,
-      "ewma": 45.4,
-      "har": 40.8,
-      "forecast": 37.9,
-      "change": -16.6
+      "symbol": "ACMESOLAR",
+      "price": 404.85,
+      "trailing": 17.3,
+      "ewma": 24.5,
+      "har": 31.2,
+      "forecast": 32.8,
+      "change": 33.9
     },
     {
-      "symbol": "ZENTEC",
-      "price": 1827.8,
-      "trailing": 42.7,
-      "ewma": 40.9,
-      "har": 39.1,
-      "forecast": 38.0,
-      "change": -7.2
+      "symbol": "BLUEJET",
+      "price": 491.05,
+      "trailing": 35.1,
+      "ewma": 32.9,
+      "har": 36.5,
+      "forecast": 32.8,
+      "change": -0.3
     },
     {
-      "symbol": "DEEPAKFERT",
-      "price": 1368.8,
-      "trailing": 20.5,
-      "ewma": 32.4,
-      "har": 36.2,
-      "forecast": 38.0,
-      "change": 17.1
+      "symbol": "HBLENGINE",
+      "price": 743.0,
+      "trailing": 25.7,
+      "ewma": 31.9,
+      "har": 38.9,
+      "forecast": 32.9,
+      "change": 3.2
     },
     {
-      "symbol": "WELCORP",
-      "price": 2345.0,
-      "trailing": 35.4,
-      "ewma": 38.7,
-      "har": 40.0,
-      "forecast": 38.0,
+      "symbol": "VIYASH",
+      "price": 221.32,
+      "trailing": 31.9,
+      "ewma": 33.6,
+      "har": 34.7,
+      "forecast": 33.0,
       "change": -1.8
     },
     {
-      "symbol": "AETHER",
-      "price": 2109.7,
-      "trailing": 38.0,
-      "ewma": 39.6,
-      "har": 40.4,
-      "forecast": 38.0,
-      "change": -4.1
+      "symbol": "NLCINDIA",
+      "price": 209.82,
+      "trailing": 34.0,
+      "ewma": 36.8,
+      "har": 37.2,
+      "forecast": 33.0,
+      "change": -10.3
+    },
+    {
+      "symbol": "SWANCORP",
+      "price": 246.26,
+      "trailing": 43.9,
+      "ewma": 35.7,
+      "har": 36.0,
+      "forecast": 33.1,
+      "change": -7.4
+    },
+    {
+      "symbol": "CHOICEIN",
+      "price": 360.4,
+      "trailing": 171.2,
+      "ewma": 147.1,
+      "har": 61.5,
+      "forecast": 33.2,
+      "change": -77.5
+    },
+    {
+      "symbol": "HONASA",
+      "price": 604.8,
+      "trailing": 34.5,
+      "ewma": 35.7,
+      "har": 35.1,
+      "forecast": 33.2,
+      "change": -6.9
+    },
+    {
+      "symbol": "CREDITACC",
+      "price": 892.85,
+      "trailing": 25.5,
+      "ewma": 30.9,
+      "har": 33.7,
+      "forecast": 33.2,
+      "change": 7.6
+    },
+    {
+      "symbol": "PVRINOX",
+      "price": 1607.6,
+      "trailing": 29.0,
+      "ewma": 30.9,
+      "har": 33.3,
+      "forecast": 33.2,
+      "change": 7.5
+    },
+    {
+      "symbol": "THELEELA",
+      "price": 787.5,
+      "trailing": 31.3,
+      "ewma": 31.6,
+      "har": 34.3,
+      "forecast": 33.4,
+      "change": 5.7
+    },
+    {
+      "symbol": "JAINREC",
+      "price": 306.95,
+      "trailing": 33.8,
+      "ewma": 32.6,
+      "har": 32.5,
+      "forecast": 33.5,
+      "change": 2.7
+    },
+    {
+      "symbol": "NAVINFLUOR",
+      "price": 11189.0,
+      "trailing": 30.4,
+      "ewma": 32.8,
+      "har": 34.5,
+      "forecast": 33.5,
+      "change": 2.1
+    },
+    {
+      "symbol": "ENRIN",
+      "price": 3326.7,
+      "trailing": 22.7,
+      "ewma": 29.0,
+      "har": 32.7,
+      "forecast": 33.5,
+      "change": 15.5
+    },
+    {
+      "symbol": "POWERINDIA",
+      "price": 30220.0,
+      "trailing": 37.9,
+      "ewma": 43.0,
+      "har": 41.4,
+      "forecast": 33.7,
+      "change": -21.5
+    },
+    {
+      "symbol": "CROMPTON",
+      "price": 220.0,
+      "trailing": 50.0,
+      "ewma": 42.8,
+      "har": 40.3,
+      "forecast": 33.8,
+      "change": -21.1
+    },
+    {
+      "symbol": "CAPLIPOINT",
+      "price": 1987.8,
+      "trailing": 28.1,
+      "ewma": 32.4,
+      "har": 33.9,
+      "forecast": 33.8,
+      "change": 4.5
+    },
+    {
+      "symbol": "VOLTAS",
+      "price": 1076.3,
+      "trailing": 30.6,
+      "ewma": 35.1,
+      "har": 35.7,
+      "forecast": 33.8,
+      "change": -3.7
+    },
+    {
+      "symbol": "MOTILALOFS",
+      "price": 1390.0,
+      "trailing": 28.9,
+      "ewma": 31.8,
+      "har": 35.2,
+      "forecast": 33.8,
+      "change": 6.5
+    },
+    {
+      "symbol": "GESHIP",
+      "price": 1489.4,
+      "trailing": 43.7,
+      "ewma": 38.4,
+      "har": 36.9,
+      "forecast": 33.9,
+      "change": -11.9
+    },
+    {
+      "symbol": "PRICOLLTD",
+      "price": 570.5,
+      "trailing": 21.4,
+      "ewma": 36.3,
+      "har": 37.3,
+      "forecast": 33.9,
+      "change": -6.7
+    },
+    {
+      "symbol": "KEC",
+      "price": 303.65,
+      "trailing": 42.5,
+      "ewma": 38.6,
+      "har": 39.4,
+      "forecast": 33.9,
+      "change": -12.1
+    },
+    {
+      "symbol": "MCX",
+      "price": 4023.0,
+      "trailing": 31.6,
+      "ewma": 36.7,
+      "har": 37.4,
+      "forecast": 33.9,
+      "change": -7.6
+    },
+    {
+      "symbol": "PRESTIGE",
+      "price": 1672.0,
+      "trailing": 26.6,
+      "ewma": 33.4,
+      "har": 34.2,
+      "forecast": 34.0,
+      "change": 1.9
+    },
+    {
+      "symbol": "FLUOROCHEM",
+      "price": 5592.0,
+      "trailing": 40.8,
+      "ewma": 40.9,
+      "har": 37.5,
+      "forecast": 34.0,
+      "change": -16.7
+    },
+    {
+      "symbol": "PAISALO",
+      "price": 71.02,
+      "trailing": 38.8,
+      "ewma": 39.1,
+      "har": 34.6,
+      "forecast": 34.1,
+      "change": -12.9
+    },
+    {
+      "symbol": "NCC",
+      "price": 105.2,
+      "trailing": 18.4,
+      "ewma": 27.0,
+      "har": 30.4,
+      "forecast": 34.1,
+      "change": 26.6
+    },
+    {
+      "symbol": "ADANIENSOL",
+      "price": 1236.0,
+      "trailing": 31.1,
+      "ewma": 33.2,
+      "har": 35.6,
+      "forecast": 34.1,
+      "change": 3.0
+    },
+    {
+      "symbol": "ABDL",
+      "price": 839.7,
+      "trailing": 33.7,
+      "ewma": 32.0,
+      "har": 33.6,
+      "forecast": 34.2,
+      "change": 6.6
+    },
+    {
+      "symbol": "GVT&D",
+      "price": 3935.0,
+      "trailing": 37.0,
+      "ewma": 38.7,
+      "har": 38.1,
+      "forecast": 34.2,
+      "change": -11.6
+    },
+    {
+      "symbol": "ZENSARTECH",
+      "price": 562.55,
+      "trailing": 32.1,
+      "ewma": 32.0,
+      "har": 35.4,
+      "forecast": 34.4,
+      "change": 7.3
+    },
+    {
+      "symbol": "FORCEMOT",
+      "price": 28100.0,
+      "trailing": 31.1,
+      "ewma": 34.7,
+      "har": 32.9,
+      "forecast": 34.4,
+      "change": -0.9
+    },
+    {
+      "symbol": "IREDA",
+      "price": 113.87,
+      "trailing": 37.1,
+      "ewma": 40.4,
+      "har": 37.8,
+      "forecast": 34.4,
+      "change": -14.8
+    },
+    {
+      "symbol": "KEI",
+      "price": 3696.0,
+      "trailing": 39.0,
+      "ewma": 41.2,
+      "har": 39.0,
+      "forecast": 34.4,
+      "change": -16.6
+    },
+    {
+      "symbol": "FSL",
+      "price": 280.55,
+      "trailing": 31.0,
+      "ewma": 29.0,
+      "har": 31.4,
+      "forecast": 34.4,
+      "change": 18.8
+    },
+    {
+      "symbol": "SUZLON",
+      "price": 31.07,
+      "trailing": 29.9,
+      "ewma": 34.2,
+      "har": 36.2,
+      "forecast": 34.5,
+      "change": 0.8
+    },
+    {
+      "symbol": "SJS",
+      "price": 2322.8,
+      "trailing": 27.7,
+      "ewma": 36.4,
+      "har": 36.4,
+      "forecast": 34.5,
+      "change": -5.2
+    },
+    {
+      "symbol": "BSOFT",
+      "price": 260.6,
+      "trailing": 32.0,
+      "ewma": 31.0,
+      "har": 36.0,
+      "forecast": 34.6,
+      "change": 11.4
+    },
+    {
+      "symbol": "SAMMAANCAP",
+      "price": 120.86,
+      "trailing": 44.3,
+      "ewma": 39.2,
+      "har": 39.8,
+      "forecast": 34.7,
+      "change": -11.5
+    },
+    {
+      "symbol": "ANGELONE",
+      "price": 394.6,
+      "trailing": 36.4,
+      "ewma": 38.7,
+      "har": 37.8,
+      "forecast": 34.9,
+      "change": -9.8
+    },
+    {
+      "symbol": "BLUESTARCO",
+      "price": 1549.0,
+      "trailing": 29.2,
+      "ewma": 33.4,
+      "har": 34.4,
+      "forecast": 35.0,
+      "change": 4.8
+    },
+    {
+      "symbol": "KISSHT",
+      "price": 324.35,
+      "trailing": 22.7,
+      "ewma": 29.1,
+      "har": 33.2,
+      "forecast": 35.0,
+      "change": 20.5
+    },
+    {
+      "symbol": "DIXON",
+      "price": 11670.0,
+      "trailing": 41.1,
+      "ewma": 40.0,
+      "har": 39.8,
+      "forecast": 35.1,
+      "change": -12.2
+    },
+    {
+      "symbol": "GRAPHITE",
+      "price": 768.85,
+      "trailing": 41.9,
+      "ewma": 39.1,
+      "har": 35.1,
+      "forecast": 35.1,
+      "change": -10.3
+    },
+    {
+      "symbol": "GODFRYPHLP",
+      "price": 1580.0,
+      "trailing": 17.4,
+      "ewma": 27.2,
+      "har": 29.4,
+      "forecast": 35.1,
+      "change": 28.9
+    },
+    {
+      "symbol": "ACE",
+      "price": 1335.1,
+      "trailing": 25.4,
+      "ewma": 31.5,
+      "har": 34.0,
+      "forecast": 35.2,
+      "change": 11.6
+    },
+    {
+      "symbol": "MIDHANI",
+      "price": 385.3,
+      "trailing": 30.2,
+      "ewma": 30.9,
+      "har": 33.7,
+      "forecast": 35.2,
+      "change": 13.7
+    },
+    {
+      "symbol": "THERMAX",
+      "price": 2572.6,
+      "trailing": 31.7,
+      "ewma": 36.8,
+      "har": 40.0,
+      "forecast": 35.2,
+      "change": -4.4
+    },
+    {
+      "symbol": "PPLPHARMA",
+      "price": 277.05,
+      "trailing": 30.2,
+      "ewma": 36.2,
+      "har": 39.4,
+      "forecast": 35.3,
+      "change": -2.4
+    },
+    {
+      "symbol": "FIVESTAR",
+      "price": 360.1,
+      "trailing": 31.5,
+      "ewma": 36.3,
+      "har": 36.9,
+      "forecast": 35.3,
+      "change": -2.6
+    },
+    {
+      "symbol": "VMM",
+      "price": 83.0,
+      "trailing": 44.1,
+      "ewma": 42.7,
+      "har": 37.5,
+      "forecast": 35.4,
+      "change": -17.0
+    },
+    {
+      "symbol": "APTUS",
+      "price": 164.24,
+      "trailing": 27.6,
+      "ewma": 34.0,
+      "har": 35.9,
+      "forecast": 35.4,
+      "change": 4.3
+    },
+    {
+      "symbol": "NAZARA",
+      "price": 361.6,
+      "trailing": 34.9,
+      "ewma": 37.1,
+      "har": 34.6,
+      "forecast": 35.4,
+      "change": -4.5
+    },
+    {
+      "symbol": "WAAREEENER",
+      "price": 1881.0,
+      "trailing": 43.8,
+      "ewma": 43.0,
+      "har": 37.5,
+      "forecast": 35.5,
+      "change": -17.4
+    },
+    {
+      "symbol": "AKUMS",
+      "price": 892.8,
+      "trailing": 41.1,
+      "ewma": 40.9,
+      "har": 38.4,
+      "forecast": 35.5,
+      "change": -13.3
+    },
+    {
+      "symbol": "SHYAMMETL",
+      "price": 1185.9,
+      "trailing": 23.2,
+      "ewma": 29.9,
+      "har": 32.3,
+      "forecast": 35.5,
+      "change": 18.9
+    },
+    {
+      "symbol": "JINDALSAW",
+      "price": 223.82,
+      "trailing": 30.7,
+      "ewma": 34.4,
+      "har": 39.5,
+      "forecast": 35.6,
+      "change": 3.3
+    },
+    {
+      "symbol": "SANSERA",
+      "price": 5403.0,
+      "trailing": 28.3,
+      "ewma": 32.9,
+      "har": 35.6,
+      "forecast": 35.7,
+      "change": 8.3
+    },
+    {
+      "symbol": "TIMETECHNO",
+      "price": 213.11,
+      "trailing": 40.3,
+      "ewma": 40.7,
+      "har": 38.2,
+      "forecast": 35.7,
+      "change": -12.2
+    },
+    {
+      "symbol": "BANDHANBNK",
+      "price": 148.05,
+      "trailing": 27.3,
+      "ewma": 29.7,
+      "har": 35.2,
+      "forecast": 35.7,
+      "change": 20.2
+    },
+    {
+      "symbol": "UJJIVANSFB",
+      "price": 52.6,
+      "trailing": 29.9,
+      "ewma": 32.4,
+      "har": 35.3,
+      "forecast": 35.7,
+      "change": 10.4
+    },
+    {
+      "symbol": "SENCO",
+      "price": 269.45,
+      "trailing": 20.8,
+      "ewma": 28.9,
+      "har": 32.3,
+      "forecast": 35.8,
+      "change": 23.9
+    },
+    {
+      "symbol": "MEESHO",
+      "price": 289.15,
+      "trailing": 28.1,
+      "ewma": 31.6,
+      "har": 34.1,
+      "forecast": 35.8,
+      "change": 13.2
+    },
+    {
+      "symbol": "ATGL",
+      "price": 452.15,
+      "trailing": 31.0,
+      "ewma": 36.5,
+      "har": 32.3,
+      "forecast": 35.9,
+      "change": -1.8
+    },
+    {
+      "symbol": "JAYNECOIND",
+      "price": 85.83,
+      "trailing": 36.0,
+      "ewma": 34.4,
+      "har": 35.7,
+      "forecast": 35.9,
+      "change": 4.3
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "price": 2701.9,
+      "trailing": 52.5,
+      "ewma": 51.6,
+      "har": 43.4,
+      "forecast": 35.9,
+      "change": -30.5
+    },
+    {
+      "symbol": "TARIL",
+      "price": 272.65,
+      "trailing": 30.9,
+      "ewma": 37.0,
+      "har": 40.9,
+      "forecast": 35.9,
+      "change": -3.0
+    },
+    {
+      "symbol": "FRACTAL",
+      "price": 839.1,
+      "trailing": 32.9,
+      "ewma": 37.5,
+      "har": 41.0,
+      "forecast": 36.0,
+      "change": -4.0
+    },
+    {
+      "symbol": "TATACHEM",
+      "price": 626.35,
+      "trailing": 39.9,
+      "ewma": 36.1,
+      "har": 36.5,
+      "forecast": 36.0,
+      "change": -0.1
+    },
+    {
+      "symbol": "PREMIERENE",
+      "price": 682.0,
+      "trailing": 35.2,
+      "ewma": 35.6,
+      "har": 32.5,
+      "forecast": 36.0,
+      "change": 1.3
+    },
+    {
+      "symbol": "JYOTICNC",
+      "price": 1208.7,
+      "trailing": 33.2,
+      "ewma": 33.8,
+      "har": 36.4,
+      "forecast": 36.1,
+      "change": 6.7
+    },
+    {
+      "symbol": "PGEL",
+      "price": 511.2,
+      "trailing": 33.3,
+      "ewma": 35.8,
+      "har": 37.8,
+      "forecast": 36.2,
+      "change": 1.2
+    },
+    {
+      "symbol": "PARADEEP",
+      "price": 141.98,
+      "trailing": 40.0,
+      "ewma": 37.0,
+      "har": 36.6,
+      "forecast": 36.4,
+      "change": -1.6
+    },
+    {
+      "symbol": "KARURVYSYA",
+      "price": 305.4,
+      "trailing": 46.0,
+      "ewma": 41.2,
+      "har": 39.4,
+      "forecast": 36.5,
+      "change": -11.5
+    },
+    {
+      "symbol": "ADANIGREEN",
+      "price": 1063.0,
+      "trailing": 24.9,
+      "ewma": 31.1,
+      "har": 34.2,
+      "forecast": 36.5,
+      "change": 17.4
+    },
+    {
+      "symbol": "MARKSANS",
+      "price": 272.6,
+      "trailing": 35.0,
+      "ewma": 35.1,
+      "har": 35.3,
+      "forecast": 36.6,
+      "change": 4.2
+    },
+    {
+      "symbol": "NETWEB",
+      "price": 4027.7,
+      "trailing": 35.6,
+      "ewma": 35.7,
+      "har": 38.8,
+      "forecast": 36.6,
+      "change": 2.5
+    },
+    {
+      "symbol": "AMBER",
+      "price": 6058.0,
+      "trailing": 25.7,
+      "ewma": 33.6,
+      "har": 36.8,
+      "forecast": 36.7,
+      "change": 9.0
+    },
+    {
+      "symbol": "PTCIL",
+      "price": 25210.0,
+      "trailing": 48.6,
+      "ewma": 41.4,
+      "har": 38.9,
+      "forecast": 36.7,
+      "change": -11.4
+    },
+    {
+      "symbol": "ASTRAMICRO",
+      "price": 1863.2,
+      "trailing": 36.7,
+      "ewma": 37.4,
+      "har": 36.6,
+      "forecast": 36.7,
+      "change": -1.7
+    },
+    {
+      "symbol": "LODHA",
+      "price": 1245.0,
+      "trailing": 37.2,
+      "ewma": 39.3,
+      "har": 38.0,
+      "forecast": 36.8,
+      "change": -6.3
+    },
+    {
+      "symbol": "SOUTHBANK",
+      "price": 46.12,
+      "trailing": 43.4,
+      "ewma": 40.0,
+      "har": 36.8,
+      "forecast": 36.8,
+      "change": -7.9
+    },
+    {
+      "symbol": "CYIENT",
+      "price": 1432.0,
+      "trailing": 48.3,
+      "ewma": 41.9,
+      "har": 40.2,
+      "forecast": 36.9,
+      "change": -11.9
+    },
+    {
+      "symbol": "ONESOURCE",
+      "price": 1382.2,
+      "trailing": 29.6,
+      "ewma": 34.6,
+      "har": 37.4,
+      "forecast": 36.9,
+      "change": 6.7
+    },
+    {
+      "symbol": "AZAD",
+      "price": 2554.5,
+      "trailing": 34.4,
+      "ewma": 37.4,
+      "har": 37.5,
+      "forecast": 37.0,
+      "change": -1.2
     },
     {
       "symbol": "SCHNEIDER",
-      "price": 1045.3,
-      "trailing": 34.2,
-      "ewma": 39.7,
+      "price": 1036.3,
+      "trailing": 33.7,
+      "ewma": 38.6,
       "har": 38.3,
-      "forecast": 38.1,
-      "change": -3.9
+      "forecast": 37.0,
+      "change": -4.1
+    },
+    {
+      "symbol": "ZENTEC",
+      "price": 1827.6,
+      "trailing": 42.4,
+      "ewma": 39.7,
+      "har": 38.7,
+      "forecast": 37.0,
+      "change": -6.6
+    },
+    {
+      "symbol": "RPOWER",
+      "price": 14.87,
+      "trailing": 26.6,
+      "ewma": 34.4,
+      "har": 36.7,
+      "forecast": 37.1,
+      "change": 7.6
+    },
+    {
+      "symbol": "VIKRAMSOLR",
+      "price": 138.49,
+      "trailing": 71.2,
+      "ewma": 55.8,
+      "har": 43.8,
+      "forecast": 37.1,
+      "change": -33.5
+    },
+    {
+      "symbol": "IDEA",
+      "price": 10.03,
+      "trailing": 27.8,
+      "ewma": 31.6,
+      "har": 32.9,
+      "forecast": 37.1,
+      "change": 17.7
+    },
+    {
+      "symbol": "ACUTAAS",
+      "price": 4312.0,
+      "trailing": 32.1,
+      "ewma": 36.3,
+      "har": 39.6,
+      "forecast": 37.2,
+      "change": 2.5
     },
     {
       "symbol": "AEQUS",
-      "price": 237.04,
-      "trailing": 41.2,
-      "ewma": 40.4,
-      "har": 41.0,
-      "forecast": 38.2,
-      "change": -5.6
+      "price": 232.9,
+      "trailing": 37.7,
+      "ewma": 39.8,
+      "har": 40.4,
+      "forecast": 37.2,
+      "change": -6.5
     },
     {
       "symbol": "WOCKPHARMA",
-      "price": 2244.0,
-      "trailing": 39.8,
-      "ewma": 43.6,
-      "har": 39.8,
-      "forecast": 38.2,
-      "change": -12.4
+      "price": 2222.0,
+      "trailing": 39.2,
+      "ewma": 42.4,
+      "har": 39.5,
+      "forecast": 37.3,
+      "change": -12.0
     },
     {
-      "symbol": "MAHABANK",
-      "price": 86.5,
-      "trailing": 55.2,
-      "ewma": 51.2,
-      "har": 39.9,
-      "forecast": 38.2,
-      "change": -25.5
+      "symbol": "REDINGTON",
+      "price": 307.05,
+      "trailing": 39.6,
+      "ewma": 41.2,
+      "har": 41.5,
+      "forecast": 37.4,
+      "change": -9.1
+    },
+    {
+      "symbol": "WELSPUNLIV",
+      "price": 266.3,
+      "trailing": 37.6,
+      "ewma": 42.2,
+      "har": 40.1,
+      "forecast": 37.5,
+      "change": -11.1
+    },
+    {
+      "symbol": "OLECTRA",
+      "price": 980.35,
+      "trailing": 66.8,
+      "ewma": 62.7,
+      "har": 44.5,
+      "forecast": 37.5,
+      "change": -40.2
+    },
+    {
+      "symbol": "DCBBANK",
+      "price": 202.16,
+      "trailing": 51.1,
+      "ewma": 45.0,
+      "har": 41.8,
+      "forecast": 37.5,
+      "change": -16.5
+    },
+    {
+      "symbol": "PWL",
+      "price": 143.97,
+      "trailing": 35.2,
+      "ewma": 36.0,
+      "har": 37.2,
+      "forecast": 37.6,
+      "change": 4.5
+    },
+    {
+      "symbol": "VAML",
+      "price": 344.95,
+      "trailing": 37.4,
+      "ewma": 37.3,
+      "har": 36.1,
+      "forecast": 37.7,
+      "change": 1.2
+    },
+    {
+      "symbol": "AETHER",
+      "price": 2150.5,
+      "trailing": 35.6,
+      "ewma": 39.2,
+      "har": 39.6,
+      "forecast": 37.7,
+      "change": -3.6
+    },
+    {
+      "symbol": "MANORAMA",
+      "price": 1626.6,
+      "trailing": 24.8,
+      "ewma": 29.4,
+      "har": 33.3,
+      "forecast": 37.7,
+      "change": 28.2
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "price": 2880.0,
+      "trailing": 52.3,
+      "ewma": 51.7,
+      "har": 39.6,
+      "forecast": 37.8,
+      "change": -27.0
+    },
+    {
+      "symbol": "SEDEMAC",
+      "price": 3687.4,
+      "trailing": 38.6,
+      "ewma": 40.8,
+      "har": 37.5,
+      "forecast": 37.8,
+      "change": -7.3
+    },
+    {
+      "symbol": "SENORES",
+      "price": 1254.8,
+      "trailing": 36.2,
+      "ewma": 42.7,
+      "har": 41.0,
+      "forecast": 37.9,
+      "change": -11.4
+    },
+    {
+      "symbol": "AVANTIFEED",
+      "price": 756.25,
+      "trailing": 60.0,
+      "ewma": 52.3,
+      "har": 43.1,
+      "forecast": 37.9,
+      "change": -27.5
+    },
+    {
+      "symbol": "FIRSTCRY",
+      "price": 157.34,
+      "trailing": 39.0,
+      "ewma": 40.7,
+      "har": 39.3,
+      "forecast": 37.9,
+      "change": -6.9
+    },
+    {
+      "symbol": "SAILIFE",
+      "price": 2116.8,
+      "trailing": 37.9,
+      "ewma": 39.4,
+      "har": 38.0,
+      "forecast": 37.9,
+      "change": -3.7
+    },
+    {
+      "symbol": "SAMBHV",
+      "price": 186.06,
+      "trailing": 25.6,
+      "ewma": 35.0,
+      "har": 35.6,
+      "forecast": 38.0,
+      "change": 8.5
+    },
+    {
+      "symbol": "WELCORP",
+      "price": 2320.4,
+      "trailing": 35.6,
+      "ewma": 37.7,
+      "har": 39.7,
+      "forecast": 38.0,
+      "change": 0.8
     },
     {
       "symbol": "CEMPRO",
-      "price": 1355.6,
-      "trailing": 39.3,
-      "ewma": 40.6,
-      "har": 38.3,
-      "forecast": 38.3,
-      "change": -5.6
+      "price": 1324.5,
+      "trailing": 40.1,
+      "ewma": 40.3,
+      "har": 38.4,
+      "forecast": 38.1,
+      "change": -5.5
+    },
+    {
+      "symbol": "THANGAMAYL",
+      "price": 3404.1,
+      "trailing": 26.9,
+      "ewma": 29.6,
+      "har": 31.6,
+      "forecast": 38.1,
+      "change": 28.8
     },
     {
       "symbol": "SCI",
       "price": 213.02,
-      "trailing": 61.0,
-      "ewma": 58.3,
+      "trailing": 60.8,
+      "ewma": 56.5,
       "har": 43.1,
-      "forecast": 38.3,
-      "change": -34.3
+      "forecast": 38.2,
+      "change": -32.5
     },
     {
-      "symbol": "IDEA",
-      "price": 10.19,
-      "trailing": 27.8,
-      "ewma": 31.9,
-      "har": 33.4,
-      "forecast": 38.4,
-      "change": 20.1
+      "symbol": "MAHABANK",
+      "price": 85.4,
+      "trailing": 55.2,
+      "ewma": 49.9,
+      "har": 39.8,
+      "forecast": 38.2,
+      "change": -23.5
     },
     {
-      "symbol": "BEML",
-      "price": 2382.0,
-      "trailing": 31.5,
-      "ewma": 42.5,
-      "har": 38.6,
-      "forecast": 38.5,
-      "change": -9.5
-    },
-    {
-      "symbol": "IGIL",
-      "price": 457.85,
-      "trailing": 42.6,
-      "ewma": 43.3,
-      "har": 40.8,
-      "forecast": 38.6,
-      "change": -10.9
-    },
-    {
-      "symbol": "THANGAMAYL",
-      "price": 3425.7,
-      "trailing": 27.5,
-      "ewma": 30.4,
-      "har": 31.9,
-      "forecast": 38.6,
-      "change": 27.0
-    },
-    {
-      "symbol": "APOLLO",
-      "price": 406.2,
-      "trailing": 23.3,
-      "ewma": 34.2,
-      "har": 36.8,
-      "forecast": 38.7,
-      "change": 13.1
-    },
-    {
-      "symbol": "RKFORGE",
-      "price": 915.15,
-      "trailing": 38.5,
-      "ewma": 43.1,
-      "har": 41.5,
-      "forecast": 38.7,
-      "change": -10.3
-    },
-    {
-      "symbol": "ECLERX",
-      "price": 1652.4,
-      "trailing": 35.0,
-      "ewma": 39.4,
-      "har": 39.7,
-      "forecast": 38.8,
-      "change": -1.5
-    },
-    {
-      "symbol": "ATHERENERG",
-      "price": 2097.7,
-      "trailing": 32.6,
-      "ewma": 37.4,
-      "har": 38.1,
-      "forecast": 38.9,
-      "change": 3.8
-    },
-    {
-      "symbol": "DCBBANK",
-      "price": 193.5,
-      "trailing": 48.0,
-      "ewma": 42.8,
-      "har": 40.0,
-      "forecast": 39.0,
-      "change": -8.8
-    },
-    {
-      "symbol": "CMPDI",
-      "price": 204.72,
-      "trailing": 48.8,
-      "ewma": 44.6,
-      "har": 39.1,
-      "forecast": 39.0,
-      "change": -12.5
-    },
-    {
-      "symbol": "VIKRAMSOLR",
-      "price": 137.61,
-      "trailing": 71.3,
-      "ewma": 57.5,
-      "har": 45.1,
-      "forecast": 39.1,
-      "change": -32.1
+      "symbol": "RBA",
+      "price": 88.56,
+      "trailing": 36.7,
+      "ewma": 33.3,
+      "har": 36.2,
+      "forecast": 38.2,
+      "change": 14.7
     },
     {
       "symbol": "MANAPPURAM",
-      "price": 238.0,
-      "trailing": 44.4,
-      "ewma": 46.9,
-      "har": 39.4,
-      "forecast": 39.1,
-      "change": -16.7
-    },
-    {
-      "symbol": "CUB",
-      "price": 192.11,
-      "trailing": 53.3,
-      "ewma": 48.1,
-      "har": 40.5,
-      "forecast": 39.3,
-      "change": -18.3
-    },
-    {
-      "symbol": "GOKEX",
-      "price": 940.1,
-      "trailing": 38.2,
-      "ewma": 41.2,
-      "har": 39.3,
-      "forecast": 39.3,
-      "change": -4.4
-    },
-    {
-      "symbol": "HSCL",
-      "price": 566.95,
-      "trailing": 47.0,
-      "ewma": 43.3,
-      "har": 43.1,
-      "forecast": 39.4,
-      "change": -9.2
-    },
-    {
-      "symbol": "COHANCE",
-      "price": 597.75,
-      "trailing": 49.7,
-      "ewma": 44.1,
-      "har": 39.4,
-      "forecast": 39.4,
-      "change": -10.7
-    },
-    {
-      "symbol": "BECTORFOOD",
-      "price": 221.79,
-      "trailing": 41.2,
-      "ewma": 40.2,
-      "har": 37.8,
-      "forecast": 39.4,
-      "change": -1.8
-    },
-    {
-      "symbol": "ENGINERSIN",
-      "price": 338.8,
-      "trailing": 39.8,
-      "ewma": 42.0,
-      "har": 41.0,
-      "forecast": 39.6,
-      "change": -5.7
-    },
-    {
-      "symbol": "GENUSPOWER",
-      "price": 221.45,
-      "trailing": 39.0,
-      "ewma": 42.1,
-      "har": 39.9,
-      "forecast": 39.7,
-      "change": -5.6
-    },
-    {
-      "symbol": "BELRISE",
-      "price": 280.18,
-      "trailing": 59.8,
-      "ewma": 58.1,
-      "har": 43.9,
-      "forecast": 39.8,
-      "change": -31.5
-    },
-    {
-      "symbol": "CPPLUS",
-      "price": 4579.5,
-      "trailing": 49.3,
-      "ewma": 47.4,
-      "har": 41.8,
-      "forecast": 39.9,
-      "change": -15.9
-    },
-    {
-      "symbol": "VINCOFE",
-      "price": 142.36,
-      "trailing": 28.5,
-      "ewma": 33.7,
-      "har": 36.7,
-      "forecast": 39.9,
-      "change": 18.5
-    },
-    {
-      "symbol": "RRKABEL",
-      "price": 1573.5,
-      "trailing": 48.2,
-      "ewma": 47.9,
-      "har": 44.9,
-      "forecast": 39.9,
-      "change": -16.7
-    },
-    {
-      "symbol": "MRPL",
-      "price": 143.69,
-      "trailing": 20.7,
-      "ewma": 31.5,
-      "har": 36.9,
-      "forecast": 39.9,
-      "change": 26.8
-    },
-    {
-      "symbol": "MANORAMA",
-      "price": 1594.9,
-      "trailing": 23.0,
-      "ewma": 29.3,
-      "har": 32.8,
-      "forecast": 40.0,
-      "change": 36.6
-    },
-    {
-      "symbol": "DATAPATTNS",
-      "price": 5075.0,
-      "trailing": 50.0,
-      "ewma": 45.5,
-      "har": 40.4,
-      "forecast": 40.0,
-      "change": -12.0
-    },
-    {
-      "symbol": "AXISCADES",
-      "price": 1836.6,
-      "trailing": 39.5,
-      "ewma": 46.7,
-      "har": 43.3,
-      "forecast": 40.1,
-      "change": -14.0
-    },
-    {
-      "symbol": "TARIL",
-      "price": 262.35,
-      "trailing": 26.6,
-      "ewma": 34.8,
-      "har": 39.4,
-      "forecast": 40.1,
-      "change": 15.5
-    },
-    {
-      "symbol": "BALRAMCHIN",
-      "price": 688.4,
-      "trailing": 35.9,
-      "ewma": 40.1,
-      "har": 39.0,
-      "forecast": 40.3,
-      "change": 0.4
-    },
-    {
-      "symbol": "SONATSOFTW",
-      "price": 194.25,
-      "trailing": 43.9,
-      "ewma": 42.8,
-      "har": 37.6,
-      "forecast": 40.4,
-      "change": -5.5
-    },
-    {
-      "symbol": "JPPOWER",
-      "price": 10.45,
-      "trailing": 31.8,
-      "ewma": 37.4,
-      "har": 36.0,
-      "forecast": 40.6,
-      "change": 8.4
-    },
-    {
-      "symbol": "HCC",
-      "price": 13.73,
-      "trailing": 28.6,
-      "ewma": 34.1,
-      "har": 35.4,
-      "forecast": 40.6,
-      "change": 19.2
-    },
-    {
-      "symbol": "POLICYBZR",
-      "price": 1266.5,
-      "trailing": 23.0,
-      "ewma": 38.5,
-      "har": 35.6,
-      "forecast": 40.8,
-      "change": 5.9
-    },
-    {
-      "symbol": "TENNIND",
-      "price": 522.6,
-      "trailing": 59.3,
-      "ewma": 61.6,
-      "har": 46.5,
-      "forecast": 40.8,
-      "change": -33.7
-    },
-    {
-      "symbol": "TEJASNET",
-      "price": 402.3,
-      "trailing": 42.6,
-      "ewma": 49.5,
-      "har": 41.8,
-      "forecast": 40.9,
-      "change": -17.4
-    },
-    {
-      "symbol": "63MOONS",
-      "price": 820.35,
-      "trailing": 53.3,
-      "ewma": 44.7,
-      "har": 41.4,
-      "forecast": 41.0,
-      "change": -8.3
-    },
-    {
-      "symbol": "PINELABS",
-      "price": 155.56,
-      "trailing": 25.3,
-      "ewma": 31.9,
-      "har": 34.4,
-      "forecast": 41.1,
-      "change": 28.5
-    },
-    {
-      "symbol": "KIRLOSENG",
-      "price": 1571.2,
-      "trailing": 48.4,
-      "ewma": 45.3,
-      "har": 41.7,
-      "forecast": 41.1,
-      "change": -9.4
-    },
-    {
-      "symbol": "ANANTRAJ",
-      "price": 386.9,
-      "trailing": 27.6,
-      "ewma": 32.5,
-      "har": 33.4,
-      "forecast": 41.1,
-      "change": 26.5
-    },
-    {
-      "symbol": "YESBANK",
-      "price": 21.02,
-      "trailing": 46.0,
-      "ewma": 49.8,
-      "har": 43.8,
-      "forecast": 41.2,
-      "change": -17.4
-    },
-    {
-      "symbol": "KWIL",
-      "price": 43.51,
-      "trailing": 40.6,
-      "ewma": 43.1,
-      "har": 41.0,
-      "forecast": 41.2,
-      "change": -4.5
-    },
-    {
-      "symbol": "RPOWER",
-      "price": 14.48,
-      "trailing": 24.3,
-      "ewma": 33.8,
-      "har": 35.6,
-      "forecast": 41.2,
-      "change": 21.7
-    },
-    {
-      "symbol": "GABRIEL",
-      "price": 1545.4,
-      "trailing": 34.4,
-      "ewma": 42.6,
-      "har": 41.1,
-      "forecast": 41.3,
-      "change": -3.1
-    },
-    {
-      "symbol": "SYRMA",
-      "price": 1651.5,
-      "trailing": 39.1,
-      "ewma": 45.0,
-      "har": 42.6,
-      "forecast": 41.3,
-      "change": -8.4
-    },
-    {
-      "symbol": "AARTIPHARM",
-      "price": 1168.7,
-      "trailing": 46.3,
-      "ewma": 43.7,
-      "har": 40.8,
-      "forecast": 41.4,
-      "change": -5.3
-    },
-    {
-      "symbol": "APARINDS",
-      "price": 14449.0,
-      "trailing": 47.3,
+      "price": 242.95,
+      "trailing": 44.9,
       "ewma": 46.2,
-      "har": 41.6,
-      "forecast": 41.5,
-      "change": -10.2
-    },
-    {
-      "symbol": "CARTRADE",
-      "price": 2342.6,
-      "trailing": 34.4,
-      "ewma": 40.0,
-      "har": 42.7,
-      "forecast": 41.5,
-      "change": 3.6
-    },
-    {
-      "symbol": "NEWGEN",
-      "price": 345.7,
-      "trailing": 32.3,
-      "ewma": 33.0,
-      "har": 33.4,
-      "forecast": 41.5,
-      "change": 25.9
-    },
-    {
-      "symbol": "KMEW",
-      "price": 720.35,
-      "trailing": 30.9,
-      "ewma": 36.9,
-      "har": 38.7,
-      "forecast": 41.6,
-      "change": 12.8
-    },
-    {
-      "symbol": "INTELLECT",
-      "price": 477.8,
-      "trailing": 52.3,
-      "ewma": 48.7,
-      "har": 45.7,
-      "forecast": 41.7,
-      "change": -14.3
-    },
-    {
-      "symbol": "SHAILY",
-      "price": 3785.7,
-      "trailing": 39.0,
-      "ewma": 47.9,
-      "har": 40.7,
-      "forecast": 41.7,
-      "change": -13.0
-    },
-    {
-      "symbol": "EMIL",
-      "price": 129.52,
-      "trailing": 50.7,
-      "ewma": 46.1,
-      "har": 41.9,
-      "forecast": 41.9,
-      "change": -9.3
-    },
-    {
-      "symbol": "CHENNPETRO",
-      "price": 1141.1,
-      "trailing": 32.2,
-      "ewma": 36.8,
-      "har": 41.4,
-      "forecast": 42.0,
-      "change": 14.2
-    },
-    {
-      "symbol": "KALYANKJIL",
-      "price": 694.75,
-      "trailing": 35.8,
-      "ewma": 42.3,
-      "har": 40.1,
-      "forecast": 42.1,
-      "change": -0.6
-    },
-    {
-      "symbol": "SHILPAMED",
-      "price": 940.2,
-      "trailing": 44.1,
-      "ewma": 44.5,
-      "har": 41.3,
-      "forecast": 42.2,
-      "change": -5.3
-    },
-    {
-      "symbol": "BLUESTONE",
-      "price": 779.25,
-      "trailing": 38.9,
-      "ewma": 42.4,
-      "har": 39.2,
-      "forecast": 42.2,
-      "change": -0.5
-    },
-    {
-      "symbol": "TEGA",
-      "price": 1400.9,
-      "trailing": 34.1,
-      "ewma": 40.7,
-      "har": 39.3,
-      "forecast": 42.3,
-      "change": 4.0
-    },
-    {
-      "symbol": "SKYGOLD",
-      "price": 892.5,
-      "trailing": 35.7,
-      "ewma": 42.1,
-      "har": 40.9,
-      "forecast": 42.3,
-      "change": 0.4
-    },
-    {
-      "symbol": "JSFB",
-      "price": 357.3,
-      "trailing": 34.1,
-      "ewma": 40.3,
-      "har": 41.7,
-      "forecast": 42.7,
-      "change": 5.8
-    },
-    {
-      "symbol": "EMMVEE",
-      "price": 224.8,
-      "trailing": 35.2,
-      "ewma": 37.8,
-      "har": 37.0,
-      "forecast": 42.7,
-      "change": 13.0
-    },
-    {
-      "symbol": "RUBICON",
-      "price": 2128.6,
-      "trailing": 35.6,
-      "ewma": 40.2,
-      "har": 37.2,
-      "forecast": 42.8,
-      "change": 6.6
-    },
-    {
-      "symbol": "PIIND",
-      "price": 1259.9,
-      "trailing": 59.0,
-      "ewma": 54.3,
-      "har": 44.7,
-      "forecast": 43.0,
-      "change": -20.9
-    },
-    {
-      "symbol": "RAIN",
-      "price": 139.29,
-      "trailing": 34.9,
-      "ewma": 38.4,
-      "har": 39.7,
-      "forecast": 43.0,
-      "change": 11.9
-    },
-    {
-      "symbol": "INOXWIND",
-      "price": 46.53,
-      "trailing": 43.9,
-      "ewma": 50.9,
-      "har": 44.8,
-      "forecast": 43.1,
-      "change": -15.2
-    },
-    {
-      "symbol": "RPTECH",
-      "price": 618.9,
-      "trailing": 36.3,
-      "ewma": 48.3,
-      "har": 44.2,
-      "forecast": 43.1,
-      "change": -10.7
-    },
-    {
-      "symbol": "LLOYDSENGG",
-      "price": 70.63,
-      "trailing": 26.1,
-      "ewma": 33.9,
-      "har": 35.8,
-      "forecast": 43.2,
-      "change": 27.4
-    },
-    {
-      "symbol": "INOXINDIA",
-      "price": 2658.8,
-      "trailing": 49.8,
-      "ewma": 48.6,
-      "har": 40.1,
-      "forecast": 43.4,
-      "change": -10.7
-    },
-    {
-      "symbol": "UNIMECH",
-      "price": 1935.9,
-      "trailing": 48.6,
-      "ewma": 48.5,
-      "har": 43.7,
-      "forecast": 43.5,
-      "change": -10.4
-    },
-    {
-      "symbol": "ROLEXRINGS",
-      "price": 189.97,
-      "trailing": 43.4,
-      "ewma": 45.5,
-      "har": 44.7,
-      "forecast": 43.5,
-      "change": -4.3
-    },
-    {
-      "symbol": "VEDPOWER",
-      "price": 33.39,
-      "trailing": 29.8,
-      "ewma": 38.1,
-      "har": 42.3,
-      "forecast": 43.5,
-      "change": 14.1
-    },
-    {
-      "symbol": "PCBL",
-      "price": 223.85,
-      "trailing": 37.2,
-      "ewma": 36.8,
-      "har": 34.5,
-      "forecast": 43.8,
-      "change": 18.8
-    },
-    {
-      "symbol": "AEROFLEX",
-      "price": 499.4,
-      "trailing": 42.2,
-      "ewma": 48.9,
-      "har": 49.1,
-      "forecast": 43.8,
-      "change": -10.4
-    },
-    {
-      "symbol": "URBANCO",
-      "price": 204.36,
-      "trailing": 44.5,
-      "ewma": 47.8,
-      "har": 44.0,
-      "forecast": 43.8,
-      "change": -8.4
-    },
-    {
-      "symbol": "KSHINTL",
-      "price": 1130.3,
-      "trailing": 48.6,
-      "ewma": 45.9,
-      "har": 43.1,
-      "forecast": 43.9,
-      "change": -4.4
-    },
-    {
-      "symbol": "CENTUM",
-      "price": 5095.5,
-      "trailing": 63.9,
-      "ewma": 56.0,
-      "har": 43.3,
-      "forecast": 44.0,
-      "change": -21.4
-    },
-    {
-      "symbol": "AEGISLOG",
-      "price": 1660.6,
-      "trailing": 38.7,
-      "ewma": 46.5,
-      "har": 43.3,
-      "forecast": 44.2,
-      "change": -5.1
-    },
-    {
-      "symbol": "KAYNES",
-      "price": 2311.0,
-      "trailing": 57.5,
-      "ewma": 57.7,
-      "har": 46.2,
-      "forecast": 44.2,
-      "change": -23.5
-    },
-    {
-      "symbol": "SMLMAH",
-      "price": 4091.9,
-      "trailing": 36.3,
-      "ewma": 48.3,
-      "har": 44.9,
-      "forecast": 44.3,
-      "change": -8.3
-    },
-    {
-      "symbol": "PARAS",
-      "price": 1481.7,
-      "trailing": 53.4,
-      "ewma": 50.4,
-      "har": 42.2,
-      "forecast": 44.5,
-      "change": -11.7
-    },
-    {
-      "symbol": "J&KBANK",
-      "price": 132.65,
-      "trailing": 32.1,
-      "ewma": 40.5,
-      "har": 41.6,
-      "forecast": 44.6,
-      "change": 10.0
-    },
-    {
-      "symbol": "TIMEX",
-      "price": 719.65,
-      "trailing": 52.1,
-      "ewma": 52.5,
-      "har": 44.5,
-      "forecast": 44.6,
-      "change": -15.0
-    },
-    {
-      "symbol": "OLAELEC",
-      "price": 27.14,
-      "trailing": 85.2,
-      "ewma": 65.9,
-      "har": 54.0,
-      "forecast": 44.7,
-      "change": -32.2
-    },
-    {
-      "symbol": "NEOGEN",
-      "price": 2456.2,
-      "trailing": 42.9,
-      "ewma": 44.3,
-      "har": 43.5,
-      "forecast": 44.8,
-      "change": 1.3
-    },
-    {
-      "symbol": "AGIIL",
-      "price": 161.4,
-      "trailing": 121.2,
-      "ewma": 124.2,
-      "har": 63.6,
-      "forecast": 45.0,
-      "change": -63.8
-    },
-    {
-      "symbol": "VISL",
-      "price": 20.34,
-      "trailing": 32.5,
-      "ewma": 37.9,
-      "har": 36.8,
-      "forecast": 45.0,
-      "change": 18.8
-    },
-    {
-      "symbol": "LUMAXTECH",
-      "price": 2879.9,
-      "trailing": 37.3,
-      "ewma": 45.3,
-      "har": 40.5,
-      "forecast": 45.3,
-      "change": -0.2
-    },
-    {
-      "symbol": "SWIGGY",
-      "price": 202.0,
-      "trailing": 68.6,
-      "ewma": 59.2,
-      "har": 49.1,
-      "forecast": 45.3,
-      "change": -23.5
-    },
-    {
-      "symbol": "SGMART",
-      "price": 794.75,
-      "trailing": 39.0,
-      "ewma": 52.9,
-      "har": 43.0,
-      "forecast": 45.6,
-      "change": -13.8
-    },
-    {
-      "symbol": "IOLCP",
-      "price": 150.88,
-      "trailing": 37.4,
-      "ewma": 42.8,
-      "har": 41.8,
-      "forecast": 45.8,
-      "change": 7.1
-    },
-    {
-      "symbol": "PFOCUS",
-      "price": 241.22,
-      "trailing": 49.4,
-      "ewma": 49.8,
-      "har": 46.7,
-      "forecast": 45.9,
-      "change": -8.0
-    },
-    {
-      "symbol": "IFCI",
-      "price": 47.09,
-      "trailing": 35.0,
-      "ewma": 38.1,
-      "har": 36.7,
-      "forecast": 45.9,
-      "change": 20.4
-    },
-    {
-      "symbol": "SUDEEPPHRM",
-      "price": 1549.0,
-      "trailing": 60.0,
-      "ewma": 55.2,
-      "har": 47.2,
-      "forecast": 46.2,
-      "change": -16.2
-    },
-    {
-      "symbol": "KPIGREEN",
-      "price": 255.15,
-      "trailing": 24.1,
-      "ewma": 40.0,
-      "har": 38.0,
-      "forecast": 46.3,
-      "change": 15.8
-    },
-    {
-      "symbol": "IIFL",
-      "price": 464.1,
-      "trailing": 63.8,
-      "ewma": 67.1,
-      "har": 49.4,
-      "forecast": 46.4,
-      "change": -30.9
-    },
-    {
-      "symbol": "TANLA",
-      "price": 512.0,
-      "trailing": 35.5,
-      "ewma": 42.1,
-      "har": 39.2,
-      "forecast": 46.5,
-      "change": 10.6
-    },
-    {
-      "symbol": "SHREEJISPG",
-      "price": 685.95,
-      "trailing": 60.5,
-      "ewma": 65.0,
-      "har": 43.3,
-      "forecast": 46.7,
-      "change": -28.1
-    },
-    {
-      "symbol": "BALUFORGE",
-      "price": 432.15,
-      "trailing": 29.7,
-      "ewma": 37.4,
-      "har": 34.8,
-      "forecast": 46.9,
-      "change": 25.3
-    },
-    {
-      "symbol": "MANINDS",
-      "price": 618.55,
-      "trailing": 35.3,
-      "ewma": 42.5,
-      "har": 42.0,
-      "forecast": 47.0,
-      "change": 10.6
-    },
-    {
-      "symbol": "RATEGAIN",
-      "price": 473.0,
-      "trailing": 54.1,
-      "ewma": 51.7,
-      "har": 42.0,
-      "forecast": 47.0,
-      "change": -9.1
-    },
-    {
-      "symbol": "BAJAJCON",
-      "price": 316.05,
-      "trailing": 38.7,
-      "ewma": 41.0,
-      "har": 39.9,
-      "forecast": 47.1,
-      "change": 14.8
-    },
-    {
-      "symbol": "CYIENTDLM",
-      "price": 652.25,
-      "trailing": 103.8,
-      "ewma": 107.9,
-      "har": 65.8,
-      "forecast": 47.3,
-      "change": -56.1
-    },
-    {
-      "symbol": "SSWL",
-      "price": 472.05,
-      "trailing": 44.8,
-      "ewma": 56.6,
-      "har": 51.5,
-      "forecast": 47.5,
-      "change": -16.0
-    },
-    {
-      "symbol": "ZEEL",
-      "price": 53.96,
-      "trailing": 30.5,
-      "ewma": 42.8,
-      "har": 41.3,
-      "forecast": 47.7,
-      "change": 11.5
-    },
-    {
-      "symbol": "BBOX",
-      "price": 1023.4,
-      "trailing": 76.6,
-      "ewma": 65.9,
-      "har": 51.9,
-      "forecast": 47.8,
-      "change": -27.4
-    },
-    {
-      "symbol": "EBGNG",
-      "price": 452.3,
-      "trailing": 48.1,
-      "ewma": 57.9,
-      "har": 50.7,
-      "forecast": 47.9,
+      "har": 39.8,
+      "forecast": 38.2,
       "change": -17.3
     },
     {
-      "symbol": "GMMPFAUDLR",
-      "price": 1441.2,
-      "trailing": 65.2,
-      "ewma": 65.9,
-      "har": 52.2,
-      "forecast": 48.0,
-      "change": -27.2
+      "symbol": "KTKBANK",
+      "price": 260.6,
+      "trailing": 36.3,
+      "ewma": 38.8,
+      "har": 35.5,
+      "forecast": 38.2,
+      "change": -1.6
     },
     {
-      "symbol": "MARINE",
-      "price": 412.25,
-      "trailing": 50.9,
-      "ewma": 54.1,
-      "har": 48.6,
-      "forecast": 48.4,
+      "symbol": "PINELABS",
+      "price": 157.04,
+      "trailing": 25.7,
+      "ewma": 31.2,
+      "har": 33.7,
+      "forecast": 38.2,
+      "change": 22.5
+    },
+    {
+      "symbol": "VINCOFE",
+      "price": 142.49,
+      "trailing": 28.4,
+      "ewma": 32.6,
+      "har": 36.7,
+      "forecast": 38.2,
+      "change": 17.2
+    },
+    {
+      "symbol": "ATHERENERG",
+      "price": 2104.0,
+      "trailing": 32.5,
+      "ewma": 36.3,
+      "har": 38.1,
+      "forecast": 38.3,
+      "change": 5.5
+    },
+    {
+      "symbol": "COHANCE",
+      "price": 593.5,
+      "trailing": 48.6,
+      "ewma": 42.9,
+      "har": 39.1,
+      "forecast": 38.3,
       "change": -10.6
     },
     {
-      "symbol": "SETL",
-      "price": 502.95,
-      "trailing": 67.3,
-      "ewma": 65.5,
-      "har": 48.4,
-      "forecast": 48.6,
-      "change": -25.8
+      "symbol": "CMPDI",
+      "price": 206.66,
+      "trailing": 48.8,
+      "ewma": 43.4,
+      "har": 39.1,
+      "forecast": 38.3,
+      "change": -11.6
     },
     {
-      "symbol": "GREAVESCOT",
-      "price": 361.95,
-      "trailing": 47.3,
-      "ewma": 57.6,
-      "har": 45.7,
-      "forecast": 49.0,
-      "change": -14.9
+      "symbol": "JPPOWER",
+      "price": 10.6,
+      "trailing": 32.9,
+      "ewma": 36.7,
+      "har": 36.4,
+      "forecast": 38.5,
+      "change": 4.7
     },
     {
-      "symbol": "FILATEX",
-      "price": 103.71,
-      "trailing": 39.9,
-      "ewma": 43.5,
-      "har": 41.8,
-      "forecast": 49.1,
-      "change": 12.9
+      "symbol": "DEEPAKFERT",
+      "price": 1346.6,
+      "trailing": 20.6,
+      "ewma": 32.1,
+      "har": 36.4,
+      "forecast": 38.5,
+      "change": 20.0
     },
     {
-      "symbol": "CGCL",
-      "price": 232.78,
-      "trailing": 93.4,
-      "ewma": 86.5,
-      "har": 51.2,
-      "forecast": 49.2,
-      "change": -43.1
+      "symbol": "ECLERX",
+      "price": 1628.6,
+      "trailing": 35.4,
+      "ewma": 38.6,
+      "har": 39.6,
+      "forecast": 38.5,
+      "change": -0.2
     },
     {
-      "symbol": "PCJEWELLER",
-      "price": 12.43,
-      "trailing": 55.9,
-      "ewma": 54.0,
-      "har": 49.9,
-      "forecast": 49.2,
-      "change": -8.9
+      "symbol": "MRPL",
+      "price": 144.11,
+      "trailing": 20.9,
+      "ewma": 30.5,
+      "har": 37.2,
+      "forecast": 38.5,
+      "change": 26.1
     },
     {
-      "symbol": "FINCABLES",
-      "price": 969.6,
-      "trailing": 33.7,
-      "ewma": 49.3,
-      "har": 46.2,
-      "forecast": 49.2,
-      "change": -0.1
-    },
-    {
-      "symbol": "RAYMONDREL",
-      "price": 527.1,
-      "trailing": 36.8,
-      "ewma": 44.8,
-      "har": 42.3,
-      "forecast": 49.4,
-      "change": 10.4
-    },
-    {
-      "symbol": "AVALON",
-      "price": 2098.0,
-      "trailing": 55.0,
-      "ewma": 59.7,
-      "har": 50.7,
-      "forecast": 49.8,
-      "change": -16.6
-    },
-    {
-      "symbol": "KERNEX",
-      "price": 1298.8,
-      "trailing": 36.5,
-      "ewma": 39.8,
-      "har": 37.9,
-      "forecast": 49.8,
-      "change": 25.1
-    },
-    {
-      "symbol": "BALAMINES",
-      "price": 1559.1,
-      "trailing": 32.4,
-      "ewma": 40.2,
-      "har": 40.8,
-      "forecast": 50.3,
-      "change": 25.0
-    },
-    {
-      "symbol": "VOGL",
-      "price": 23.55,
-      "trailing": 40.0,
+      "symbol": "IGIL",
+      "price": 471.7,
+      "trailing": 40.4,
       "ewma": 43.6,
+      "har": 40.8,
+      "forecast": 38.6,
+      "change": -11.6
+    },
+    {
+      "symbol": "GMDCLTD",
+      "price": 425.2,
+      "trailing": 45.2,
+      "ewma": 47.5,
+      "har": 41.1,
+      "forecast": 38.7,
+      "change": -18.5
+    },
+    {
+      "symbol": "AEGISVOPAK",
+      "price": 315.0,
+      "trailing": 19.2,
+      "ewma": 30.0,
+      "har": 33.9,
+      "forecast": 38.7,
+      "change": 29.0
+    },
+    {
+      "symbol": "ENGINERSIN",
+      "price": 341.25,
+      "trailing": 39.6,
+      "ewma": 40.8,
+      "har": 40.5,
+      "forecast": 38.8,
+      "change": -5.1
+    },
+    {
+      "symbol": "GOKEX",
+      "price": 937.4,
+      "trailing": 38.2,
+      "ewma": 39.9,
       "har": 39.4,
-      "forecast": 50.4,
-      "change": 15.6
+      "forecast": 38.9,
+      "change": -2.5
     },
     {
-      "symbol": "SBC",
-      "price": 58.82,
-      "trailing": 77.9,
-      "ewma": 81.8,
-      "har": 50.3,
-      "forecast": 50.6,
-      "change": -38.2
+      "symbol": "BECTORFOOD",
+      "price": 218.47,
+      "trailing": 41.4,
+      "ewma": 39.4,
+      "har": 37.8,
+      "forecast": 39.0,
+      "change": -1.1
     },
     {
-      "symbol": "PARAGMILK",
-      "price": 362.85,
-      "trailing": 61.8,
-      "ewma": 65.5,
-      "har": 53.6,
-      "forecast": 50.8,
-      "change": -22.4
-    },
-    {
-      "symbol": "SHANTIGOLD",
-      "price": 173.35,
-      "trailing": 39.2,
-      "ewma": 51.4,
-      "har": 47.2,
-      "forecast": 51.8,
-      "change": 0.6
-    },
-    {
-      "symbol": "TDPOWERSYS",
-      "price": 575.15,
-      "trailing": 35.1,
-      "ewma": 48.8,
-      "har": 43.2,
-      "forecast": 52.2,
-      "change": 7.0
-    },
-    {
-      "symbol": "JSLL",
-      "price": 261.75,
-      "trailing": 103.8,
-      "ewma": 113.8,
-      "har": 64.6,
-      "forecast": 53.2,
-      "change": -53.3
-    },
-    {
-      "symbol": "HEGAM",
-      "price": 331.45,
-      "trailing": 68.2,
-      "ewma": 72.6,
-      "har": 56.6,
-      "forecast": 53.5,
-      "change": -26.2
-    },
-    {
-      "symbol": "FCL",
-      "price": 39.05,
+      "symbol": "HSCL",
+      "price": 563.95,
       "trailing": 47.0,
-      "ewma": 57.4,
-      "har": 45.6,
-      "forecast": 53.9,
-      "change": -6.1
+      "ewma": 42.1,
+      "har": 43.1,
+      "forecast": 39.0,
+      "change": -7.4
     },
     {
-      "symbol": "GCSL",
-      "price": 455.65,
-      "trailing": 108.5,
-      "ewma": 119.6,
-      "har": 59.6,
-      "forecast": 54.6,
-      "change": -54.3
+      "symbol": "INTELLECT",
+      "price": 484.6,
+      "trailing": 52.8,
+      "ewma": 47.5,
+      "har": 45.0,
+      "forecast": 39.0,
+      "change": -17.9
     },
     {
-      "symbol": "V2RETAIL",
-      "price": 112.0,
-      "trailing": 37.2,
-      "ewma": 62.3,
-      "har": 54.1,
-      "forecast": 55.4,
+      "symbol": "GENUSPOWER",
+      "price": 226.58,
+      "trailing": 39.9,
+      "ewma": 41.8,
+      "har": 40.2,
+      "forecast": 39.1,
+      "change": -6.5
+    },
+    {
+      "symbol": "RRKABEL",
+      "price": 1565.4,
+      "trailing": 47.5,
+      "ewma": 46.5,
+      "har": 44.8,
+      "forecast": 39.1,
+      "change": -15.8
+    },
+    {
+      "symbol": "SONATSOFTW",
+      "price": 195.36,
+      "trailing": 43.7,
+      "ewma": 41.6,
+      "har": 37.6,
+      "forecast": 39.2,
+      "change": -5.6
+    },
+    {
+      "symbol": "NEWGEN",
+      "price": 354.05,
+      "trailing": 34.2,
+      "ewma": 33.3,
+      "har": 34.4,
+      "forecast": 39.3,
+      "change": 18.0
+    },
+    {
+      "symbol": "RKFORGE",
+      "price": 939.15,
+      "trailing": 38.8,
+      "ewma": 43.0,
+      "har": 41.5,
+      "forecast": 39.3,
+      "change": -8.7
+    },
+    {
+      "symbol": "APOLLO",
+      "price": 400.9,
+      "trailing": 23.4,
+      "ewma": 33.5,
+      "har": 37.2,
+      "forecast": 39.4,
+      "change": 17.5
+    },
+    {
+      "symbol": "SHADOWFAX",
+      "price": 313.85,
+      "trailing": 40.3,
+      "ewma": 42.4,
+      "har": 40.0,
+      "forecast": 39.6,
+      "change": -6.7
+    },
+    {
+      "symbol": "CPPLUS",
+      "price": 4495.1,
+      "trailing": 49.9,
+      "ewma": 46.5,
+      "har": 42.0,
+      "forecast": 39.6,
+      "change": -15.0
+    },
+    {
+      "symbol": "ANANTRAJ",
+      "price": 386.45,
+      "trailing": 27.7,
+      "ewma": 31.5,
+      "har": 33.5,
+      "forecast": 39.6,
+      "change": 25.6
+    },
+    {
+      "symbol": "DATAPATTNS",
+      "price": 5065.0,
+      "trailing": 49.6,
+      "ewma": 44.1,
+      "har": 40.2,
+      "forecast": 39.7,
+      "change": -10.0
+    },
+    {
+      "symbol": "BELRISE",
+      "price": 277.75,
+      "trailing": 59.7,
+      "ewma": 56.5,
+      "har": 42.8,
+      "forecast": 39.9,
+      "change": -29.3
+    },
+    {
+      "symbol": "BALRAMCHIN",
+      "price": 681.9,
+      "trailing": 35.3,
+      "ewma": 39.1,
+      "har": 39.1,
+      "forecast": 40.0,
+      "change": 2.4
+    },
+    {
+      "symbol": "CARTRADE",
+      "price": 2373.0,
+      "trailing": 34.8,
+      "ewma": 39.1,
+      "har": 40.9,
+      "forecast": 40.0,
+      "change": 2.2
+    },
+    {
+      "symbol": "AXISCADES",
+      "price": 1834.1,
+      "trailing": 39.5,
+      "ewma": 45.2,
+      "har": 41.9,
+      "forecast": 40.2,
       "change": -11.1
     },
     {
-      "symbol": "PATANJALI",
-      "price": 254.0,
-      "trailing": 109.4,
-      "ewma": 111.4,
-      "har": 61.6,
-      "forecast": 55.5,
-      "change": -50.1
+      "symbol": "CHENNPETRO",
+      "price": 1145.7,
+      "trailing": 32.3,
+      "ewma": 35.7,
+      "har": 41.4,
+      "forecast": 40.2,
+      "change": 12.6
     },
     {
-      "symbol": "MOTISONS",
-      "price": 7.51,
-      "trailing": 111.7,
-      "ewma": 111.0,
-      "har": 59.8,
-      "forecast": 58.1,
-      "change": -47.6
+      "symbol": "POLICYBZR",
+      "price": 1276.0,
+      "trailing": 22.9,
+      "ewma": 37.5,
+      "har": 35.3,
+      "forecast": 40.3,
+      "change": 7.5
+    },
+    {
+      "symbol": "SYRMA",
+      "price": 1615.2,
+      "trailing": 39.6,
+      "ewma": 44.5,
+      "har": 42.2,
+      "forecast": 40.3,
+      "change": -9.5
+    },
+    {
+      "symbol": "VISL",
+      "price": 21.35,
+      "trailing": 38.1,
+      "ewma": 41.5,
+      "har": 38.7,
+      "forecast": 40.4,
+      "change": -2.7
+    },
+    {
+      "symbol": "TENNIND",
+      "price": 516.35,
+      "trailing": 58.5,
+      "ewma": 59.9,
+      "har": 46.4,
+      "forecast": 40.4,
+      "change": -32.5
+    },
+    {
+      "symbol": "YESBANK",
+      "price": 21.1,
+      "trailing": 45.7,
+      "ewma": 48.3,
+      "har": 43.4,
+      "forecast": 40.5,
+      "change": -16.3
+    },
+    {
+      "symbol": "TEJASNET",
+      "price": 398.35,
+      "trailing": 42.1,
+      "ewma": 48.2,
+      "har": 41.7,
+      "forecast": 40.5,
+      "change": -15.9
+    },
+    {
+      "symbol": "CUB",
+      "price": 192.8,
+      "trailing": 51.8,
+      "ewma": 46.7,
+      "har": 40.0,
+      "forecast": 40.5,
+      "change": -13.1
+    },
+    {
+      "symbol": "KWIL",
+      "price": 43.13,
+      "trailing": 38.4,
+      "ewma": 41.9,
+      "har": 40.4,
+      "forecast": 40.8,
+      "change": -2.7
+    },
+    {
+      "symbol": "APARINDS",
+      "price": 14470.0,
+      "trailing": 46.0,
+      "ewma": 44.8,
+      "har": 41.4,
+      "forecast": 40.8,
+      "change": -8.8
+    },
+    {
+      "symbol": "AARTIPHARM",
+      "price": 1179.3,
+      "trailing": 46.3,
+      "ewma": 42.5,
+      "har": 39.9,
+      "forecast": 40.8,
+      "change": -3.9
+    },
+    {
+      "symbol": "TEGA",
+      "price": 1452.3,
+      "trailing": 37.2,
+      "ewma": 42.0,
+      "har": 40.0,
+      "forecast": 40.9,
+      "change": -2.5
+    },
+    {
+      "symbol": "63MOONS",
+      "price": 839.55,
+      "trailing": 53.4,
+      "ewma": 44.3,
+      "har": 42.5,
+      "forecast": 41.0,
+      "change": -7.6
+    },
+    {
+      "symbol": "IFCI",
+      "price": 49.02,
+      "trailing": 38.2,
+      "ewma": 40.2,
+      "har": 38.4,
+      "forecast": 41.0,
+      "change": 2.0
+    },
+    {
+      "symbol": "SHILPAMED",
+      "price": 936.35,
+      "trailing": 44.2,
+      "ewma": 43.2,
+      "har": 41.3,
+      "forecast": 41.1,
+      "change": -4.9
+    },
+    {
+      "symbol": "PIIND",
+      "price": 1266.0,
+      "trailing": 58.9,
+      "ewma": 52.7,
+      "har": 44.7,
+      "forecast": 41.2,
+      "change": -21.9
+    },
+    {
+      "symbol": "SHAILY",
+      "price": 3786.6,
+      "trailing": 37.6,
+      "ewma": 46.5,
+      "har": 40.5,
+      "forecast": 41.3,
+      "change": -11.2
+    },
+    {
+      "symbol": "GABRIEL",
+      "price": 1545.6,
+      "trailing": 32.2,
+      "ewma": 41.3,
+      "har": 39.6,
+      "forecast": 41.3,
+      "change": -0.1
+    },
+    {
+      "symbol": "SGMART",
+      "price": 793.9,
+      "trailing": 32.2,
+      "ewma": 51.3,
+      "har": 39.5,
+      "forecast": 41.3,
+      "change": -19.5
+    },
+    {
+      "symbol": "BEML",
+      "price": 2528.5,
+      "trailing": 37.9,
+      "ewma": 47.7,
+      "har": 42.3,
+      "forecast": 41.5,
+      "change": -13.0
+    },
+    {
+      "symbol": "BLUESTONE",
+      "price": 794.05,
+      "trailing": 36.6,
+      "ewma": 41.8,
+      "har": 39.1,
+      "forecast": 41.5,
+      "change": -0.7
+    },
+    {
+      "symbol": "RAIN",
+      "price": 140.6,
+      "trailing": 34.1,
+      "ewma": 37.4,
+      "har": 39.5,
+      "forecast": 41.5,
+      "change": 10.9
+    },
+    {
+      "symbol": "HCC",
+      "price": 13.87,
+      "trailing": 26.5,
+      "ewma": 33.3,
+      "har": 34.2,
+      "forecast": 41.6,
+      "change": 24.9
+    },
+    {
+      "symbol": "EMMVEE",
+      "price": 223.79,
+      "trailing": 34.5,
+      "ewma": 36.7,
+      "har": 36.6,
+      "forecast": 41.6,
+      "change": 13.4
+    },
+    {
+      "symbol": "KIRLOSENG",
+      "price": 1570.2,
+      "trailing": 44.9,
+      "ewma": 44.0,
+      "har": 41.2,
+      "forecast": 41.6,
+      "change": -5.3
+    },
+    {
+      "symbol": "KALYANKJIL",
+      "price": 695.0,
+      "trailing": 35.6,
+      "ewma": 41.0,
+      "har": 39.9,
+      "forecast": 41.8,
+      "change": 1.8
+    },
+    {
+      "symbol": "INOXWIND",
+      "price": 47.08,
+      "trailing": 44.3,
+      "ewma": 49.5,
+      "har": 44.5,
+      "forecast": 41.9,
+      "change": -15.4
+    },
+    {
+      "symbol": "PCBL",
+      "price": 225.37,
+      "trailing": 37.4,
+      "ewma": 35.8,
+      "har": 34.0,
+      "forecast": 41.9,
+      "change": 17.1
+    },
+    {
+      "symbol": "AFFLE",
+      "price": 1681.1,
+      "trailing": 56.9,
+      "ewma": 57.2,
+      "har": 45.0,
+      "forecast": 42.0,
+      "change": -26.6
+    },
+    {
+      "symbol": "RUBICON",
+      "price": 2151.6,
+      "trailing": 35.5,
+      "ewma": 39.2,
+      "har": 37.0,
+      "forecast": 42.0,
+      "change": 7.1
+    },
+    {
+      "symbol": "LLOYDSENGG",
+      "price": 71.99,
+      "trailing": 27.6,
+      "ewma": 33.7,
+      "har": 36.3,
+      "forecast": 42.2,
+      "change": 25.1
+    },
+    {
+      "symbol": "TANLA",
+      "price": 539.65,
+      "trailing": 41.8,
+      "ewma": 45.9,
+      "har": 42.3,
+      "forecast": 42.2,
+      "change": -7.9
+    },
+    {
+      "symbol": "SMLMAH",
+      "price": 4265.2,
+      "trailing": 38.5,
+      "ewma": 49.7,
+      "har": 46.0,
+      "forecast": 42.2,
+      "change": -14.9
+    },
+    {
+      "symbol": "SKYGOLD",
+      "price": 872.5,
+      "trailing": 34.9,
+      "ewma": 41.8,
+      "har": 41.7,
+      "forecast": 42.3,
+      "change": 1.3
+    },
+    {
+      "symbol": "RPTECH",
+      "price": 629.55,
+      "trailing": 37.0,
+      "ewma": 47.3,
+      "har": 44.2,
+      "forecast": 42.4,
+      "change": -10.4
+    },
+    {
+      "symbol": "VEDPOWER",
+      "price": 34.83,
+      "trailing": 33.6,
+      "ewma": 40.6,
+      "har": 42.5,
+      "forecast": 42.5,
+      "change": 4.6
+    },
+    {
+      "symbol": "ROLEXRINGS",
+      "price": 190.3,
+      "trailing": 42.3,
+      "ewma": 44.1,
+      "har": 44.5,
+      "forecast": 42.6,
+      "change": -3.3
+    },
+    {
+      "symbol": "JSFB",
+      "price": 360.1,
+      "trailing": 33.9,
+      "ewma": 39.2,
+      "har": 40.5,
+      "forecast": 42.8,
+      "change": 9.1
+    },
+    {
+      "symbol": "BALUFORGE",
+      "price": 462.6,
+      "trailing": 40.5,
+      "ewma": 45.4,
+      "har": 41.0,
+      "forecast": 42.9,
+      "change": -5.6
+    },
+    {
+      "symbol": "UNIMECH",
+      "price": 1956.5,
+      "trailing": 47.5,
+      "ewma": 47.2,
+      "har": 43.7,
+      "forecast": 43.0,
+      "change": -9.0
+    },
+    {
+      "symbol": "EMIL",
+      "price": 135.89,
+      "trailing": 49.1,
+      "ewma": 48.7,
+      "har": 42.9,
+      "forecast": 43.1,
+      "change": -11.5
+    },
+    {
+      "symbol": "PARAS",
+      "price": 1454.3,
+      "trailing": 53.8,
+      "ewma": 49.4,
+      "har": 42.2,
+      "forecast": 43.3,
+      "change": -12.4
+    },
+    {
+      "symbol": "KSHINTL",
+      "price": 1148.2,
+      "trailing": 48.4,
+      "ewma": 45.0,
+      "har": 42.7,
+      "forecast": 43.4,
+      "change": -3.4
+    },
+    {
+      "symbol": "KMEW",
+      "price": 674.35,
+      "trailing": 37.1,
+      "ewma": 43.6,
+      "har": 40.8,
+      "forecast": 43.6,
+      "change": 0.0
+    },
+    {
+      "symbol": "OLAELEC",
+      "price": 27.08,
+      "trailing": 84.5,
+      "ewma": 63.9,
+      "har": 53.7,
+      "forecast": 43.6,
+      "change": -31.7
+    },
+    {
+      "symbol": "AEGISLOG",
+      "price": 1670.3,
+      "trailing": 36.3,
+      "ewma": 45.2,
+      "har": 42.4,
+      "forecast": 43.8,
+      "change": -3.1
+    },
+    {
+      "symbol": "BALAMINES",
+      "price": 1660.0,
+      "trailing": 40.3,
+      "ewma": 46.4,
+      "har": 44.6,
+      "forecast": 43.8,
+      "change": -5.6
+    },
+    {
+      "symbol": "INOXINDIA",
+      "price": 2569.7,
+      "trailing": 50.4,
+      "ewma": 48.9,
+      "har": 41.0,
+      "forecast": 43.9,
+      "change": -10.3
+    },
+    {
+      "symbol": "KAYNES",
+      "price": 2363.0,
+      "trailing": 58.4,
+      "ewma": 56.7,
+      "har": 46.6,
+      "forecast": 43.9,
+      "change": -22.5
+    },
+    {
+      "symbol": "CENTUM",
+      "price": 5156.5,
+      "trailing": 63.9,
+      "ewma": 54.5,
+      "har": 44.1,
+      "forecast": 44.1,
+      "change": -19.0
+    },
+    {
+      "symbol": "URBANCO",
+      "price": 212.62,
+      "trailing": 46.0,
+      "ewma": 49.0,
+      "har": 44.2,
+      "forecast": 44.2,
+      "change": -9.8
+    },
+    {
+      "symbol": "J&KBANK",
+      "price": 131.25,
+      "trailing": 30.9,
+      "ewma": 39.5,
+      "har": 39.2,
+      "forecast": 44.2,
+      "change": 12.0
+    },
+    {
+      "symbol": "LUMAXTECH",
+      "price": 2878.6,
+      "trailing": 36.9,
+      "ewma": 44.0,
+      "har": 40.5,
+      "forecast": 45.0,
+      "change": 2.4
+    },
+    {
+      "symbol": "AEROFLEX",
+      "price": 508.15,
+      "trailing": 42.3,
+      "ewma": 47.9,
+      "har": 47.9,
+      "forecast": 45.2,
+      "change": -5.7
+    },
+    {
+      "symbol": "IOLCP",
+      "price": 154.06,
+      "trailing": 38.6,
+      "ewma": 42.3,
+      "har": 42.2,
+      "forecast": 45.3,
+      "change": 7.1
+    },
+    {
+      "symbol": "BAJAJCON",
+      "price": 313.85,
+      "trailing": 38.2,
+      "ewma": 39.9,
+      "har": 40.0,
+      "forecast": 45.6,
+      "change": 14.4
+    },
+    {
+      "symbol": "SWIGGY",
+      "price": 188.13,
+      "trailing": 73.0,
+      "ewma": 63.3,
+      "har": 52.0,
+      "forecast": 45.8,
+      "change": -27.7
+    },
+    {
+      "symbol": "SUDEEPPHRM",
+      "price": 1598.3,
+      "trailing": 60.2,
+      "ewma": 54.9,
+      "har": 47.4,
+      "forecast": 45.9,
+      "change": -16.4
+    },
+    {
+      "symbol": "PFOCUS",
+      "price": 237.14,
+      "trailing": 48.2,
+      "ewma": 48.8,
+      "har": 44.9,
+      "forecast": 46.3,
+      "change": -5.1
+    },
+    {
+      "symbol": "VOGL",
+      "price": 25.55,
+      "trailing": 51.9,
+      "ewma": 53.6,
+      "har": 43.7,
+      "forecast": 46.5,
+      "change": -13.2
+    },
+    {
+      "symbol": "BBOX",
+      "price": 1051.1,
+      "trailing": 76.6,
+      "ewma": 64.7,
+      "har": 51.4,
+      "forecast": 46.8,
+      "change": -27.7
+    },
+    {
+      "symbol": "IIFL",
+      "price": 452.55,
+      "trailing": 63.6,
+      "ewma": 65.7,
+      "har": 49.4,
+      "forecast": 46.8,
+      "change": -28.8
+    },
+    {
+      "symbol": "KPIGREEN",
+      "price": 264.9,
+      "trailing": 29.1,
+      "ewma": 41.5,
+      "har": 39.9,
+      "forecast": 46.9,
+      "change": 12.9
+    },
+    {
+      "symbol": "SHREEJISPG",
+      "price": 703.55,
+      "trailing": 61.7,
+      "ewma": 63.8,
+      "har": 43.4,
+      "forecast": 46.9,
+      "change": -26.5
+    },
+    {
+      "symbol": "RATEGAIN",
+      "price": 472.0,
+      "trailing": 54.2,
+      "ewma": 50.2,
+      "har": 41.7,
+      "forecast": 47.0,
+      "change": -6.3
+    },
+    {
+      "symbol": "CYIENTDLM",
+      "price": 652.9,
+      "trailing": 103.4,
+      "ewma": 104.6,
+      "har": 65.9,
+      "forecast": 47.1,
+      "change": -55.0
+    },
+    {
+      "symbol": "FILATEX",
+      "price": 105.91,
+      "trailing": 40.8,
+      "ewma": 43.0,
+      "har": 41.8,
+      "forecast": 47.1,
+      "change": 9.5
+    },
+    {
+      "symbol": "EBGNG",
+      "price": 460.8,
+      "trailing": 48.8,
+      "ewma": 56.6,
+      "har": 50.6,
+      "forecast": 47.3,
+      "change": -16.5
+    },
+    {
+      "symbol": "KERNEX",
+      "price": 1308.3,
+      "trailing": 36.8,
+      "ewma": 38.7,
+      "har": 38.0,
+      "forecast": 47.3,
+      "change": 22.3
+    },
+    {
+      "symbol": "FINCABLES",
+      "price": 969.1,
+      "trailing": 33.4,
+      "ewma": 47.8,
+      "har": 46.1,
+      "forecast": 47.5,
+      "change": -0.7
+    },
+    {
+      "symbol": "GMMPFAUDLR",
+      "price": 1474.2,
+      "trailing": 61.9,
+      "ewma": 64.5,
+      "har": 52.2,
+      "forecast": 47.8,
+      "change": -25.9
+    },
+    {
+      "symbol": "RAYMONDREL",
+      "price": 525.1,
+      "trailing": 36.5,
+      "ewma": 43.5,
+      "har": 42.1,
+      "forecast": 48.0,
+      "change": 10.5
+    },
+    {
+      "symbol": "AVALON",
+      "price": 2063.0,
+      "trailing": 55.4,
+      "ewma": 58.2,
+      "har": 50.7,
+      "forecast": 48.2,
+      "change": -17.3
+    },
+    {
+      "symbol": "CGCL",
+      "price": 234.4,
+      "trailing": 92.1,
+      "ewma": 83.9,
+      "har": 50.3,
+      "forecast": 48.2,
+      "change": -42.6
+    },
+    {
+      "symbol": "PCJEWELLER",
+      "price": 12.49,
+      "trailing": 56.0,
+      "ewma": 52.4,
+      "har": 50.0,
+      "forecast": 48.2,
+      "change": -8.0
+    },
+    {
+      "symbol": "GREAVESCOT",
+      "price": 362.55,
+      "trailing": 46.2,
+      "ewma": 55.9,
+      "har": 45.5,
+      "forecast": 48.4,
+      "change": -13.4
+    },
+    {
+      "symbol": "ZEEL",
+      "price": 54.55,
+      "trailing": 31.4,
+      "ewma": 41.7,
+      "har": 41.7,
+      "forecast": 48.5,
+      "change": 16.2
+    },
+    {
+      "symbol": "SHANTIGOLD",
+      "price": 177.57,
+      "trailing": 40.6,
+      "ewma": 50.8,
+      "har": 48.1,
+      "forecast": 49.0,
+      "change": -3.5
+    },
+    {
+      "symbol": "TDPOWERSYS",
+      "price": 584.6,
+      "trailing": 34.5,
+      "ewma": 47.7,
+      "har": 44.3,
+      "forecast": 49.1,
+      "change": 2.8
+    },
+    {
+      "symbol": "GCSL",
+      "price": 410.1,
+      "trailing": 110.6,
+      "ewma": 122.3,
+      "har": 58.6,
+      "forecast": 49.1,
+      "change": -59.9
+    },
+    {
+      "symbol": "MARINE",
+      "price": 414.25,
+      "trailing": 44.4,
+      "ewma": 52.5,
+      "har": 47.9,
+      "forecast": 49.6,
+      "change": -5.5
+    },
+    {
+      "symbol": "FCL",
+      "price": 40.36,
+      "trailing": 49.2,
+      "ewma": 57.1,
+      "har": 48.1,
+      "forecast": 49.6,
+      "change": -13.2
+    },
+    {
+      "symbol": "MANINDS",
+      "price": 612.9,
+      "trailing": 32.5,
+      "ewma": 41.3,
+      "har": 40.2,
+      "forecast": 50.0,
+      "change": 21.1
+    },
+    {
+      "symbol": "PARAGMILK",
+      "price": 363.8,
+      "trailing": 61.4,
+      "ewma": 63.5,
+      "har": 53.5,
+      "forecast": 50.6,
+      "change": -20.4
+    },
+    {
+      "symbol": "SETL",
+      "price": 527.25,
+      "trailing": 68.3,
+      "ewma": 66.2,
+      "har": 50.1,
+      "forecast": 50.9,
+      "change": -23.2
+    },
+    {
+      "symbol": "SSWL",
+      "price": 514.15,
+      "trailing": 53.4,
+      "ewma": 64.9,
+      "har": 54.0,
+      "forecast": 52.0,
+      "change": -19.9
+    },
+    {
+      "symbol": "V2RETAIL",
+      "price": 117.87,
+      "trailing": 41.9,
+      "ewma": 63.8,
+      "har": 56.2,
+      "forecast": 52.2,
+      "change": -18.1
+    },
+    {
+      "symbol": "NEOGEN",
+      "price": 2380.3,
+      "trailing": 38.7,
+      "ewma": 44.6,
+      "har": 42.2,
+      "forecast": 53.0,
+      "change": 19.0
     },
     {
       "symbol": "SBCL",
-      "price": 378.6,
-      "trailing": 66.2,
-      "ewma": 63.9,
-      "har": 50.8,
-      "forecast": 58.2,
-      "change": -8.9
+      "price": 376.65,
+      "trailing": 63.7,
+      "ewma": 61.9,
+      "har": 49.9,
+      "forecast": 54.8,
+      "change": -11.4
+    },
+    {
+      "symbol": "HEGAM",
+      "price": 309.9,
+      "trailing": 51.6,
+      "ewma": 74.8,
+      "har": 56.3,
+      "forecast": 55.2,
+      "change": -26.2
+    },
+    {
+      "symbol": "JSLL",
+      "price": 286.25,
+      "trailing": 109.6,
+      "ewma": 116.2,
+      "har": 66.3,
+      "forecast": 55.4,
+      "change": -52.3
+    },
+    {
+      "symbol": "MOTISONS",
+      "price": 7.7,
+      "trailing": 112.9,
+      "ewma": 108.0,
+      "har": 58.5,
+      "forecast": 56.3,
+      "change": -47.9
+    },
+    {
+      "symbol": "PATANJALI",
+      "price": 271.0,
+      "trailing": 113.3,
+      "ewma": 111.1,
+      "har": 62.6,
+      "forecast": 57.2,
+      "change": -48.5
     },
     {
       "symbol": "MARSONS",
-      "price": 90.42,
+      "price": 89.57,
       "trailing": 131.3,
-      "ewma": 125.5,
-      "har": 66.2,
-      "forecast": 64.3,
-      "change": -48.7
+      "ewma": 121.7,
+      "har": 67.1,
+      "forecast": 62.6,
+      "change": -48.5
+    },
+    {
+      "symbol": "SBC",
+      "price": 47.06,
+      "trailing": 102.0,
+      "ewma": 111.1,
+      "har": 57.8,
+      "forecast": 63.8,
+      "change": -42.6
     },
     {
       "symbol": "TFCILTD",
-      "price": 99.9,
-      "trailing": 98.9,
-      "ewma": 113.2,
-      "har": 58.9,
-      "forecast": 64.9,
-      "change": -42.7
+      "price": 89.91,
+      "trailing": 102.0,
+      "ewma": 116.5,
+      "har": 59.6,
+      "forecast": 65.7,
+      "change": -43.6
     },
     {
       "symbol": "CUPID",
-      "price": 198.15,
-      "trailing": 141.0,
-      "ewma": 161.5,
-      "har": 74.1,
-      "forecast": 85.2,
-      "change": -47.3
+      "price": 210.21,
+      "trailing": 144.3,
+      "ewma": 158.4,
+      "har": 74.5,
+      "forecast": 81.5,
+      "change": -48.6
     }
   ],
   "sizing": [
     {
       "symbol": "CASTROLIND",
-      "forecast": 15.6,
+      "forecast": 15.7,
       "equal": 8.33,
-      "risk_weighted": 14.09
+      "risk_weighted": 13.94
     },
     {
       "symbol": "TORNTPHARM",
-      "forecast": 22.8,
+      "forecast": 22.7,
       "equal": 8.33,
-      "risk_weighted": 9.65
+      "risk_weighted": 9.66
     },
     {
-      "symbol": "DLF",
-      "forecast": 24.2,
+      "symbol": "ULTRACEMCO",
+      "forecast": 23.9,
       "equal": 8.33,
-      "risk_weighted": 9.09
+      "risk_weighted": 9.16
     },
     {
-      "symbol": "DMART",
-      "forecast": 25.4,
+      "symbol": "AWL",
+      "forecast": 25.2,
       "equal": 8.33,
-      "risk_weighted": 8.68
+      "risk_weighted": 8.69
     },
     {
-      "symbol": "MARUTI",
-      "forecast": 27.0,
+      "symbol": "HYUNDAI",
+      "forecast": 26.8,
       "equal": 8.33,
-      "risk_weighted": 8.17
+      "risk_weighted": 8.19
     },
     {
-      "symbol": "HAL",
-      "forecast": 27.8,
+      "symbol": "IDFCFIRSTB",
+      "forecast": 27.6,
       "equal": 8.33,
-      "risk_weighted": 7.93
+      "risk_weighted": 7.92
     },
     {
-      "symbol": "MAZDOCK",
+      "symbol": "KPRMILL",
       "forecast": 28.7,
       "equal": 8.33,
-      "risk_weighted": 7.68
+      "risk_weighted": 7.64
     },
     {
-      "symbol": "STAR",
-      "forecast": 29.8,
+      "symbol": "NUVAMA",
+      "forecast": 29.6,
       "equal": 8.33,
-      "risk_weighted": 7.39
+      "risk_weighted": 7.41
     },
     {
-      "symbol": "M&MFIN",
-      "forecast": 30.8,
+      "symbol": "UNOMINDA",
+      "forecast": 30.5,
       "equal": 8.33,
-      "risk_weighted": 7.16
+      "risk_weighted": 7.19
     },
     {
-      "symbol": "KPITTECH",
-      "forecast": 31.6,
+      "symbol": "LTF",
+      "forecast": 31.4,
       "equal": 8.33,
-      "risk_weighted": 6.97
+      "risk_weighted": 6.98
     },
     {
-      "symbol": "EDELWEISS",
-      "forecast": 32.7,
+      "symbol": "LICHSGFIN",
+      "forecast": 32.4,
       "equal": 8.33,
-      "risk_weighted": 6.74
+      "risk_weighted": 6.75
     },
     {
-      "symbol": "MCX",
-      "forecast": 34.1,
+      "symbol": "GESHIP",
+      "forecast": 33.9,
       "equal": 8.33,
-      "risk_weighted": 6.46
+      "risk_weighted": 6.47
     }
   ]
 }

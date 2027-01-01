@@ -1,8 +1,8 @@
 {
- "through": "2026-12-31",
- "saved_days": 86,
+ "through": "2027-01-01",
+ "saved_days": 87,
  "late_days": 6,
- "scored_days": 66,
+ "scored_days": 67,
  "waiting_days": 14,
  "verdict": "better so far",
  "wins": 4,
@@ -1270,6 +1270,24 @@
    "trailing": 20.220010529294,
    "gain_trailing": 0.200362768912003,
    "trailing_mismatch": 0.024870358577324225
+  },
+  {
+   "as_of": "2026-12-02",
+   "until": "2027-01-01",
+   "published": 500,
+   "no_symbol": 0,
+   "price_differs": 0,
+   "too_few_returns": 1,
+   "scored": 499,
+   "model": 16.330464623779644,
+   "bias": 0.20278548948044992,
+   "realised_median": 30.378744806181896,
+   "ewma_median": 34.9,
+   "ewma": 19.452059967060936,
+   "gain_ewma": 0.16047633765098568,
+   "trailing": 20.948468564803967,
+   "gain_trailing": 0.22044589687969574,
+   "trailing_mismatch": 0.02589218778948421
   }
  ]
 }
